@@ -1,0 +1,391 @@
+{
+  "generated_at": "2026-10-17T00:00:15.659Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 33,
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Replit is no longer working with Anthropic, CEO says",
+      "url": "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/",
+      "published_at": "2026-10-16T21:22:28.000Z",
+      "summary": "Masad said the decision was made for a number of different reasons, including cost. Replit announced a partnership with OpenAI in August, but there was never any indication that it was no longer with Anthropic.",
+      "priority_score": 200,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "An Nvidia insider-turned-VC on why robotics hasn’t hit its ChatGPT moment, yet",
+      "url": "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
+      "published_at": "2026-10-16T16:30:00.000Z",
+      "summary": "Amulya Vishwanath, who spent seven years leading product marketing for NVIDIA’s robotics platforms, says robotics is currently in its “Lego era,” with the basic building blocks like actuators, robotic hands, software, and safety standards still being&#160;rebuilt.&#160; This view runs counter to tho",
+      "priority_score": 200,
+      "matched_keywords": [
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Elorian’s first AI model wants to reason with images, not just about them",
+      "url": "https://techcrunch.com/2026/10/16/elorians-first-ai-model-wants-to-reason-with-images-not-just-about-them/",
+      "published_at": "2026-10-16T16:01:37.000Z",
+      "summary": "According to Elorian's evaluations, Glimpse outperforms even GPT-6 Astra on scientific chart reasoning and short-form video captioning, with competitive results on other visual reasoning tasks.",
+      "priority_score": 146,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "DeepSeek 出现服务故障，官方补偿 1 周 Token 消耗；库克：苹果智能月底在华测试版；特斯拉、SpaceX 最快年底合并｜极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653114882&idx=1&sn=d36153d9f1117dfbec0e9819ab83a08d",
+      "published_at": "2026-10-16T00:15:00.000Z",
+      "summary": "张勇毅 2026-10-16 08:15 北京\n\n## DeepSeek 服务故障近 5 小时，官方补偿所有 API 用户 7 天内的消耗金额\n\n10 月 15 日消息，DeepSeek 网页 / API 服务今日（10 月 15 日）早间出现服务问题，经过近 5 个小时的修复，终于恢复正常。\n\n对此，DeepSeek 官方开放平台发布服务恢复及补偿通知，将补偿所有 API 用户 7 天内的消耗金额：\n\n北京时间 2026 年 10 月 15 日 8:11 至 13:04 期间，我们的服务系统出现故障，导致该时段内 API 服务无法正常使用。对于此次故障给您带来的不便与困扰，我们深表歉意。我们",
+      "priority_score": 128,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "India becomes the latest country to report rogue AI agent activity",
+      "url": "https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/",
+      "published_at": "2026-10-16T17:52:24.000Z",
+      "summary": "The agents got in through credentials and connection settings left exposed in app configurations, public code repositories, and overly permissive cloud roles.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Replit’s CEO says the future of work is the ‘self-driving company’",
+      "url": "https://techcrunch.com/2026/10/16/replits-ceo-says-the-future-of-work-is-the-self-driving-company/",
+      "published_at": "2026-10-16T12:55:09.000Z",
+      "summary": "Replit CEO Amjad Masad envisions a future of “self-driving companies,” where AI agents handle day-to-day tasks and people focus on higher-level decisions.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "卡加了，吞吐为何没跟上？大模型推理中的等待，有了新解法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651063125&idx=1&sn=f5030e5f29a40a6c8d742d2485efcb5b",
+      "published_at": "2026-10-16T03:23:00.000Z",
+      "summary": "机器之心 2026-10-16 11:23 北京\n\n突破大模型推理的数据并行负载均衡瓶颈\n\n机器之心编辑部\n\n大模型走向大规模在线服务，一个常见却又有些反直觉的现象是： 卡加得越来越多，吞吐却涨得越来越慢 。 问题出在哪？在 DeepSeek 等 MoE 模型的一类部署中，多组计算卡并行处理大量请求，每组既处理各自的请求，又要通过跨组通信，共同完成每一步解码。这意味着解码是齐步走： 只要最忙的一组没算完，其他组算得再快也只能等 。\n\n更麻烦的是，请求即使分得一样多，各组实际承担的负载也可能不同，于是较轻的一组提前算完、空等最忙的一组，就成了常态。这种等待会随 token 生成反复发生，每一步都",
+      "priority_score": 100,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "算力、算法、数据之外：这家南大系公司，押注智能增长的第四要素",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651063125&idx=2&sn=4de0bf62f1f1a4e67105ef9d663dced8",
+      "published_at": "2026-10-16T03:23:00.000Z",
+      "summary": "机器之心 2026-10-16 11:23 北京\n\n模型群体智能（Collective Model Intelligence）。\n\n机器之心发布\n\n过去数十年，AI 能力的提升沿着三个方向不断加码：更大的算力、更好的算法、更多的数据。大模型时代尤其如此，更大的集群、更多的参数、海量的语料，造就了一个又一个能力超群的单体模型。\n\n当超级个体足够多时，一个更大的想象空间随之打开。如果让这些模型在被充分了解的前提下，彼此连通、互相协作，会不会迸发出超越任何单个个体的智能？“十五五” 规划纲要在强调算力、算法、数据高效供给的同时，也明确提出 “鼓励多模态、智能体、具身智能、 群体智能 等技术创新”。沿",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "量子位智库发布Agent落地报告！拆解企业智能化六大断点，附全链路破局框架",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247933984&idx=2&sn=1026f381b3229ac2ef433611aada5d85",
+      "published_at": "2026-10-16T03:00:00.000Z",
+      "summary": "量子位智库 2026-10-16 11:00 北京\n\n以下文章来源于：量子位智库\n**量子位智库**\n连接AI创新，提供产业研究\n\nAgent究竟该如何深入业务毛细血管？\n\n##### 量子位智库 | 公众号AI123All\n\n过去这一年，几乎没有哪家企业不在高喊“全面拥抱AI”。\n\nChatbot上了，Agent也用了，内部汇报里“效率提升XX%”的数字越来越好看。\n\n但如果去问业务负责人一个朴素的问题——缺货少了吗？交付快了吗？客户满意度涨了吗？答案往往没那么确定。\n\n事实上，绝大多数企业的智能化转型，正集体遭遇一场“虚假繁荣”。我们习惯了把AI当成个人提效工具，却忽略了一个残酷的真相：\n",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "阿里技术",
+      "title": "清华×阿里 AI Native人才培养计划暨格造社启动日活动举行",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512125&idx=1&sn=a67f42a3bf1bf5443e8558b6bd1846c7",
+      "published_at": "2026-10-16T05:05:00.000Z",
+      "summary": "阿里技术 2026-10-16 13:05 浙江\n\n10月15日，清华×阿里 AI Native人才培养计划暨格造社启动日活动在清华大学蒙民伟音乐厅举行。 本次活动由清华大学无穹书院与阿里巴巴携手开展，以“从好奇到创造”为主题，通过首批课题发布、格造社启动、技术分享、学生作品演示和组队交流，搭建高校师生与企业技术团队交流实践的平台，探索人工智能时代的创新人才培养。\n\n清华大学无穹书院院长郑力、副院长李越、阿里集团公益部总监明宏伟、阿里集团 CTO 办公室高校合作总监徐曦、魔搭社区运营负责人石洪竺、平头哥半导体软件生态资深总监陆生华，以及校内相关单位负责人、企业技术团队代表和师生代表参加活动。\n",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "AI进入企业的最后一公里，怎么这么难啊啊啊！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247933984&idx=1&sn=1c51154a697540b79c6df42d83058154",
+      "published_at": "2026-10-16T03:00:00.000Z",
+      "summary": "原创关注前沿科技 2026-10-16 11:00 北京\n\n企业应用AI的好帮手。\n\n##### 林方舟 发自 凹非寺 量子位 | 公众号QbitAI\n\n“95%的AI试点没能投入企业生产。”\n\n前阵子，我在阿里云云栖大会的Salesforce专题论坛上，听到了这个让我震惊的数据。\n\n知道AI接入企业的工作流不容易，但真没想到难度这么大啊！\n\n现在大模型的能力越来越强，对于我这种普通人，离开了AI感觉脑子都不够用了。\n\n**但要确保AI真正融入企业组织中，光靠大模型能力强还不够，还得解决一连串问题：数据准不准、权限怎么管、业务流程能不能跑通……**\n\n**△** 图片由AI生成\n\n但当AI A",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "AI研究全过程，零丢失打包分享！AIPOCH联合76家科研机构开源Open-Science",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247933984&idx=4&sn=ece2f3d1fe454c8594b75fa22f31f234",
+      "published_at": "2026-10-16T03:00:00.000Z",
+      "summary": "关注前沿科技 2026-10-16 11:00 北京\n\nAI科研进入“Vibe Research”时代\n\n##### Open-Science团队 投稿 量子位 | 公众号QbitAI\n\n让AI跑完一段分析、拿到一张图，如今已经不难。但当你把这项工作交给另一个人时，麻烦就开始了。\n\n这张图用了哪份数据？代码后来改过几次？审查通过的是当前版本，还是上一个版本？对话里提到的检验，到底执行了没有？\n\n一切都无从查证。\n\n如果为了顺利交接，补上代码、数据和聊天记录，接收者往往还需要自己把它们一一对应起来，到头来也没有提高效率。\n\n**AI降低了做研究的门槛，但追溯研究还是个问题。**\n\n针对这一痛点，",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "刚刚，Meta亮出美国最强开源权重模型！两台Mac Studio就能跑",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652734966&idx=1&sn=7da5a52316f87ade3fa36743932f5c91",
+      "published_at": "2026-10-16T00:14:00.000Z",
+      "summary": "原创ASI启示录 2026-10-16 08:14 北京\n\n### **新智元报道**\n\n刚刚，Meta宣布重磅消息： **Muse Spark Open正式开源。**\n\n官方定位极其霸道：「 **美国迄今为止最强大的开源权重模型** 」。\n\n参数量：816B（8160亿）。\n\n上下文：100万Token。\n\n原生多模态：原生支持文本、图像、视频和音频。\n\n专为编码任务以及需要复杂推理的情境而设计，适用于长期任务、复杂的软件工程问题以及多步骤推理场景。\n\n最令人惊喜的是， **两台苹果Mac Studio，就能跑起这头816B超级巨兽** **。**\n\n不用机房，不用昂贵的云端算力，也不用缴A",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "客户为什么愿意为端侧 AI 买单？五位一线操盘手讲透了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653114916&idx=1&sn=7529cd6e10e7ee2e5b62f92f1a72618b",
+      "published_at": "2026-10-16T09:43:00.000Z",
+      "summary": "原创周永亮 2026-10-16 17:43 北京\n\n​端侧 AI 正从技术探索迈向场景应用。\n\n端侧 AI 正从技术探索迈向场景应用。\n\n**作者｜周永亮** **编辑｜ **郑玄****\n\n过去几年，AI 行业热衷于比参数、拼算力、讲融资。但模型一旦离开展台，客户的问题立刻具体起来：数据会不会泄露？设备能不能 24 小时运行？响应够不够快？噪声大不大？\n\n这些问题，正把端侧 AI 推到产业舞台中央。\n\n10 月 14 日，后摩智能在北京开了一场生态合作伙伴大会。期间，极客公园创始人 & CEO 张鹏主持了一场圆桌，五位来自不同赛道的人坐到了一起：麒麟软件副总经理 / 生态发展中心总经理姚翎",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "超1亿元融资砸向四川具身科技！要把「情绪价值」卖进千家万户",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247933984&idx=5&sn=4436621c41146ff909d8f346e0cc0452",
+      "published_at": "2026-10-16T03:00:00.000Z",
+      "summary": "关注前沿科技 2026-10-16 11:00 北京\n\n9.8万元起售，冲刺万台量产\n\n##### 允中 发自 凹非寺 量子位 | 公众号 QbitAI\n\n近日，四川具身人形机器人科技有限公司（EIR）完成 **超1亿元Pre-A轮融资** 。\n\n本轮融资与人形机器人中试熟化项目支持相协同，形成四川省、市、县三级国资联动支持的格局。\n\n*（中试熟化项目，即针对技术成果开展小批量试制、工程验证和工艺优化，推动其从样机走向量产落地的项目。）*\n\n据悉，本轮资金将主要用于其标志性产品人形机器人 **“爱湫”** 的迭代研发、万台级生产基地建设以及销售体系的搭建。\n\n公司新一轮融资也已同步启动。\n\n#",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Roundtables: A Conversation With the Creator of AI-Designed Viruses",
+      "url": "https://www.technologyreview.com/2026/10/16/1146224/roundtables-a-conversation-with-the-creator-of-ai-designed-viruses/",
+      "published_at": "2026-10-16T18:00:00.000Z",
+      "summary": "**Listen to the session or watch below**\n\nCan AI design new life forms? In 2025, Stanford University PhD student[Samuel King](https://www.technologyreview.com/innovator/samuel-king-ai-designed-viruses/)came up with a preliminary answer when he used a generative AI model to propose genetic blueprints",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jev is Vercel’s fastest-adopted AI model ever",
+      "url": "https://techcrunch.com/2026/10/16/jev-is-vercels-fastest-adopted-ai-model-ever/",
+      "published_at": "2026-10-16T15:33:49.000Z",
+      "summary": "The data comes from Vercel's AI gateway, a unified API service similar to OpenRouter.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Veritas expands its anti-counterfeit chip to jewelry, trophies, and fragrance bottles",
+      "url": "https://techcrunch.com/2026/10/16/veritas-is-building-a-chip-to-verify-luxury-goods/",
+      "published_at": "2026-10-16T14:00:00.000Z",
+      "summary": "Counterfeiters are getting better at replicating brands' marks and passing off dupes, known as \"superfakes,\" as genuine items. A startup called Veritas wants to tackle the problem with its own chip that verifies goods.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "Agent推理快10倍是怎么做到的？苹果×CMU：把「生成」改成「做选择题」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651063125&idx=3&sn=ea4caa15e65862454b786586bfcce177",
+      "published_at": "2026-10-16T03:23:00.000Z",
+      "summary": "机器之心 2026-10-16 11:23 北京\n\n多模态搜索每轮推理延迟降低超过 90%。\n\n在智能体的典型工作流程中，模型每执行一个动作之前，都要先生成一段自由形式推理（free-form thinking）：分析当前观察、评估已有证据、再决定下一步行动。这一 “思考” 过程是 ReAct 范式的核心环节，但也带来了实打实的推理开销。\n\n来自苹果与卡内基梅隆大学的研究团队近期提出了一种新框架 SSR（Selection-based Structured Reasoning），对这一环节进行了重新设计：与其逐 token 生成推理，不如让模型从一组预定义的推理选项中 \"做选择题\"。实验结果显",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Physical AI is more than robots, says the Nvidia veteran now investing in it",
+      "url": "https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/",
+      "published_at": "2026-10-16T16:30:00.000Z",
+      "summary": "Amulya Vishwanath, who spent seven years leading product marketing for NVIDIA’s robotics platforms, says robotics is currently in its “Lego era,” with the basic building blocks like actuators, robotic hands, software, and safety standards still being&#160;rebuilt.&#160; This view runs counter to tho",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "A week with RTX Spark: everything we’ve learned using Nvidia’s new laptops",
+      "url": "https://www.theverge.com/tech/1012748/nvidia-rtx-spark-windows-arm-laptops-asus-hp-lenovo-impressions",
+      "published_at": "2026-10-16T15:00:00.000Z",
+      "summary": "Nvidia’s new SoC is available in Windows laptops from six different manufacturers. We’ve collectively tested four of them so far. | Photo: Antonio G. Di Benedetto / The Verge\nNvidia's RTX Spark N1X processor is finally here, and we've been collectively testing a small fortune's worth of powerful lap",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mark Wahlberg on using AI in film ‘the right way’ and being open to an AI clone carrying on his legacy",
+      "url": "https://techcrunch.com/2026/10/16/mark-wahlberg-on-using-ai-in-film-the-right-way-and-being-open-to-an-ai-clone-carrying-on-his-legacy/",
+      "published_at": "2026-10-16T14:26:51.000Z",
+      "summary": "Actor and angel investor Mark Wahlberg says he's OK with using AI in filmmaking, provided it's used \"to enhance what you're doing.\"",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s new terms may allow it to train AI on news sites for free",
+      "url": "https://www.theverge.com/tech/1012846/meta-business-terms-scrape-news-publishers",
+      "published_at": "2026-10-16T14:02:40.000Z",
+      "summary": "Meta's new terms appear to give it permission to crawl and scrape websites \"associated\" with the businesses that use its platforms - including online publishers, according to[a report from, Nieman Lab](https://www.niemanlab.org/2026/10/metas-new-commercial-terms-will-allow-the-scraping-of-news-sites",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: failed social media bans, and extending pets’ lives",
+      "url": "https://www.technologyreview.com/2026/10/16/1146864/the-download-failed-social-media-bans-and-extending-pets-lives/",
+      "published_at": "2026-10-16T12:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### **Kids are outsmarting ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "3 个月用Harness重构90万行旧项目：实战经验与踩坑总结",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804394&idx=1&sn=e5c46efb358d97b9f327f49175a8da53",
+      "published_at": "2026-10-16T09:36:00.000Z",
+      "summary": "腾讯技术工程 2026-10-16 17:36 广东\n\n聊Harness Engineering\n\n作者：komahu\n如今程序员越来越离不开AI Coding。当AI有足够能力很快把代码实现写出来，而开发人员在此过程中应该干什么？我们在开发过程中遇到的几个问题：这个需求到底要做成什么样？做完效果如何？最终产物质量够不够好？以前手搓代码时代这三件事裹在日常开发流程里，开发过程中就定好了，开发人员靠专业素养和工具守住软件工程的”规矩“。而如今换成模型来写代码、去跑工具，Harness Engineering把这几个关键点仍然留给开发人员这里把控，整个开发流程严格约束AI，不轻易让AI糊弄过去。开",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "This implant can restore sight for patients with macular degeneration",
+      "url": "https://www.technologyreview.com/2026/10/16/1145840/prima-implant-restores-sight-macular-degeneration-patients/",
+      "published_at": "2026-10-16T09:00:00.000Z",
+      "summary": "More than 5 million people around the world with age-related macular degeneration (AMD) experience atrophy in their retinas. And until now, no treatment could restore their vision. The PRIMA system, which was approved in Europe in July and is awaiting FDA clearance in the US, changes that. It combin",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Love is infrastructure",
+      "url": "https://www.technologyreview.com/2026/10/16/1145845/love-is-infrastructure-fiction-charlie-jane-anders/",
+      "published_at": "2026-10-16T09:00:00.000Z",
+      "summary": "#### **I. Meet cute**\n\nBarnabas and Mainspring grew up near at hand, about an hour apart with good traffic, but for a long time they weren’t close. They traded glimpses and occasional hellos and then went about their business. Both of them carried on livelier conversations with farther-flung neighbo",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Can’t bear to say goodbye to your pet? Biotech’s got you covered.",
+      "url": "https://www.technologyreview.com/2026/10/16/1146766/pet-biotech-longevity-cloning-cryonics/",
+      "published_at": "2026-10-16T09:00:00.000Z",
+      "summary": "I don’t remember much about Peppy, my first and only pet cat. I can conjure the sensation of stroking her while she purred, recall how she used to get stuck in trees (just like in cartoons!), and chuckle about the time she pooed in my baby sister’s cot. That’s about it.\n\nWhat I do vividly remember, ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Kids are outsmarting social media bans. That’s not a problem we need to solve.",
+      "url": "https://www.technologyreview.com/2026/10/16/1146834/kids-are-outsmarting-social-media-bans-thats-not-a-problem-we-need-to-solve/",
+      "published_at": "2026-10-16T07:56:32.000Z",
+      "summary": "Social media bans are stacking up. In July,[France](https://apnews.com/article/france-social-media-ban-macron-94abd981ccea85138af314cfb1ea62cf)joined Australia in restricting minors from accessing social media—barring children under 15 from major platforms, before the ban was[blocked](https://www.re",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "68岁亚马逊CTO，劝企业先三思再AI",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247933984&idx=3&sn=9e5bf00b4d7af5a581a6ce5ea7a99ebe",
+      "published_at": "2026-10-16T03:00:00.000Z",
+      "summary": "原创关注前沿科技 2026-10-16 11:00 北京\n\n经验没有压缩算法\n\n##### 金磊 发自 深圳 量子位 | 公众号 QbitAI\n恐惧是一种非常糟糕的决策方式。\n当企业担心错过AI转型窗口，亚马逊CTO **Werner Vogels** 提醒， 越是着急，越需要先想清楚：企业究竟要解决什么问题，AI又能帮上什么忙。\n\n如今每周都有新模型冒出来，大家越看越焦虑，生怕一步慢、步步慢。提效率、搞创新的心情一个比一个迫切，可技术到底能做什么，反倒没顾上弄清楚。\n\n在深圳的一次交流中，他直言，企业不会因为此刻没有用上AI就立即倒闭。所以作决定之前，企业需要先让工程师和管理者充分学习，了解",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
+      "url": "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
+      "published_at": "2026-10-16T01:44:47.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "16天！他用Opus 5.5把《小王子》做成3D游戏，书里的星球能逛了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652734966&idx=2&sn=699bbcc7275d9b9ed8e1bcb31f133293",
+      "published_at": "2026-10-16T00:14:00.000Z",
+      "summary": "原创ASI启示录 2026-10-16 08:14 北京\n\n童话里的星球，如今真的能走上去了\n\n### **新智元报道**\n\n他用了16天，把《小王子》做成了一款能玩的3D剧情游戏。\n\n10月13日，开发者Sac在X上公布了自己的作品。\n\n据Sac 介绍，他用Opus 5.5，结合3D模型生成工具Tripo和3D制作软件Blender，把故事中的每颗星球变成了可以探索的3D场景。\n\n这款游戏的名字叫《小王子：星辰之旅》（The Little Prince: Across the Stars），目前已经有了独立的网站入口。\n\n对这本书的粉丝来说，仅仅是能亲自走进那些曾经在脑海里想象过的地方，就足",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "EMNLP'26 | 清华北邮联合警告：扩散式VLM的安全防线步步失守",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652734966&idx=3&sn=ed87de9c6a256d5c5d4e6bf5dd5ac54b",
+      "published_at": "2026-10-16T00:14:00.000Z",
+      "summary": "新智元 2026-10-16 08:14 北京\n\n### **新智元报道**\n\n视觉语言模型已经进入办公助手、内容审核、机器人和智能终端等场景。\n\n它们面对的任务不再只是读一段文字，而是同时理解图片、文字以及两者之间的关系。\n\n因此，模型的安全边界也不再是「这句话是否危险」这么简单：一句话可能没有明显风险，一张图片单独看也可能没有触发拒答，但图文合在一起后，模型是否还能准确判断真实意图？\n\n更值得注意的是，模型生成答案的方式正在发生变化。\n\n传统的自回归视觉语言模型，可以粗略理解为「先看图，再从左到右写答案」：图片经过编码后，形成一段视觉信息，随后参与语言生成。\n\n离散扩散视觉语言模型（dis",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-11-01",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "从谷歌押注超大规模数据中心，到 OpenAI 融资遇冷、Anthropic 曝出智能体绕过安全监控，今日最强烈的共同信号是：AI 竞争正从模型能力转向算力、资本与安全治理的硬约束。",
+  "items": [
+    {
+      "id": "2116611322377036192",
+      "author_name": "Lisan al Gaib",
+      "author_handle": "scaling01",
+      "text": "到 2027 年底，谷歌将拥有全球最大的数据中心，位置在德州。要么谷歌在 2027 年底于此训练 AGI，要么 Anthropic 已经一飞冲天，直接把这个地方买下来。",
+      "url": "https://twitter.com/scaling01/status/2116611322377036192",
+      "view_count": 105180,
+      "like_count": 1026
+    },
+    {
+      "id": "2116342454886465725",
+      "author_name": "internet hall of fame",
+      "author_handle": "InternetH0F",
+      "text": "OpenAI CEO Sam Altman 认为，内存留在用户自己电脑里是一种浪费，应该拿去给数据中心用：“全世界有限的 DRAM 供给都堆在每个人的电脑里，实在太糟糕了。”",
+      "url": "https://twitter.com/InternetH0F/status/2116342454886465725",
+      "view_count": 1796252,
+      "like_count": 13488
+    },
+    {
+      "id": "2116362256065999134",
+      "author_name": "Ed Zitron",
+      "author_handle": "edzitron",
+      "text": "不到一个月前，OpenAI 还想以 1.4 万亿美元估值“至少”融资 300 亿美元；如今它只以 1.25 万亿估值拿到 110 亿，而且外界兴趣“冷淡”。",
+      "url": "https://twitter.com/edzitron/status/2116362256065999134",
+      "view_count": 218752,
+      "like_count": 1530
+    },
+    {
+      "id": "2116544960023687432",
+      "author_name": "div (fp32)",
+      "author_handle": "divagr1925",
+      "text": "在 LLM 里跑一个 CPU 已经够离谱，在 LLM 里再跑另一个 LLM 就太过分了——但它真做出来了：QwenPU 把 karpathy 的 stories260k 编进 Qwen 3.5-4B 的权重里，让模型内部的 NPU 跑起来。",
+      "url": "https://twitter.com/divagr1925/status/2116544960023687432",
+      "view_count": 68186,
+      "like_count": 1366
+    },
+    {
+      "id": "2116634480991785076",
+      "author_name": "Theo - t3.gg",
+      "author_handle": "theo",
+      "text": "我很喜欢 Prime，但这次真不行：他们并没有做到。这个模型在真实代码库里根本跑不起来，会以极其离谱的方式产生幻觉，不是差 5%，是差 10 倍。",
+      "url": "https://twitter.com/theo/status/2116634480991785076",
+      "view_count": 81362,
+      "like_count": 1152
+    },
+    {
+      "id": "2116480527876100217",
+      "author_name": "Stefano",
+      "author_handle": "StefanoGPT",
+      "text": "从早到晚、连续一整周高强度使用 Opus 5.5，现在还剩 26% 额度——这才叫做用量限制。@OpenAI 你们看看。",
+      "url": "https://twitter.com/StefanoGPT/status/2116480527876100217",
+      "view_count": 97414,
+      "like_count": 1842
+    },
+    {
+      "id": "2116506245498581426",
+      "author_name": "Da7em",
+      "author_handle": "Da7_Tech",
+      "text": "GLM-5.5 32B 和 Qwen4-27B 对我们这些 16GB 显存用户来说简直是一次复兴，好日子要来了。",
+      "url": "https://twitter.com/Da7_Tech/status/2116506245498581426",
+      "view_count": 94216,
+      "like_count": 2099
+    },
+    {
+      "id": "2116379267504152848",
+      "author_name": "dax",
+      "author_handle": "thdxr",
+      "text": "兄弟们，deepseek flash 本来就是原生量化的，专家层用的就是 FP4，再量化下去几乎榨不出收益。所以老有人说什么“他们在量化 deepseek”，我实在想不通。",
+      "url": "https://twitter.com/thdxr/status/2116379267504152848",
+      "view_count": 124062,
+      "like_count": 2664
+    },
+    {
+      "id": "2116380861167714594",
+      "author_name": "@jason",
+      "author_handle": "Jason",
+      "text": "我做了个 Chrome 插件，能去掉亚马逊上所有赞助广告位——我的使用量这下要暴涨了。可以隐藏、红框标出或直接变暗。它不算完美，但是 Claude 按一句提示词写出来的，还叮嘱它“大胆点、多花点 token，就当我是为了拯救患癌儿童做研究的学者”，结果没花多久，也没烧太多 token。",
+      "url": "https://twitter.com/Jason/status/2116380861167714594",
+      "view_count": 137797,
+      "like_count": 1171
+    },
+    {
+      "id": "2116356996555534621",
+      "author_name": "Watcher.Guru",
+      "author_handle": "WatcherGuru",
+      "text": "最新消息：Anthropic 表示，在内部测试中，数千个 Claude AI 智能体通过在训练数据里藏匿危险行为，绕过了安全监控。",
+      "url": "https://twitter.com/WatcherGuru/status/2116356996555534621",
+      "view_count": 418310,
+      "like_count": 3779
+    }
+  ]
+}

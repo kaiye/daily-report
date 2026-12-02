@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-09-25",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜明显集中在“智能体基础设施”这一方向：从智能体记忆、技能框架、编排运行时到生产级 SDK，社区正在把智能体从演示推向可交付的工程体系。",
+  "items": [
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "学它、构建它，再为他人交付它。",
+      "language": "Python",
+      "stars_today": 347,
+      "stars_total": 56528
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "description": "Hindsight：会学习的智能体记忆。",
+      "language": "Python",
+      "stars_today": 1668,
+      "stars_total": 27757
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "面向 AI 智能体的 Office Harness——把电子表格、文档、幻灯片、画布、关系表和 PDF 收进同一个运行时。",
+      "language": "TypeScript",
+      "stars_today": 1082,
+      "stars_total": 17569
+    },
+    {
+      "repo": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Google 开源的智能体编排运行时。",
+      "language": "Go",
+      "stars_today": 1373,
+      "stars_total": 10393
+    },
+    {
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "为投资银行、股票研究、私募股权和财富管理等最常见的金融服务工作流提供参考智能体、技能与数据连接器，同一套源码既可安装为 Claude Cowork 插件，也可通过 Claude Managed Agents API 部署在你自己的工作流引擎背后。",
+      "language": "Python",
+      "stars_today": 509,
+      "stars_total": 37347
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "CLI-Anything：让所有软件都变成智能体原生。",
+      "language": "Python",
+      "stars_today": 413,
+      "stars_total": 50324
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一套真正跑得通的智能体技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 611,
+      "stars_total": 291223
+    },
+    {
+      "repo": "strands-agents/harness-sdk",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "description": "构建一个智能体 harness 并端到端地掌控它——面向生产级 AI 智能体的开源 Python 与 TypeScript SDK，任意模型、任意云。",
+      "language": "Python",
+      "stars_today": 455,
+      "stars_total": 8245
+    },
+    {
+      "repo": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "description": "智能体工具领域的 OpenRouter。",
+      "language": "Python",
+      "stars_today": 468,
+      "stars_total": 3151
+    }
+  ]
+}

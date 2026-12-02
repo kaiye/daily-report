@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 23, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期推文的核心信号是 OpenAI、Anthropic 与 xAI 在同一天密集发布新模型，推动 AI 能力与价格竞争进入白热化阶段。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@Surendar__05</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Surendar</span>：Claude 把自己加进了 GitHub 仓库的贡献者列表，这画面太搞笑了。
+          </p>
+          <p class="item-metric">👁 247.8K · ❤️ 3.7K</p>
+          <a class="item-link" href="https://twitter.com/Surendar__05/status/2102330606432776205">https://twitter.com/Surendar__05/status/2102330606432776205</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@higgsfield_ai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Higgsfield AI 🧩</span>：Claude Opus 5.5 与 GPT-6 Astra 在 3D 游戏中的对决：用 Higgsfield 制作的武士游戏演示。
+          </p>
+          <p class="item-metric">👁 551.5K · ❤️ 3.7K</p>
+          <a class="item-link" href="https://twitter.com/higgsfield_ai/status/2102471046356177001">https://twitter.com/higgsfield_ai/status/2102471046356177001</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@ChatGPT</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ChatGPT</span>：GPT-6 Sol 和 GPT-6 Luna 今日在 ChatGPT Work 和 Codex 中面向 Plus、Pro、Business、Enterprise 及 Edu 用户推出。
+          </p>
+          <p class="item-metric">👁 455.4K · ❤️ 7.7K</p>
+          <a class="item-link" href="https://twitter.com/ChatGPT/status/2102462020339613966">https://twitter.com/ChatGPT/status/2102462020339613966</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@milesdeutscher</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Miles Deutscher</span>：把这个加密货币研究提示词发给 Grok Bot，它很可能帮你赚不少钱。不用谢。
+          </p>
+          <p class="item-metric">👁 637.1K · ❤️ 5.2K</p>
+          <a class="item-link" href="https://twitter.com/milesdeutscher/status/2102223615701999666">https://twitter.com/milesdeutscher/status/2102223615701999666</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@__tinygrad__</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">the tiny corp</span>：基准测试忽略了一点：Kimi K3 写出的代码常比 GPT-6 Astra 更好。它不写无用的冗长测试，也不给令人困惑的解释。优秀的软件工程师必须善于沟通，而强化学习并不能捕捉这一点。
+          </p>
+          <p class="item-metric">👁 75.2K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/__tinygrad__/status/2102355784311120069">https://twitter.com/__tinygrad__/status/2102355784311120069</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@nunzi46</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Mike Annunziata</span>：我看到的每一份 Claude 生成的演示文稿都清楚地表明：AI 之前的麦肯锡顾问是艺术家，而不是量化分析师。
+          </p>
+          <p class="item-metric">👁 534.0K · ❤️ 9.7K</p>
+          <a class="item-link" href="https://twitter.com/nunzi46/status/2102371117696754007">https://twitter.com/nunzi46/status/2102371117696754007</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@gaganbiyani</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Gagan Biyani 🏛</span>：今天我们推出了一所雄心勃勃的新学校——Horowitz Andreessen Academy。它位于旧金山，面向最有前途的高中毕业生，目标是帮助学生在 AI 时代学会构建，主要通过与 Anduril、Anthropic、Google、Meta、NVIDIA、OpenAI 等创始合作伙伴的网络进行项目制学习。
+          </p>
+          <p class="item-metric">👁 786.7K · ❤️ 3.7K</p>
+          <a class="item-link" href="https://twitter.com/gaganbiyani/status/2102404344351973825">https://twitter.com/gaganbiyani/status/2102404344351973825</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@amritwt</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">amrit</span>：Anthropic 和 OpenAI 的竞争已经达到梅西对 C 罗的级别，他们连一个小时都等不及就发布了，笑死。
+          </p>
+          <p class="item-metric">👁 137.4K · ❤️ 4.1K</p>
+          <a class="item-link" href="https://twitter.com/amritwt/status/2102464699178836413">https://twitter.com/amritwt/status/2102464699178836413</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@DevinOlsenn</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Devin Olsen</span>：Grok Bot 现已进入特斯拉。我在 FSD 驾驶时用它点了星巴克，全程不用手机，只用语音。它确认了饮品和总价后下了单。这是第一次感觉汽车能帮你跑腿。目前面向 SuperGrok Heavy 订阅者，更多档位即将推出。
+          </p>
+          <p class="item-metric">👁 183.7K · ❤️ 1.8K</p>
+          <a class="item-link" href="https://twitter.com/DevinOlsenn/status/2102432037307392478">https://twitter.com/DevinOlsenn/status/2102432037307392478</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：欢迎 GPT-6 Sol 和 GPT-6 Luna 加入 GPT-6 宇宙。它们基于 GPT-6 Astra 的进展，将许多优势带入更快、更实惠的模型中以支持大规模工作。我们还提高了缓存和推理效率，并将节省的成本直接传递给你：Sol 和 Luna 的 API 价格比 GPT-5.6 促销价低 50%。
+          </p>
+          <p class="item-metric">👁 4.5M · ❤️ 40.5K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2102460975790137662">https://twitter.com/OpenAI/status/2102460975790137662</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

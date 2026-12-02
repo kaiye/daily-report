@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-11-08",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今天最热的方向是 Agent Skills：多个官方与个人技能仓库集中上榜，AI 智能体的可复用能力层正在快速成型。",
+  "items": [
+    {
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "面向 AI 智能体的浏览器自动化 CLI。",
+      "language": "Rust",
+      "stars_today": 190,
+      "stars_total": 46808
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "一个编码智能体技能，用于多阶段安全审计，产出可独立验证、机器可读的发现结果。",
+      "language": "JavaScript",
+      "stars_today": 2085,
+      "stars_total": 65683
+    },
+    {
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "面向 Google 产品与技术的 Agent Skills。",
+      "language": "Python",
+      "stars_today": 443,
+      "stars_total": 23382
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1100,
+      "stars_total": 317686
+    },
+    {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Agent Skills 的公开仓库。",
+      "language": "Python",
+      "stars_today": 390,
+      "stars_total": 188770
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "开源的 Grok Bot 替代方案，自带可供机器人使用的虚拟机。",
+      "language": "TypeScript",
+      "stars_today": 1955,
+      "stars_total": 16947
+    },
+    {
+      "repo": "zed-industries/zed",
+      "url": "https://github.com/zed-industries/zed",
+      "description": "以思维的速度写代码——Zed 是来自 Atom 和 Tree-sitter 创作者的高性能多人协作代码编辑器。",
+      "language": "Rust",
+      "stars_today": 1114,
+      "stars_total": 94262
+    },
+    {
+      "repo": "ranxianglei/billion-context",
+      "url": "https://github.com/ranxianglei/billion-context",
+      "description": "上下文压缩插件，支持月级长会话（数十亿 token）、小上下文窗口（100K 上下文足够）并节省 token（省 5 倍）。",
+      "language": "TypeScript",
+      "stars_today": 191,
+      "stars_total": 4595
+    },
+    {
+      "repo": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke",
+      "description": "NVIDIA Kubernetes Engine（NVKE），裸金属上 GPU Kubernetes 的管理平面。",
+      "language": "Go",
+      "stars_today": 123,
+      "stars_total": 547
+    }
+  ]
+}

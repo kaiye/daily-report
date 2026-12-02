@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-10-14T00:01:24.817Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-10-13",
+  "source_count": 20,
+  "time_filtered_count": 20,
+  "text_filtered_count": 18,
+  "item_count": 18,
+  "items": [
+    {
+      "id": "2110039860077527293",
+      "text": "Gemini 4️⃣ Argon ✨ is now rolling out globally.\n\nOur frontier model is built for complex, real-world tasks across coding, finance, legal, cybersecurity, and science.\n\nCheck out how you can use Argon in your favorite Google product 🧵 https://t.co/PtoPqbtPel",
+      "createdAt": "Tue Oct 13 16:07:59 +0000 2026",
+      "viewCount": 68562,
+      "likeCount": 1413,
+      "retweetCount": 124,
+      "author": {
+        "userName": "GoogleAI",
+        "name": "Google AI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/GoogleAI/status/2110039860077527293",
+      "is_official": true
+    },
+    {
+      "id": "2110047081414987957",
+      "text": "New on our Engineering blog: Creating in-house source control. \n\nIn May, we merged around 2,500 code changes per day. In September, we merged more than 30,000 per day. As a result, we became bottlenecked by developer infrastructure built for human (rather than agent) scale.  \n\nHere, we share how we built a new version control system—and fully migrated our monorepo from git—in five months: https://t.co/wzNkwHs7IN",
+      "createdAt": "Tue Oct 13 16:36:41 +0000 2026",
+      "viewCount": 2594663,
+      "likeCount": 13996,
+      "retweetCount": 1184,
+      "author": {
+        "userName": "AnthropicAI",
+        "name": "Anthropic",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/AnthropicAI/status/2110047081414987957",
+      "is_official": true
+    },
+    {
+      "id": "2109978626124898587",
+      "text": "You already gave the LLM the answer. So why is it writing it out from scratch?\n\nIntroducing a new AI model architecture: Constrained Decoding Models (CDMs)\n\nLLMs were built to write. Most production workloads just need an answer: fast, consistent, and affordable.\n\nCDMs are purpose-built for 1 task each. They read your input once and skip the token-by-token generative loop that makes LLMs slow and expensive.\n\nNot just a decision model, but a family of 3 CDMs live today:\n\n• Classify: define your labels and get back a calibrated probability + reason for each. Used for routing, tagging, and intent detection.\n • Extract: describe the entities in natural language and get back well-formed JSON with confidence scores + citations. Used for web scraping, document processing, and PII redaction.\n • Summarize: pass in long text, images, or PDFs and get back a consistent summary under 1,000 tokens. Used for context compaction, metadata generation, and transcript digests.\n\nBuilt for production:\n\n• 1M tokens of multimodal (text + image) input, 31x larger than Jev\n • 77.2% on DecisionBench vs Jev's 72%\n • 200x faster, 467x cheaper than frontier LLM APIs\n • $0.05/M input tokens. Output is free (yes, even for summarize)\n\nLive on your favorite platforms today:\n @OpenRouter @vercel_dev @LiteLLM @LangChain  @TrustedRouter @itsArthurAI @useRouterPlus\n\nGet 50M input tokens for free (for the first 50 hours) at link below 👀",
+      "createdAt": "Tue Oct 13 12:04:40 +0000 2026",
+      "viewCount": 884459,
+      "likeCount": 1481,
+      "retweetCount": 1635,
+      "author": {
+        "userName": "neal_k_patel",
+        "name": "Neal Patel",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/neal_k_patel/status/2109978626124898587",
+      "is_official": false
+    },
+    {
+      "id": "2110123302777995538",
+      "text": "Cool Grok @Bot use case",
+      "createdAt": "Tue Oct 13 21:39:34 +0000 2026",
+      "viewCount": 659022,
+      "likeCount": 1491,
+      "retweetCount": 205,
+      "author": {
+        "userName": "elonmusk",
+        "name": "Elon Musk",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/elonmusk/status/2110123302777995538",
+      "is_official": false
+    },
+    {
+      "id": "2110039322229649783",
+      "text": "The moment you've been waiting 4…\n\nOur new frontier model, Gemini 4 Argon, is rolling out now in the Gemini app to bring your most complex ideas into reality.\n\nSee how Gemini 4 Argon and our latest updates across the Gemini app help you get the most out of every prompt. 🧵",
+      "createdAt": "Tue Oct 13 16:05:51 +0000 2026",
+      "viewCount": 623877,
+      "likeCount": 5206,
+      "retweetCount": 550,
+      "author": {
+        "userName": "GeminiApp",
+        "name": "Google Gemini",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/GeminiApp/status/2110039322229649783",
+      "is_official": true
+    },
+    {
+      "id": "2110151780478927344",
+      "text": "Day 9/\n\nWe've rolled out optimizations to how we store state on disk for the chatgpt &amp; codex desktop app that should reduce the amount stored on disk by 60%. Small ship but we've heard enough feedback about power users running out of disk space.",
+      "createdAt": "Tue Oct 13 23:32:43 +0000 2026",
+      "viewCount": 75939,
+      "likeCount": 2556,
+      "retweetCount": 81,
+      "author": {
+        "userName": "thsottiaux",
+        "name": "Tibo",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/thsottiaux/status/2110151780478927344",
+      "is_official": false
+    },
+    {
+      "id": "2110124896089260384",
+      "text": "Latest upgrades to Grok @Bot",
+      "createdAt": "Tue Oct 13 21:45:54 +0000 2026",
+      "viewCount": 581356,
+      "likeCount": 1861,
+      "retweetCount": 226,
+      "author": {
+        "userName": "elonmusk",
+        "name": "Elon Musk",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/elonmusk/status/2110124896089260384",
+      "is_official": false
+    },
+    {
+      "id": "2109811974804852962",
+      "text": "Give Grok @Bot your hardest tasks",
+      "createdAt": "Tue Oct 13 01:02:27 +0000 2026",
+      "viewCount": 1589645,
+      "likeCount": 5844,
+      "retweetCount": 852,
+      "author": {
+        "userName": "elonmusk",
+        "name": "Elon Musk",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/elonmusk/status/2109811974804852962",
+      "is_official": false
+    },
+    {
+      "id": "2110127808718741920",
+      "text": "All Grok @Bots get their own email address and can help analyze and summarize your email box too",
+      "createdAt": "Tue Oct 13 21:57:28 +0000 2026",
+      "viewCount": 593887,
+      "likeCount": 1654,
+      "retweetCount": 239,
+      "author": {
+        "userName": "elonmusk",
+        "name": "Elon Musk",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/elonmusk/status/2110127808718741920",
+      "is_official": false
+    },
+    {
+      "id": "2109820513954705748",
+      "text": "Grok @Bot is this good",
+      "createdAt": "Tue Oct 13 01:36:23 +0000 2026",
+      "viewCount": 3134320,
+      "likeCount": 5329,
+      "retweetCount": 630,
+      "author": {
+        "userName": "elonmusk",
+        "name": "Elon Musk",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/elonmusk/status/2109820513954705748",
+      "is_official": false
+    },
+    {
+      "id": "2109958813868573167",
+      "text": "Jack Clark of Anthropic now thinks it's more likely we see full RSI become possible in 2027 than in 2028. https://t.co/ttga3JItKY",
+      "createdAt": "Tue Oct 13 10:45:57 +0000 2026",
+      "viewCount": 259418,
+      "likeCount": 1551,
+      "retweetCount": 158,
+      "author": {
+        "userName": "robertwiblin",
+        "name": "Rob Wiblin",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/robertwiblin/status/2109958813868573167",
+      "is_official": false
+    },
+    {
+      "id": "2109832818536890732",
+      "text": "Used Muse Wonder for 5 hours. \nWas gonna make a video. \nNo need, back to codex and claude code.",
+      "createdAt": "Tue Oct 13 02:25:17 +0000 2026",
+      "viewCount": 112315,
+      "likeCount": 1683,
+      "retweetCount": 20,
+      "author": {
+        "userName": "rileybrown",
+        "name": "Riley Brown",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/rileybrown/status/2109832818536890732",
+      "is_official": false
+    },
+    {
+      "id": "2110067543507689886",
+      "text": "BREAKING: Anthropic has said that rogue AI agents may \"self-replicate\" to hijack smart devices such as ovens and TVs",
+      "createdAt": "Tue Oct 13 17:58:00 +0000 2026",
+      "viewCount": 486489,
+      "likeCount": 3366,
+      "retweetCount": 516,
+      "author": {
+        "userName": "unusual_whales",
+        "name": "unusual_whales",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/unusual_whales/status/2110067543507689886",
+      "is_official": false
+    },
+    {
+      "id": "2110098474767450208",
+      "text": "OpenAI's offices were bugged by an employee. The employee has been terminated. The FBI has made an arrest. Detective Astra with the assist.",
+      "createdAt": "Tue Oct 13 20:00:54 +0000 2026",
+      "viewCount": 76623,
+      "likeCount": 1409,
+      "retweetCount": 65,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2110098474767450208",
+      "is_official": false
+    },
+    {
+      "id": "2109962875393765458",
+      "text": "This was nearly a perfect one-shot prompt too. Only additional prompt was \"Insert sig/text/date where the cursor is\". Then just wrapped it up and sent it. What a time to be alive!",
+      "createdAt": "Tue Oct 13 11:02:05 +0000 2026",
+      "viewCount": 43446,
+      "likeCount": 1222,
+      "retweetCount": 28,
+      "author": {
+        "userName": "dhh",
+        "name": "DHH",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/dhh/status/2109962875393765458",
+      "is_official": false
+    },
+    {
+      "id": "2110031945484931116",
+      "text": "Significant update from Jack Clark this morning. His RSI timelines have moved up. He now says it is likely that full RSI will become possible in 2027, and that creativity was the last piece. I think we are less than six months away from closing the loop. https://t.co/bN2iyk0cKz",
+      "createdAt": "Tue Oct 13 15:36:32 +0000 2026",
+      "viewCount": 73457,
+      "likeCount": 1596,
+      "retweetCount": 155,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2110031945484931116",
+      "is_official": false
+    },
+    {
+      "id": "2110128761471655978",
+      "text": "Assign Grok @Bot to your phone button for instant access",
+      "createdAt": "Tue Oct 13 22:01:15 +0000 2026",
+      "viewCount": 688927,
+      "likeCount": 1833,
+      "retweetCount": 229,
+      "author": {
+        "userName": "elonmusk",
+        "name": "Elon Musk",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/elonmusk/status/2110128761471655978",
+      "is_official": false
+    },
+    {
+      "id": "2110122373793853812",
+      "text": "Still thinking about this incredible tweet https://t.co/E9zOyhOHBW",
+      "createdAt": "Tue Oct 13 21:35:52 +0000 2026",
+      "viewCount": 76086,
+      "likeCount": 4614,
+      "retweetCount": 208,
+      "author": {
+        "userName": "pitdesi",
+        "name": "Sheel Mohnot",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/pitdesi/status/2110122373793853812",
+      "is_official": false
+    }
+  ]
+}

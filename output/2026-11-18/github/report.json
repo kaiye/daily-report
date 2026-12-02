@@ -1,0 +1,112 @@
+{
+  "report_date": "2026-11-18",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热门方向集中在 AI 编码智能体生态：技能包、工作流编排与 agent 交互协议成为最密集的更新热点。",
+  "items": [
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包：82 个技能、15 个斜杠命令、覆盖 24 类核心漏洞的 681 条公开报告模式，另附企业身份与基础设施攻击矩阵。",
+      "language": "Python",
+      "stars_today": 1005,
+      "stars_total": 9223
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "能在 Reddit、X、YouTube、HN、Polymarket 和网页上研究任意话题，再综合出有依据摘要的 AI agent 技能。",
+      "language": "Python",
+      "stars_today": 696,
+      "stars_total": 69028
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "在阿里巴巴规模下久经考验的安全、快速、高效代码审查工具：确定性流水线加 LLM Agent 的混合架构，精确到行的评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars_today": 763,
+      "stars_total": 53710
+    },
+    {
+      "repo": "Tencent/LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "description": "面向编码智能体交付的自托管工作流，用脚本和人工审批环节编排 CodeBuddy、Codex 与 Claude Code，并包含给编码助手的本地工作流。",
+      "language": "Go",
+      "stars_today": 591,
+      "stars_total": 3107
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "用 Univer Office SDK 打造你自己的 AI 办公套件，把编辑、计算、协作和文件处理能力带给用户与 AI agent，构建在可扩展的开源内核之上。",
+      "language": "TypeScript",
+      "stars_today": 1774,
+      "stars_total": 28887
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "配合 Stitch MCP 服务器使用的 Agent Skills 库，每个技能都遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。",
+      "language": "TypeScript",
+      "stars_today": 350,
+      "stars_total": 10087
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 201,
+      "stars_total": 16887
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "确实行之有效的 agentic 技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 1917,
+      "stars_total": 319307
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI：Agent 与用户交互协议，把 Agent 带入前端应用。",
+      "language": "TypeScript",
+      "stars_today": 1445,
+      "stars_total": 19981
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "让你持续跟进并掌控 agent 的工作空间：塑造、决策、规划、标注、审查代码、与团队共享，并把所有反馈一键发给 agent。",
+      "language": "TypeScript",
+      "stars_today": 691,
+      "stars_total": 13057
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "agent harness 性能优化系统：为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全与研究优先的开发方式。",
+      "language": "JavaScript",
+      "stars_today": 883,
+      "stars_total": 305483
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 仅用 2 小时从零训练一个 64M 参数的大语言模型！",
+      "language": "Python",
+      "stars_today": 192,
+      "stars_total": 65939
+    },
+    {
+      "repo": "google-research/paper-orchestra",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "description": "PaperOrchestra 是一个多智能体框架，用于自动撰写 AI 研究论文。",
+      "language": "Python",
+      "stars_today": 1072,
+      "stars_total": 2958
+    }
+  ]
+}

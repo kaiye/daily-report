@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">OCT 28, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期最核心的共同信号是 AI 正同时向更逼真的世界模型、更高效的端侧推理和可验证的数学研究突破推进，并引发对实验室竞争与治理透明度的讨论。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@GoogleDeepMind</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google DeepMind</span>：这是 Genie 4，我们迄今最逼真、可交互的世界模型。你可以实时探索动态环境，观察场景如何响应、发出声音，以及其中人物如何移动、反应和说话。
+          </p>
+          <p class="item-metric">👁 1.5M · ❤️ 14.2K</p>
+          <a class="item-link" href="https://twitter.com/GoogleDeepMind/status/2115114028338962672">https://twitter.com/GoogleDeepMind/status/2115114028338962672</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@liquidai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Liquid AI</span>：Liquid AI 发布 LFM3 系列：采用三混合架构与多模态编码器，覆盖文本、音频、视觉和全模态，共 6 个模型实例；其中 LFM3-VL-2B 以 1.9B 参数对标更大模型，LFM3-1.7B 在设备智能帕累托前沿登顶，并可在单 GPU 上微调。
+          </p>
+          <p class="item-metric">👁 830.1K · ❤️ 4.2K</p>
+          <a class="item-link" href="https://twitter.com/liquidai/status/2115128329003303107">https://twitter.com/liquidai/status/2115128329003303107</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@_avichawla</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Avi Chawla</span>：本地 LLM 推理大突破：新引擎 uzu 在 M5 MacBook Pro 上跑 Qwen3.5 9B 达 92.1 tokens/s，约为 llama.cpp 的 4 倍；它用 DFlash 草稿器与 Weaver 适配器做多 token 推测解码，再由主模型一次验证整棵树，从而突破内存带宽上限。
+          </p>
+          <p class="item-metric">👁 86.6K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/_avichawla/status/2115010493899502058">https://twitter.com/_avichawla/status/2115010493899502058</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@rishabhkio</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Rishabh Karnawat</span>：OpenAI 内部模型据称找到算法，能显著快于指数时间假说（ETH）所允许的速度求解 3-SAT，并用 Lean 验证了证明；ETH 提出者 Impagliazzo、Paturi 与 Ryan Williams 正主导评审。若成立，大量以 ETH 为基础的理论结果需要重审。
+          </p>
+          <p class="item-metric">👁 1.2M · ❤️ 14.9K</p>
+          <a class="item-link" href="https://twitter.com/rishabhkio/status/2114892366586823133">https://twitter.com/rishabhkio/status/2114892366586823133</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：数学与人工智能顾问小组（被戏称为“数学最高委员会”）呼吁立即公开昨天公告中 Yang–Mills 相关的 AI 输出。
+          </p>
+          <p class="item-metric">👁 41.4K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2115079171693240337">https://twitter.com/AndrewCurran_/status/2115079171693240337</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：Andrew Curran 推测：Claude 是论文唯一署名作者，可能意味着 Mythos 5.5 已能自主选择并解决开放问题；Anthropic 或许在囤积多项发现，准备随 Fable 5.5 和 IPO 宣传一起放出，与 OpenAI 的科学公告正面竞争。
+          </p>
+          <p class="item-metric">👁 65.1K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2115145074132898110">https://twitter.com/AndrewCurran_/status/2115145074132898110</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-10-17",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日榜单最突出的共同方向是围绕 Claude Code、Codex 等平台的 AI Agent 技能、上下文优化与开发框架持续升温。",
+  "items": [
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "由 Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "language": "Python",
+      "stars_today": 1552,
+      "stars_total": 40520
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "把任何 AI agent 变成 AI 科学家，这是科学领域排名第一的 Agent Skills 库，全球 25 万+ 科学家在用，包含 177 个开箱即用且经过验证的技能和 100+ 个覆盖生物、化学、医学与药物发现的科学数据库，兼容 Cursor、Claude Code、Codex、Pi、Antigravity 以及开放 Agent Skills 标准。",
+      "language": "Python",
+      "stars_today": 1158,
+      "stars_total": 51483
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "这个 agent harness 性能优化系统为 Claude Code、Codex、Opencode、Cursor 等带来技能、本能、记忆、安全与研究优先的开发体验。",
+      "language": "JavaScript",
+      "stars_today": 1057,
+      "stars_total": 281486
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "CLI-Anything：让所有软件都原生支持 Agent——CLI-Hub：https://clianything.cc/",
+      "language": "Python",
+      "stars_today": 281,
+      "stars_total": 53484
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "面向 AI 编程 agent 的上下文窗口优化方案，通过 MCP + hooks 将工具输出沙箱化（减少 98%）、持久化会话记忆，并在 17 个平台上强制执行路由。",
+      "language": "TypeScript",
+      "stars_today": 449,
+      "stars_total": 30221
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 最初的 agent harness：部署智能多玩家 swarm、协调自主工作流并构建对话式 AI 系统，具备自适应记忆、自学习智能、联邦、向量 RAG 集成，并原生集成 Claude Code / Codex / Hermes 等众多平台。",
+      "language": "TypeScript",
+      "stars_today": 672,
+      "stars_total": 75623
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一个真正有效的 agentic skills 框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 973,
+      "stars_total": 300676
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 278,
+      "stars_total": 11940
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地的 ElevenLabs 替代方案——支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录与有声书创作。",
+      "language": "Python",
+      "stars_today": 2301,
+      "stars_total": 71130
+    },
+    {
+      "repo": "MadsLorentzen/ai-job-search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "description": "在你自己的机器上运行的求职工具：基于 Claude Code 构建的 AI 求职申请框架，可评估职位、定制简历、撰写求职信、准备面试，fork 后即可拥有。",
+      "language": "Python",
+      "stars_today": 898,
+      "stars_total": 48487
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "description": "XERJ 是 AI 搜索数据的新方式，其 autoindex 能力让 agent 无需再用 grep 和 sed 浪费 token 就能了解你的数据，一条命令即可为搜索、RAG、安全审计和 agent 记忆索引代码、文档、日志与 PDF，所用 token 比 grep 少 40 倍，并兼容 Elasticsearch，让现有客户端直接可用。",
+      "language": "Rust",
+      "stars_today": 1648,
+      "stars_total": 6913
+    }
+  ]
+}

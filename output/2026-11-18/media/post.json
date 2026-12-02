@@ -1,0 +1,540 @@
+{
+  "generated_at": "2026-11-18T00:00:15.843Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 44,
+  "items": [
+    {
+      "source": "新智元",
+      "title": "GPT控制机械臂太危险！把菜刀悬在人手上，手机丢进水里",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652743616&idx=3&sn=64e09d3633f69f3da34221ae4288b037",
+      "published_at": "2026-11-17T04:33:00.000Z",
+      "summary": "新智元 2026-11-17 12:33 北京\n\n### **新智元报道**\n\n近年来，多模态基础模型凭借规模化带来的泛化能力，越来越多地被用作机器人的「大脑」，负责任务规划和动作决策。\n\nGPT-6 Astra发布后，研究者发现它可以零样本控制机械臂，甚至完成绘画这样的复杂任务；GPT、Claude、Gemini、Grok等主流模型都已支持即插即用的机器人控制。\n\n智能体机器人（agentic robotics）因此被看作通往机器人通用智能的一条有前景的路径。\n\n但能力强不等于安全。\n\n「把手机放进碗里。」\n\n这是一句再普通不过的 指令 ，直到你注意到碗里装满了水。当GPT、Claude、G",
+      "priority_score": 350,
+      "matched_keywords": [
+        "Claude",
+        "GPT",
+        "Grok"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
+      "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
+      "published_at": "2026-11-17T17:32:25.000Z",
+      "summary": "Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access.",
+      "priority_score": 300,
+      "matched_keywords": [
+        "Claude",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "反超谷歌王牌模型！决策新王拿下全球榜首，全尺寸开源",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652743616&idx=1&sn=4bcf52a08587a6397951ba4bb3ac29c9",
+      "published_at": "2026-11-17T04:33:00.000Z",
+      "summary": "ASI启示录 2026-11-17 12:33 北京\n\n### **新智元报道**\n\n硅谷最卷的新赛道，刚刚杀出了一位开源新王！\n\n最近，即将敲钟的Anthropic在IPO材料中曝出天价算力缺口，给狂卷参数的AI行业当头浇下一盆冷水。\n\n通用大模型虽在编程、数学上大杀四方，可一旦真替人干活，算力账单就成了无底洞。\n\n比生成文本更耗Token的是长链推理，而比推理更烧钱的则是操作浏览器，单次平均开销比复杂推理还要贵出 **4.8倍** ！\n\n极度焦虑中，硅谷的「决策模型」大战全面打响。\n\n初代标杆Jev率先开辟了「不写字、只判断」的快思考赛道，OpenAI、微软、亚马逊与Cloudflare等",
+      "priority_score": 228,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "千万token下，比DeepSeek式稀疏注意力再快22倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074900&idx=2&sn=9e3dc407e5451c7ff8aef36fd598f6ce",
+      "published_at": "2026-11-17T03:38:00.000Z",
+      "summary": "原创关注注意力的 2026-11-17 11:38 北京\n\n稀疏注意力新解法：千万token下注意力层最高提速72倍\n\n编辑｜Panda\n\n如今，百万 token 上下文已经从卖点变成了标配。4 月，DeepSeek-V4 把 1M 上下文定为所有官方服务的默认规格；8 月，智谱发布的 GLM-5.3-Flash 同样支持 1M 上下文，并首次在 GLM 系列中引入稀疏注意力与线性注意力的混合架构。这些模型背后有一个共同的选择： 让每个 query 不再看遍所有历 史 token，只挑出少数最相关的去「看」。\n\n这条路线在 1M 量级上已经被反复验证。可当上下文继续往 1000 万 token",
+      "priority_score": 228,
+      "matched_keywords": [
+        "DeepSeek",
+        "GLM"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "OpenAI证明了「标准模型」！物理学家直言：GPT-6 Astra全程主导",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652743616&idx=2&sn=f7767d6988b23444fab741b82f050222",
+      "published_at": "2026-11-17T04:33:00.000Z",
+      "summary": "ASI启示录 2026-11-17 12:33 北京\n\n### **新智元报道**\n\n刚刚，OpenAI「补全」了粒子物理标准模型？\n\n针对一个50多年来悬而未决的物理问题，GPT-6 Astra为加州大学圣塔芭芭拉分校UCSB物理学家Nathaniel Craig提供了「实质性」帮助。\n\n作为OpenAI科学博客首篇客座文章作者，物理学家Nathaniel Craig介绍，他与GPT-6 Astra合作，给出粒子物理标准模型的一个候选格点定义。\n\nAstra帮他把已有思路做成构造，并主导写出详细证明。\n\n简单来说：人类研究了半个世纪的标准模型，一直缺一块「数学地基」。\n\n而这一次，AI不仅听",
+      "priority_score": 200,
+      "matched_keywords": [
+        "OpenAI",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
+      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
+      "published_at": "2026-11-17T18:58:01.000Z",
+      "summary": "You can now switch from the “Chat” toggle to “Tasks.” | Image: Google\nGoogle is rebranding its Spark AI agent[as \"Tasks\"](https://gemini.google/overview/productivity/)and making it free to use. The[feature, which is powered](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-f",
+      "priority_score": 150,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "登上GitHub Trending｜腾讯开源 LoopForge",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808207&idx=1&sn=2e8dc64891bdc8488ea11e48c33711b4",
+      "published_at": "2026-11-17T09:36:00.000Z",
+      "summary": "腾讯开源 2026-11-17 17:36 广东\n\n云端自进化研发平台\n\n单机 Coding Agent 写代码很快，但一旦走进研发团队，合盖断流、多人上下文割裂、Vibe Coding 质量失控、日常盯单耗时与同类问题反复踩坑，依然会把团队卡在“单兵提效、全局内耗”的瓶颈里。为此，腾讯轻量云团队打造并开源了云端自进化研发平台 LoopForge——集 7×24 小时云端工作区、多角色共享会话、工程级 SOP 流水线、无人值守自动化与 RSI 自进化于一体。目前平台正服务于 内部 20+ 业务，单月自动完成 200+ 需求与日常单据交付。本文结合 DeepSeek 最新的 Super-agen",
+      "priority_score": 150,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "消息称黄仁勋回归尚未进入英伟达董事会议程；腾讯总办号召AI时代再创业；AI 演员虚假代言被罚｜极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653116624&idx=1&sn=177616ac2c7e966190acfcbc53ada1a6",
+      "published_at": "2026-11-17T00:42:00.000Z",
+      "summary": "连冉 2026-11-17 08:42 北京\n\n阿里合伙人樊路远辞任大麦娱乐 CEO；苹果 2027 年将发布 6 款 iPhone；阿里正式发布 Qwen4-Max\n\n## 消息称黄仁勋回归尚未进入英伟达董事会议程，已有 18 万人联署呼吁复职\n\n11 月 17 日消息，CNBC 今天（11 月 17 日）发布博文，援引一名知情人士透露信息，英伟达董事会目前没有考虑让黄仁勋重新担任首席执行官，也未就其回归展开讨论。报道称英伟达董事会的工作重心，目前聚焦推进针对黄仁勋相关行为的调查。\n\n报道称，英伟达已聘请 Wachtell Lipton 律师事务所，调查黄仁勋的行为。此前，黄仁勋在承认婚外情",
+      "priority_score": 128,
+      "matched_keywords": [
+        "Qwen"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
+      "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
+      "published_at": "2026-11-17T14:50:58.000Z",
+      "summary": "Isomorphic Labs, the AI drug-discovery platform that was spun out of Google’s DeepMind in 2021, has raised $5 billion in a Series C funding round.",
+      "priority_score": 124,
+      "matched_keywords": [
+        "DeepMind"
+      ],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
+      "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
+      "published_at": "2026-11-17T16:32:55.000Z",
+      "summary": "Daydream's new AI shopping agent can remember your style, virtually try on clothes, plan outfits around your wardrobe, track sales, and complete purchases.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "阿里技术",
+      "title": "AI 写代码越来越快，谁来守住章法？",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512530&idx=1&sn=8b68130297282a0c27a8648c649b22e4",
+      "published_at": "2026-11-17T10:01:00.000Z",
+      "summary": "胡嘉乐 2026-11-17 18:01 浙江\n\nAI 拉高了写代码的速度，于是必须有等比例的“约束机制”把质量兜住\n\n这是2026年的第 82 篇文章\n（ 本文阅读时间：约 10 分钟 ）\n引言：\nAI 写得快，但产出的是“狗屎代码”\nUncle Bob 在 8 月的一期直播中抛出一个判断：AI Agent 写代码确实快，但快不过它制造混乱的速度，产出常常是“狗屎代码”（messy code）。在不拒绝 AI 的前提下，他的解法是给 AI 套上确定性的约束。也就是用 CRAP 分数、环复杂度卡住代码质量，用变异测试验证测试本身够不够硬，再搭一条多代理流水线——Specifier 出题、Cod",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Satya Nadella says he’s AGI-pilled now",
+      "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
+      "published_at": "2026-11-17T23:41:18.000Z",
+      "summary": "Microsoft CEO Satya Nadella on stage at Microsoft Ignite. | Image: Microsoft / YouTube\nMicrosoft CEO Satya Nadella says he's AGI-pilled, at least when it comes to how AI might make startling changes to the structure of the economy and how politics might change because of it. \"I am AGI pilled in the ",
+      "priority_score": 100,
+      "matched_keywords": [
+        "AGI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+      "published_at": "2026-11-17T22:29:05.000Z",
+      "summary": "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher. Google is a close second with holdings of nearly 14%.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Model ML raises $250M to automate investment banking grunt work",
+      "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+      "published_at": "2026-11-17T19:32:11.000Z",
+      "summary": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
+      "priority_score": 74,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
+      "url": "https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/",
+      "published_at": "2026-11-17T15:00:00.000Z",
+      "summary": "Voyage Labs’ flagship product is called Atlas, meant to work as a personal assistant for your trip-planning, available today in private beta.",
+      "priority_score": 52,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "AI蛋白质设计开始比谁的分子能用：这家AI制药公司拿到数亿元融资",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074900&idx=1&sn=943b14f5dfc3b6daa9c74f8641732b62",
+      "published_at": "2026-11-17T03:38:00.000Z",
+      "summary": "机器之心 2026-11-17 11:38 北京\n\n途深智合完成Pre-A及Pre-A+轮数亿元融资\n\n机器之心发布\n\n近日， 无锡途深智合人工智能科技有限公司（以下简称 “途深智合”）连续完成两轮合计数亿元 Pre-A 轮及 Pre-A+ 轮融资。Pre-A 轮融资由上海科创集团领投、中生引领、舟山途毅等机构共同投资；Pre-A+ 轮融资由金鼎资本、镁伽科技、清科控股等机构联合投资。凯乘资本担任长期独家财务顾问。 在 AI for Science 加速从概念验证走向商业化落地的产业拐点期，途深智合获得了知名基金及大型产业方的重磅投资，进一步彰显了 资本市场对公司在 AI 蛋白质设计领域技术实",
+      "priority_score": 52,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
+      "url": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
+      "published_at": "2026-11-17T18:04:16.000Z",
+      "summary": "The company uses agentic AI to make supply chains faster and more reliable.",
+      "priority_score": 46,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI models can be tricked into identifying civilians as military targets by telling them it’s a game",
+      "url": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
+      "published_at": "2026-11-17T17:20:41.000Z",
+      "summary": "Vals, a San Francisco-based AI evaluation startup, tested whether leading AI models could be manipulated into participating in autonomous warfare. They usually compiled.",
+      "priority_score": 46,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
+      "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
+      "published_at": "2026-11-17T18:48:23.000Z",
+      "summary": "Google's Gemini update extending chat retention will roll out globally over the coming weeks.",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Put Gemini to work for you",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "published_at": "2026-11-17T17:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp\">Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Spotify’s new tool aims to stop deepfakes from being attributed to real artists",
+      "url": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
+      "published_at": "2026-11-17T14:00:00.000Z",
+      "summary": "The update comes as Billboard reported last month that Sony Music had requested the removal of more than 260,000 deepfake songs from digital platforms, nearly double the number the label disclosed in March.",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "让算力说同一种管理语言：共建 XPU 带外管理标准",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524318&idx=2&sn=f87733fff5a5bfdcae6f2ffba1b65a93",
+      "published_at": "2026-11-17T10:00:00.000Z",
+      "summary": "原创STE固件团队 2026-11-17 18:00 北京\n\n**摘要：** 从算力模组到加速卡，从数据采集到诊断与升级，异构算力需要共同的带外管理语言。阿里、字节跳动、腾讯共同推动三份规范联合发布，以共同能力、协议与接口约定，降低跨厂商管理成本，面向业界开放共建、持续迭代。\n\nXPU 模组标准化接口：共同语言，开放共建\n\n一套算力集群接入了不同厂商的加速模组与加速卡。温度能读、功耗能看，设备也各有管理工具。可当链路降速、设备异常或需要批量升级时，运维团队仍然要翻阅不同的文档、切换不同的工具，为每一家厂商编写专门的处理流程。\n\n这样的场景，揭示了异构算力基础设施的一道现实门槛： **硬件形态和",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "训练一个强大的智能体，究竟有多简单？字节跳动等推出Axion 1.0",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074900&idx=3&sn=b8ce1837d869e2563a888e3df5a04a89",
+      "published_at": "2026-11-17T03:38:00.000Z",
+      "summary": "机器之心 2026-11-17 11:38 北京\n\n能搜索资料、运行代码，还能完成多步科学研究任务——训练这样的智能体，究竟需要多少道工序？\n\n中期训练、监督微调、偏好优化、在线策略蒸馏、强化学习…… 随着智能体能力不断增强，训练流程也变得越来越长。每增加一个环节，研究者就需要准备相应的数据，协调新的训练目标，再调试一套训练参数。\n\n来自杜克大学、字节跳动、马里兰大学帕克分校和纽约州立大学布法罗分校的研究团队，推出了 Axion 1.0。其训练流程只包含两阶段监督微调（SFT）和强化学习（RL），没有额外安排中期训练（mid-training）、直接偏好优化（DPO）或在线策略蒸馏（OPD）。",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
+      "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
+      "published_at": "2026-11-17T23:04:35.000Z",
+      "summary": "Nvidia's interim CEO reaffirmed its open source AI strategy and plans to acquire Hugging Face, despite Jensen Huang's sudden departure.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Science Corporation’s brain tech is worth $3.5 billion after new funding",
+      "url": "https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/",
+      "published_at": "2026-11-17T14:26:46.000Z",
+      "summary": "Science Corp. raised a $400 million Series D to scale up its anti-blindness business.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "影视飓风、Manus、影石、OPPO......极客公园创新大会 2027 嘉宾阵容更新！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653116701&idx=1&sn=9367b02320ca8edfd6c351545837a99a",
+      "published_at": "2026-11-17T12:33:00.000Z",
+      "summary": "原创极客公园 2026-11-17 20:33 北京\n\n重要的人正在集结，重要的事即将发生。\n\n首批嘉宾公布以来，IF 2027 收到了超出预期的关注， 短短几天早鸟票已经售罄。 今年 IF 大会的主题是： **「Revaluation 价值，另有答案」。**\n\n过去一年，AI 正在以超出预期的速度改变世界。变化越来越快，但真正重要的问题并没有变得更简单：下一轮机会在哪里？哪些行业正在发生根本性的变化？当旧的经验和规则不再适用，我们又该如何做出新的判断？\n\n我们希望 IF 大会呈现的，正是这个时代最值得关注的议题、最有代表性的行动者，以及那些值得被认真听见的思考。\n\n12 月 5-6 日，北京",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
+      "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
+      "published_at": "2026-11-17T23:37:48.000Z",
+      "summary": "Nvidia's interim CEO says the company is done selling chips to China. How much will that cost?",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "As decision model use skyrockets, is customization the next frontier?",
+      "url": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
+      "published_at": "2026-11-17T18:10:00.000Z",
+      "summary": "Sqwish Labs has a new wrinkle on the decision model: Train it with your own data to max its capabilities.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
+      "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
+      "published_at": "2026-11-17T22:42:27.000Z",
+      "summary": "The former CEO offered to return to his top role at the company after his resignation last week.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SEC reportedly investigating Nvidia amid Huang exit",
+      "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
+      "published_at": "2026-11-17T21:48:07.000Z",
+      "summary": "The SEC is opening a probe into Nvidia following the departure of CEO Jensen Huang, who admitted to an affair with an alleged Chinese spy, reports The Wall Street Journal.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nvidia’s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
+      "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
+      "published_at": "2026-11-17T21:40:59.000Z",
+      "summary": "Interim Nvidia CEO Colette Kress[announced the company's Q3 earnings](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)on Tuesday, without initially mentioning[former CEO Jensen Huang or the details of his departure](https://www.theverge.com/ai-arti",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google joins the tech outage trend by announcing it’s not having one",
+      "url": "https://techcrunch.com/2026/11/17/google-joins-the-tech-outage-trend-by-announcing-its-not-having-one/",
+      "published_at": "2026-11-17T21:34:50.000Z",
+      "summary": "With tech outages seemingly everywhere, Google took the unusual step of announcing that Gmail is working just fine, actually.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
+      "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
+      "published_at": "2026-11-17T21:00:55.000Z",
+      "summary": "Open AI CEO Sam Altman does a television interview | Getty Images\nInstagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives.\n\nEarlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the co",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
+      "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
+      "published_at": "2026-11-17T19:02:20.000Z",
+      "summary": "Gemini's Task mode can help users coordinate calls, log into websites, and even make purchases on the user's behalf.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Roundtables: Inside the Quest for Cognitive Immortality",
+      "url": "https://www.technologyreview.com/2026/11/17/1148049/roundtables-inside-the-quest-for-cognitive-immortality/",
+      "published_at": "2026-11-17T18:46:47.000Z",
+      "summary": "****Listen to the session or watch below****\n\nIn an effort to reach an elusive continuity of the self, some far-thinking technologists are working on ways to keep your brain going—even beyond death. Science editor Mary Beth Griggs and senior editor for biomedicine Antonio Regalado explore possible p",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Hydropower hit record lows in the US Southwest this summer",
+      "url": "https://www.technologyreview.com/2026/11/17/1148742/hydropower-drought-colorado-river/",
+      "published_at": "2026-11-17T17:52:10.000Z",
+      "summary": "The US Southwest generated 28% less electricity via hydropower between April and August than the 10-year average, according to[new data](https://www.eia.gov/todayinenergy/detail.php?id=68445)from the US Energy Information Administration.\n\nMost hydropower plants in the US rely on dams to hold back wa",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang says he would be ‘honored’ if allowed to return as Nvidia CEO",
+      "url": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
+      "published_at": "2026-11-17T16:44:15.000Z",
+      "summary": "In the first public statement since his resignation, Nvidia founder Jensen Huang signaled his willingness to return as CEO.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The DOJ says it’s investigating Megaspeed",
+      "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
+      "published_at": "2026-11-17T16:19:03.000Z",
+      "summary": "The Justice and Commerce Departments said that they are[investigating Megaspeed](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation), the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, af",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang says he’s willing to return as Nvidia CEO",
+      "url": "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
+      "published_at": "2026-11-17T16:09:57.000Z",
+      "summary": "Jensen Huang, who resigned as Nvidia's CEO last week, would be willing to return as CEO if the company's board of directors wanted it, he said in a statement[reported on by, The Wall Street Journal](https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36?st=aCBJRb&amp;reflink=desktopwebs",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Research Reports",
+      "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
+      "published_at": "2026-11-17T14:39:46.000Z",
+      "summary": "To access a report, click on the corresponding image below.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s first big move after Jensen Huang’s exit targets national security",
+      "url": "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
+      "published_at": "2026-11-17T14:05:30.000Z",
+      "summary": "The new standing committee will give board-level oversight of national security policies, export control compliance, and global trade risks, the company said.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: Jensen Huang’s open-source dilemma and cognitive immortality",
+      "url": "https://www.technologyreview.com/2026/11/17/1148679/the-download-jensen-huang-open-source-ai-cognitive-immortality/",
+      "published_at": "2026-11-17T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### The open-source movemen",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "让数据按业务流动：EFS 数据流动重塑 AI 时代的文件存储",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524318&idx=1&sn=e834fd29a169549dd609f81979109eb9",
+      "published_at": "2026-11-17T10:00:00.000Z",
+      "summary": "原创火山引擎存储 2026-11-17 18:00 北京\n\n**01 |** **AI 业务提速，存储也要跟上节奏**\n\n随着大模型训练和推理业务高速发展、数据规模持续增长，提升业务效率不仅依赖算力，也需要与业务需求相匹配的存储能力。从训练样本读取、Checkpoint 写入与恢复，到推理服务启动、扩容时的模型权重加载，企业需要的不只是更多容量，更需要让高性能存储资源服务于真正需要它的业务环节。当前大模型训练和推理主要面临以下三类挑战：\n\n- **性能需求多样化：** Checkpoint 的写入与恢复需要在短时间内集中完成大规模数据读写，单个训练任务的存储带宽需求已从数十 GB/s 提升至 ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "AI，没有抛弃小城商家",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653116656&idx=1&sn=b538a2c4e1a4ab3c786c8b1cb1b09cee",
+      "published_at": "2026-11-17T07:08:00.000Z",
+      "summary": "原创李苏 2026-11-17 15:08 江苏\n\n理解本地商业，是 AI 走出实验室后的新课程。\n\n**作者｜李苏** **编辑｜郑玄**\n\n过去几年，AI 界擅长讲的故事变了。\n\n从最开始谈技术，讲参数有多大，算得有多快，跑分超过多少人，慢慢转变为讲落地，讲 AI 怎么一分钟生成商业计划书，怎么给被生活困扰的人们出情绪价值满满的建议。\n\n走出实验室，AI 下一站在哪里？这背后，是一段讲了一半的「AI 平权」故事。前面讲的这一半，是消费者：普通人用 AI 获取信息、写方案、做攻略。还有没讲完的一半，在经营者那里——对小店老板来说，AI 平不平权，从来不是能不能跟它聊天，而是它能不能帮自己管钱",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-10-30",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜集中在 AI 编程智能体与持久化协作工作流，覆盖个性化辅导、编码设计审查、跨会话记忆和游戏开发等场景。",
+  "items": [
+    {
+      "repo": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor：终身个性化辅导。",
+      "language": "Python",
+      "stars_today": 1930,
+      "stars_total": 49992
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "行之有效的智能体技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 1034,
+      "stars_total": 308518
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "为编码智能体准备的设计词汇：用 polish 与 bolder 引导，用 critique 与 audit 审查，在 AI 粗劣内容交付前抓住它。",
+      "language": "Rust",
+      "stars_today": 2870,
+      "stars_total": 95263
+    },
+    {
+      "repo": "JetBrains/thinkrail",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "description": "在轻量级真实 IDE 中用 pi 进行氛围编程，IDE 会围绕你的工作方式自我定制——The Vibe You Need。",
+      "language": "TypeScript",
+      "stars_today": 1117,
+      "stars_total": 5986
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "开源 Grok Bot 替代品，自带可供机器人使用的虚拟机。",
+      "language": "TypeScript",
+      "stars_today": 1199,
+      "stars_total": 7455
+    },
+    {
+      "repo": "nightly-labs/openbot",
+      "url": "https://github.com/nightly-labs/openbot",
+      "description": "本地优先的桌面工作区，面向持久在线的 AI 队友：可运行 Codex、Claude 和 Grok，并提供专属工作区、任务队列、文件共享、浏览器控制与智能体间协作。",
+      "language": "TypeScript",
+      "stars_today": 709,
+      "stars_total": 3858
+    },
+    {
+      "repo": "elayadesign/ai-design-skills",
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "description": "面向 AI 编码工具的设计技能合集，覆盖 Claude Code、Cursor、Codex、Windsurf 以及其他读取 markdown 规则文件的工具，每项技能都是自包含文件夹，按需安装即可。",
+      "language": "Unknown",
+      "stars_today": 1187,
+      "stars_total": 12112
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为每个智能体提供跨会话的持久上下文：捕获智能体在会话中的所有操作，用 AI 压缩，并把相关上下文注入后续会话；适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 336,
+      "stars_total": 104757
+    },
+    {
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "开源 AI 同事，每位都拥有自己的电脑——浏览器、文件与工具，每个动作都在发生前决定、发生后记录；可接入任意 AG-UI 智能体。",
+      "language": "TypeScript",
+      "stars_today": 247,
+      "stars_total": 8124
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "我的所有越狱（Jailbreak）合集。",
+      "language": "Unknown",
+      "stars_today": 1594,
+      "stars_total": 8978
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "description": "把 Claude Code 变成完整的游戏开发工作室——49 个 AI 智能体、72 项工作流技能，以及一套模拟真实工作室层级的完整协作系统。",
+      "language": "Shell",
+      "stars_today": 353,
+      "stars_total": 29148
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-09-20",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期最热门的方向集中在面向开发者的 AI 智能体与编码代理工具链。",
+  "items": [
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向多阶段安全审计的编码智能体技能，提供可独立验证、机器可读的发现结果",
+      "language": "JavaScript",
+      "stars_today": 3155,
+      "stars_total": 16287
+    },
+    {
+      "repo": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "以开源驱动、跨操作系统机群以及用于训练、评估和数据生成的基准来扩展 computer-use 2.0。",
+      "language": "HTML",
+      "stars_today": 859,
+      "stars_total": 24384
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编码智能体的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 556,
+      "stars_total": 97008
+    },
+    {
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "description": "为开发者及其智能体提供安全环境",
+      "language": "Go",
+      "stars_today": 402,
+      "stars_total": 15610
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code 是一款驻留在终端中的智能体编码工具，能理解你的代码库，并通过自然语言命令执行例行任务、解释复杂代码和处理 git 工作流，帮助你更快编写代码。",
+      "language": "TypeScript",
+      "stars_today": 483,
+      "stars_total": 146698
+    },
+    {
+      "repo": "higgsfield-ai/higgsfield",
+      "url": "https://github.com/higgsfield-ai/higgsfield",
+      "description": "容错、高可扩展的 GPU 编排，以及专为训练数十亿到数万亿参数模型而设计的机器学习框架",
+      "language": "Jupyter Notebook",
+      "stars_today": 196,
+      "stars_total": 4945
+    },
+    {
+      "repo": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "description": "让你的文档为生成式 AI 做好准备",
+      "language": "Python",
+      "stars_today": 129,
+      "stars_total": 67029
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "主要面向知识工作者在 Claude Cowork 中使用的开源插件仓库",
+      "language": "Python",
+      "stars_today": 281,
+      "stars_total": 25118
+    },
+    {
+      "repo": "cactus-compute/needle",
+      "url": "https://github.com/cactus-compute/needle",
+      "description": "面向微型设备的自动化基础模型：2-bit、8-29 MB，可在手机、可穿戴设备、智能家居、机器人、汽车和微控制器上执行工具调用、结构化提取和嵌入。",
+      "language": "Python",
+      "stars_today": 234,
+      "stars_total": 11597
+    }
+  ]
+}

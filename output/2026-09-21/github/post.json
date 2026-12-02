@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-09-21T00:00:42.035Z",
+  "source_raw": "raw.json",
+  "source_count": 13,
+  "item_count": 11,
+  "language_breakdown": {
+    "JavaScript": 3,
+    "HTML": 1,
+    "Python": 2,
+    "TypeScript": 3,
+    "Jupyter Notebook": 1,
+    "Go": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars_today": 826,
+      "stars_total": 263713,
+      "forks": 39453
+    },
+    {
+      "rank": 3,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_today": 2428,
+      "stars_total": 17980,
+      "forks": 997
+    },
+    {
+      "rank": 4,
+      "repo": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.",
+      "language": "HTML",
+      "stars_today": 1018,
+      "stars_total": 25132,
+      "forks": 1729
+    },
+    {
+      "rank": 5,
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "Reference agents, skills, and data connectors for the financial-services workflows we see most — investment banking, equity research, private equity, and wealth management.\n\nEverything here is available two ways from one source : install it as a Claude Cowork plugin, or deploy it through the Claude Managed Agents API behind your own workflow engine. Same system prompt, same skills — you choose where it runs.",
+      "language": "Python",
+      "stars_today": 260,
+      "stars_total": 35352,
+      "forks": 5247
+    },
+    {
+      "rank": 7,
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars_today": 419,
+      "stars_total": 147106,
+      "forks": 24053
+    },
+    {
+      "rank": 8,
+      "repo": "mihail911/modern-software-dev-assignments",
+      "url": "https://github.com/mihail911/modern-software-dev-assignments",
+      "description": "Assignments for CS146S: The Modern Software Dev (Stanford University Fall 2026/2025)",
+      "language": "Python",
+      "stars_today": 172,
+      "stars_total": 4545,
+      "forks": 1009
+    },
+    {
+      "rank": 9,
+      "repo": "higgsfield-ai/higgsfield",
+      "url": "https://github.com/higgsfield-ai/higgsfield",
+      "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
+      "language": "Jupyter Notebook",
+      "stars_today": 465,
+      "stars_total": 5364,
+      "forks": 954
+    },
+    {
+      "rank": 10,
+      "repo": "Open-Dev-Society/OpenStock",
+      "url": "https://github.com/Open-Dev-Society/OpenStock",
+      "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.",
+      "language": "TypeScript",
+      "stars_today": 755,
+      "stars_total": 16792,
+      "forks": 2133
+    },
+    {
+      "rank": 11,
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "description": "Secure environments for developers and their agents",
+      "language": "Go",
+      "stars_today": 379,
+      "stars_total": 16037,
+      "forks": 1541
+    },
+    {
+      "rank": 12,
+      "repo": "vercel-labs/json-render",
+      "url": "https://github.com/vercel-labs/json-render",
+      "description": "The Generative UI framework",
+      "language": "TypeScript",
+      "stars_today": 291,
+      "stars_total": 17284,
+      "forks": 919
+    },
+    {
+      "rank": 13,
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stars_today": 736,
+      "stars_total": 97665,
+      "forks": 10294
+    }
+  ]
+}

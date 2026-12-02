@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-11-02T00:00:16.734Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 12,
+  "items": [
+    {
+      "source": "极客公园",
+      "title": "DeepSeek 公布 Super Agent 架构；苹果超越英伟达，重回市值第一；传 Meta 与傅利叶打造 Muse 机器人 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115778&idx=1&sn=370c147c81188f1f8e4552974e893985",
+      "published_at": "2026-11-01T00:32:00.000Z",
+      "summary": "美漪 2026-11-01 08:32 上海\n\nAnthropic 收紧 Claude 使用边界，禁止逆向工程复刻现有游戏；英特尔、Reddit 双双暴跌近三成；马斯克预言：2029 年太空 AI 算力将远超地面算力\n\n## DeepSeek 发布全新 Agent 架构\n\n10 月 31 日晚间，DeepSeek Harness 团队在官方公众号发表技术文章《Super-agent 设计探索：迈向更自主的 Agent 系统》。\n\nDeepSeek 表示，模型能力提升催生了新的应用形态，个人助手（Personal Agent）开始集中涌现。然而，现有主流 Agent 设计还难以在多任务和团队协作",
+      "priority_score": 350,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude",
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "Tibo 28连更后，OpenAI合并额度池，计费聊天开始了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651071440&idx=2&sn=06d8aa900e443f086c007d9ee4de9789",
+      "published_at": "2026-11-01T04:00:00.000Z",
+      "summary": "原创关注额度的 2026-11-01 12:00 四川\n\n从「重置公司」到「token 公司」，Tibo 一语成谶\n\n编辑｜Panda\n\n过去四周，OpenAI 的 Codex 用户几乎每隔一天就能收到一次额度重置。福利发到最后几天，账本收紧了。\n\nOpenAI 帮助中心刚刚上线了一篇名为「 Understan ding ChatG PT and Codex usage limits 」的文档，开头第一句就交代了变化： 从 12 月起，Plus、Pro 和 Business 三档付费计划的用量额度，将在 ChatGPT 和 Codex 之间共享 。OpenAI 给出的理由是，他们正在把 Cha",
+      "priority_score": 328,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "AI泡裂纳指崩了！OpenAI融资暴雷，A社被华尔街「垃圾」评级",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247938104&idx=1&sn=07baf47b162698adf54259087041fad8",
+      "published_at": "2026-11-01T02:07:00.000Z",
+      "summary": "关注前沿科技 2026-11-01 10:07 新加坡\n\n硅谷双子星罕见撞墙\n\n##### Jay 发自 凹非寺 量子位 | 公众号 QbitAI\n\n啥情况啊，AI泡沫真要炸了？？？\n\n就在刚刚，硅谷最耀眼的AI双子星——OpenAI和Anthropic，双双在华尔街狠狠撞了南墙。\n\nOpenAI，想融300亿，结果投资人只愿意给 **110亿** ，一半都不到。\n\n没办法，只好把融资目标给砍了三分之一。\n\n另一个， **A社。**\n\n马上要史上最大IPO了，结果主要投资方突然带来一个坏消息：\nBro，你可能会被打成「垃圾」评级。\n**难兄难弟了属于是。**\n\n但这一切，其实早已草蛇灰线。\n\n",
+      "priority_score": 224,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "DeepSeek刚发的下一代Agent，竟被这家硅谷团队提前半年实现了？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739563&idx=1&sn=add84021d4d561d4c4959925672ede3c",
+      "published_at": "2026-11-01T10:19:00.000Z",
+      "summary": "ASI启示录 2026-11-01 18:19 北京\n\n### **新智元报道**\n\n最近，DeepSeek又来炸场了。\n\n昨天，DeepSeek公布了下一代Agent Harness的理念—— **Super-agent** 。\n\n这篇长文指明： **未来Agent的终极形态，将彻底打破「聊天窗口」的束缚，走向跨会话记忆、多任务并发的「真·Jarvis」时代。**\n\n文章一出，业界沸腾。\n\n许多开发者直呼：「这就是我们一直在苦苦寻找的下一代AI应用形态！」\n\n然而，当我们在为DeepSeek的顶层架构思维拍案叫绝时，居然发现了另一个事实——\n\n**早在今年4月，一个名为AFK AI（开源**",
+      "priority_score": 150,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "数亿美元做数学！奥特曼：OpenAI还有发现没公开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739563&idx=2&sn=92a6903ec80819058f92c94794d6ddf4",
+      "published_at": "2026-11-01T10:19:00.000Z",
+      "summary": "ASI启示录 2026-11-01 18:19 北京\n\n### **新智元报道**\n\nOpenAI还有数学发现没公开？\n\n10月29日发布的《Cheeky Pint》访谈里，奥特曼透露：OpenAI在数学研究上的投入，还涵盖了许多尚未公开的发现。\n\n主持人John Collison追问：还有那700个证明之外的成果吗？\n\n奥特曼回答：\n\n有，当然有。\n\n近几个月，OpenAI的数学成果接连引爆热议。\n\n成果公开后，研究者开始拆解公开的资料，理解其中思路，核查推导中的关键步骤。\n\n而在生物学领域，AI提出的方案已经走上实验台。\n\n模型分析数据、提出设计，研究者筛选方案、开展实验，再把实验结果反馈",
+      "priority_score": 128,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
+      "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
+      "published_at": "2026-11-01T21:55:23.000Z",
+      "summary": "Data centers are deeply unpopular. But what if we called them something else?",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "Jev新成果，再次引爆开源",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247938104&idx=2&sn=dcf2c4ed91de12619804ad36acd8dcdb",
+      "published_at": "2026-11-01T02:07:00.000Z",
+      "summary": "关注前沿科技 2026-11-01 10:07 新加坡\n\n找个人只要6分钱了？\n\n##### 文婷 发自 凹非寺 量子位 | 公众号 QbitAI\n\n好家伙，Jev新成果发布，再次“性价比屠夫”！\n\n这次，他们直接杀进了 **找人领域** 。\n\n刚刚，Jev的母公司TypeSafe AI联手Agent工具平台Treg，开源了一款比Clay便宜了 **85%** 的找人工具，狂揽 **6400 Star** 。\n\n以后你要是临时想找谁，直接喊它开工就行；\n\n最低仅需要 **0.0089美元（约6分钱）** ，它就能帮你捞回一条有用线索。\n\n消息一出，评论区就沸腾了。\n\n有小伙伴一边直呼“太疯狂了",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "造物 100 #12｜能读脑电的帽子、手指比划就能打字的键盘、自动对准星空的天文相机",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115783&idx=1&sn=d70c0d6812a6b6bd31e9934691ce578b",
+      "published_at": "2026-11-01T04:00:00.000Z",
+      "summary": "徐珊 2026-11-01 12:00 甘肃\n\n以下文章来源于：Hardwire\n**Hardwire**\n来自极客公园，关注 AI 与硬件行业融合而产生的各种新机会、新想法和新产品。\n\n打字这件事，开始有了新花样。\n\n10 月 28 日，苹果发布了第一款带触控屏的 Mac。这款搭载 PROLED XDR 屏幕的 MacBook Pro，国行 14 英寸 22999 元起，11 月 6 日开售。\n\n但十四年前，2012 年，乔布斯曾说过触屏不适合竖着摆的电脑，手臂长时间伸向屏幕并不现实，后来 MacBook 一直遵守着这条思路，从未发布触屏 PC 类产品。\n\n不过这次触屏版 MacBook P",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI can make tech CEOs’ lives easier. What about everyone else?",
+      "url": "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/",
+      "published_at": "2026-11-01T20:57:58.000Z",
+      "summary": "On Equity, we discuss why tech CEO statements can seem so tone deaf.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "AI进屋后，下一眼该看哪？观察智能体如何建立三维空间认知",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739563&idx=3&sn=ded4a80167d18ba0e5bd980b5b1055d4",
+      "published_at": "2026-11-01T10:19:00.000Z",
+      "summary": "新智元 2026-11-01 18:19 北京\n\n### **新智元报道**\n\n想象一项任务：把相机交给AI，让它进入一间从未见过的虚拟房间。没有预先给定的物体坐标，也没有替它安排好的参观路线。它需要决定朝哪里转、向哪里移动、何时再拍一张图，并最终说清楚各个目标物体在三维空间中的位置。\n\n**论文链接：** [https://arxiv.org/abs/2610.26659](https://arxiv.org/abs/2610.26659)\n\n**代码链接：** [https://github.com/JesseZZZZZ/SpatialScout](https://github.com/J",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "24项真机硬碰硬！不靠大规模机器人预训练，Fysiverse-UniWAM拿下导航、移动操作双第一",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651071440&idx=1&sn=913d398a504d3e029db48cde218437a2",
+      "published_at": "2026-11-01T04:00:00.000Z",
+      "summary": "原创关注AI的 2026-11-01 12:00 四川\n\n一个模型包揽导航、停靠、抓取，国产具身智能有新进展\n\n编辑｜陈陈\n\n机器人终于不只是知道往哪走，还知道该在哪里停、以什么方向面对目标，甚至停稳之后，就能直接上手干活。\n\n听起来理所当然，但对机器人来说，这恰恰是一道长期存在的难题。\n\n比如，让机器人收拾桌上的杯子。能走到桌边，不代表就能拿起杯子。底盘停得稍远一点，机械臂可能够不着；朝向稍有偏差，后续抓取也可能受到影响。\n\n如何让机器人不仅走得到，还能停得准、拿得起，甚至完成更复杂的灵巧操作？\n\n最近，国内团队给出了一条颇有意思的新路线。\n\n飞捷科思（Fysics AI）联合复旦大学认知与",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "混合架构用线性注意力还是滑窗注意力？复旦创智OpenMOSS团队：我全都要",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651071440&idx=3&sn=ac0f863b4725bef4e45e4453d7e081e3",
+      "published_at": "2026-11-01T04:00:00.000Z",
+      "summary": "机器之心 2026-11-01 12:00 四川\n\n混合架构为什么有效，以及怎样设计得更有效？\n\n本文第一作者柳潇然，复旦大学、上海创智学院 2022 级硕博连读生，导师邱锡鹏、何子薇。研究方向为长上下文大语言模型，曾在 ICLR、ICML、AAAI、EMNLP 等国际顶级人工智能会议发表论文十余篇。\n\n背景介绍\n\n长上下文已经成为大语言模型重要的基础能力，但长上下文也给模型架构带来了一个现实问题：全注意力能够直接建模任意位置之间的关系，却带来随序列长度显著增长的计算和显存开销；滑窗注意力和线性注意力更加高效，但效果上都存在明显的不足。因此混合架构逐渐成为当前大语言模型设计的主流。\n\n面对滑窗",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

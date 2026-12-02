@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-11-17",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜明显集中在面向 AI 智能体的技能、协议与开发工具上。",
+  "items": [
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI：智能体与用户交互协议，把智能体带入前端应用。",
+      "language": "TypeScript",
+      "stars_today": 791,
+      "stars_total": 18936
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "让你持续跟进并掌控智能体的工作空间——梳理、决策、规划、标注、审查代码、与团队共享，并一键把所有反馈发送给智能体。",
+      "language": "TypeScript",
+      "stars_today": 696,
+      "stars_total": 12536
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "用 Univer Office SDK 构建你自己的 AI 办公套件，把编辑、计算、协作和文件处理带给产品中的人和 AI 智能体，基于可扩展的开源内核。",
+      "language": "TypeScript",
+      "stars_today": 1828,
+      "stars_total": 27761
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。",
+      "language": "Python",
+      "stars_today": 837,
+      "stars_total": 6295
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "一组配合 Stitch MCP 服务器使用的 Agent Skills 库，每项技能都遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。",
+      "language": "TypeScript",
+      "stars_today": 529,
+      "stars_total": 9727
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "能在 Reddit、X、YouTube、HN、Polymarket 和网页上研究任何主题，并综合出有依据摘要的 AI 智能体技能。",
+      "language": "Python",
+      "stars_today": 135,
+      "stars_total": 68103
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "评估 AI 智能体技能与插件的多层级框架，具备质量门禁、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实况评估。",
+      "language": "Python",
+      "stars_today": 873,
+      "stars_total": 2668
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "经过阿里巴巴规模实战检验的安全、快速、高效代码审查工具：确定性流水线 + LLM Agent 的混合架构，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars_today": 951,
+      "stars_total": 52917
+    },
+    {
+      "repo": "google-research/paper-orchestra",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "description": "PaperOrchestra 是一个用于自动化 AI 研究论文写作的多智能体框架。",
+      "language": "Python",
+      "stars_today": 313,
+      "stars_total": 1474
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "面向编码智能体的 Chrome DevTools。",
+      "language": "TypeScript",
+      "stars_today": 841,
+      "stars_total": 57665
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "面向编码智能体的本地视频编辑器：42 个 FFmpeg 工具，配有机器可读契约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex；剪切、字幕、重构图、响度、平台导出，无需云服务，也无需 API 密钥。",
+      "language": "Python",
+      "stars_today": 367,
+      "stars_total": 6670
+    }
+  ]
+}

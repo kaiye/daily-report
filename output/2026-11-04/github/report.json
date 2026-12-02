@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-11-04",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜最集中的方向是围绕 AI Agent 的上下文记忆、并行工作流与计算机操作能力构建的配套工具链。",
+  "items": [
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为每个 Agent 提供跨会话的持久上下文——捕获 Agent 在会话中的所有操作，用 AI 压缩后把相关上下文注入后续会话，支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 1139,
+      "stars_total": 111871
+    },
+    {
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "面向 AI Agent 的 computer use 命令行工具。",
+      "language": "Rust",
+      "stars_today": 3791,
+      "stars_total": 12669
+    },
+    {
+      "repo": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk 是一个 Git worktree 管理 CLI，专为并行的 AI Agent 工作流设计。",
+      "language": "Rust",
+      "stars_today": 438,
+      "stars_total": 10467
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "面向前沿 MoE 模型的分层推理引擎：热专家放在 GPU（CUDA、Vulkan），温专家驻留内存，冷专家从 NVMe 流式读取，用 C 编写，运行在你已有的硬件上。",
+      "language": "C",
+      "stars_today": 802,
+      "stars_total": 47236
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的 Skills，直接取自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1164,
+      "stars_total": 311419
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "无需训练的语言模型改造：移除审查、抑制注水输出、减少谄媚，还有更多。",
+      "language": "Python",
+      "stars_today": 701,
+      "stars_total": 38768
+    },
+    {
+      "repo": "Usagi-org/ai-goofish-monitor",
+      "url": "https://github.com/Usagi-org/ai-goofish-monitor",
+      "description": "基于 Playwright 和 AI 实现的闲鱼多任务实时/定时监控与智能分析系统，配备功能完善的后台管理 UI，帮助用户从闲鱼海量商品中找到心仪产品。",
+      "language": "Python",
+      "stars_today": 228,
+      "stars_total": 16339
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos：理解金融市场语言的基础模型。",
+      "language": "Python",
+      "stars_today": 503,
+      "stars_total": 46503
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "description": "把 Claude Code 变成完整的游戏开发工作室——49 个 AI Agent、72 个 workflow skills，以及一套复刻真实工作室层级的完整协作系统。",
+      "language": "Shell",
+      "stars_today": 1182,
+      "stars_total": 34638
+    }
+  ]
+}

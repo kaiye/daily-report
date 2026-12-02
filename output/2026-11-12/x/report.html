@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 12, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日最明显的共同信号是：AI 正从对话工具加速转向可验证、可协作、能自动完成科研与工程任务的执行型基础设施。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@jasondainter</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Jason Dainter</span>：这支作品几乎 99% 由 AI 完成：歌词由我和 Claude Opus 5.5 共创，画面用 Midjourney v8，视频用 Minimax H3，剪辑靠 DaVinci 加 Claude，音乐用 Suno v6，希望你喜欢。
+          </p>
+          <p class="item-metric">👁 169.8K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/jasondainter/status/2120429993755099515">https://twitter.com/jasondainter/status/2120429993755099515</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@GoogleDeepMind</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google DeepMind</span>：我们首次用 AI 在数学上证明 Signal 的加密协议在代码层面是安全的；借助 AlphaProof Code 框架，我们验证了这套每天保护数十亿条私密消息的系统。
+          </p>
+          <p class="item-metric">👁 111.1K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/GoogleDeepMind/status/2120484246401777737">https://twitter.com/GoogleDeepMind/status/2120484246401777737</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@GoogleAIStudio</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google AI Studio</span>：推出 Gemini Decisions API，由新的多模态决策模型 Gemini Decision 1 驱动；可同时针对最多 1000 个问题，在文本、图像、音频、视频和 PDF 上给出快速且校准过的决策，现已在 AI Studio 和 Gemini API 开放试用。
+          </p>
+          <p class="item-metric">👁 115.5K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/GoogleAIStudio/status/2120581284690801060">https://twitter.com/GoogleAIStudio/status/2120581284690801060</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@bot</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Grok Bot</span>：推出 Grok Bot 1.0：能像 AI 同事一样与整个团队协作。你可以共享 Bot、在 Slack 和 Teams 中协作、邀请它参加会议，并看它不断学习、变得更有用。
+          </p>
+          <p class="item-metric">👁 22.4M · ❤️ 10.1K</p>
+          <a class="item-link" href="https://twitter.com/bot/status/2120582957782200586">https://twitter.com/bot/status/2120582957782200586</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@UnslothAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Unsloth AI</span>：我们发布目前精度最高的 Qwen3.8-27B GGUF；新的 Dynamic V3.1 版本在 Terminal Bench、DeepSWE 等基准上平均领先 5–10%，12GB 内存即可运行，Qwen4 的更好版本也在推进中。
+          </p>
+          <p class="item-metric">👁 127.0K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/UnslothAI/status/2120536946774769860">https://twitter.com/UnslothAI/status/2120536946774769860</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@GoogleDeepMind</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google DeepMind</span>：心脏、大脑和免疫系统拥有相同 DNA 序列，为何单字母变化只影响部分细胞？AlphaGenome 2 能聚焦特定细胞，帮助科学家理解疾病驱动因素。
+          </p>
+          <p class="item-metric">👁 348.6K · ❤️ 2.4K</p>
+          <a class="item-link" href="https://twitter.com/GoogleDeepMind/status/2120532824465805749">https://twitter.com/GoogleDeepMind/status/2120532824465805749</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@ByteEcosystem</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Byte</span>：突发：Anthropic 的 IPO 据称已获数倍超额认购；公司计划通过 IPO 和私募配售最高募资 904 亿美元，完全稀释后估值最高达 1.4 万亿美元。
+          </p>
+          <p class="item-metric">👁 92.4K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/ByteEcosystem/status/2120552287730794818">https://twitter.com/ByteEcosystem/status/2120552287730794818</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@ChatGPT</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ChatGPT</span>：桌面版 ChatGPT 现已加入财务功能：帮你看清支出、寻找省钱方式、理解投资，还能搭建自定义财务工具；美国 Free、Go、Plus 和 Pro 用户更新桌面应用即可使用。
+          </p>
+          <p class="item-metric">👁 134.1K · ❤️ 1.8K</p>
+          <a class="item-link" href="https://twitter.com/ChatGPT/status/2120604108893896965">https://twitter.com/ChatGPT/status/2120604108893896965</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：OpenAI 董事会成员在讲座上对听众说，‘你最可能的死因，是一场 AI 事故。’
+          </p>
+          <p class="item-metric">👁 84.8K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2120315772908257668">https://twitter.com/Polymarket/status/2120315772908257668</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@wallstengine</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Wall St Engine</span>：Anthropic 称 Claude Mythos 模型让 Claude 在约 3 天内、几乎无人工干预下跑通 AMD MI355X GPU 的提示处理；这项工作过去要几十名工程师花 6 到 12 个月，而几乎全部专用 GPU 代码都由 Claude 编写或改写。
+          </p>
+          <p class="item-metric">👁 175.7K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/wallstengine/status/2120313107360997690">https://twitter.com/wallstengine/status/2120313107360997690</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

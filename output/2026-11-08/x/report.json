@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-11-08",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "当天最明显的共同信号是：AI 编程代理正被用于从物理仿真、家具设计到三分钟建站的端到端创造，同时本地模型、模型可靠性与研究融资等议题也在升温。",
+  "items": [
+    {
+      "id": "2119036570644967625",
+      "author_name": "Ronin",
+      "author_handle": "DeRonin_",
+      "text": "有人调侃：等 Anthropic CEO 发现，自己显卡上跑的 8GB 无审查模型，已经干完了 Opus 5.5 拒绝干的活。",
+      "url": "https://twitter.com/DeRonin_/status/2119036570644967625",
+      "view_count": 317122,
+      "like_count": 5491
+    },
+    {
+      "id": "2119052253982306393",
+      "author_name": "camper 🦎🎣",
+      "author_handle": "camperaigg",
+      "text": "Fable 5.5 实测第 14 部分：我只给了一句提示，让 Claude 在 Claude Code 里模拟闪电从云层劈到地面；它自主运行 182 分钟、花了 17.57 美元 API 成本，完成风暴、电场、草原灼痕、音效和帧检视，最后输出 28 秒一镜到底的 1080p60 画面。",
+      "url": "https://twitter.com/camperaigg/status/2119052253982306393",
+      "view_count": 45945,
+      "like_count": 1063
+    },
+    {
+      "id": "2118856239719608353",
+      "author_name": "Guillermo Rauch",
+      "author_handle": "rauchg",
+      "text": "Guillermo Rauch 认为，把 aisdk 与 Chat SDK、json-render 结合，就能让对话式代理在 Slack、Teams 等平台直接从 LLM 生成 UI；他判断生成式 UI 会成为人机交互的主流范式。",
+      "url": "https://twitter.com/rauchg/status/2118856239719608353",
+      "view_count": 151768,
+      "like_count": 2323
+    },
+    {
+      "id": "2118958843501920268",
+      "author_name": "Addy Osmani",
+      "author_handle": "addyosmani",
+      "text": "Addy Osmani 提示：把 Claude Code 的输出样式切到 Concise，就能得到简短直接的结果；可在 /config 里开启，或在 settings.json 把 outputStyle 设为 Concise，需要细节时再追问。",
+      "url": "https://twitter.com/addyosmani/status/2118958843501920268",
+      "view_count": 65868,
+      "like_count": 1075
+    },
+    {
+      "id": "2119114359666577909",
+      "author_name": "Polymarket",
+      "author_handle": "Polymarket",
+      "text": "Starlink 宣布一项比赛：任何人都能用 Grok 制作超级碗广告，获胜作品有机会在比赛期间播出。",
+      "url": "https://twitter.com/Polymarket/status/2119114359666577909",
+      "view_count": 170197,
+      "like_count": 4341
+    },
+    {
+      "id": "2119049052532969885",
+      "author_name": "Elia De Leo",
+      "author_handle": "eliadeleoai",
+      "text": "他调侃自己同时养着 14 个 Claude 账号、1 个 ChatGPT 账号和 1 个 Google AI 账号，问 Grok：这到底是在创业，还是在给所有大模型公司众筹？",
+      "url": "https://twitter.com/eliadeleoai/status/2119049052532969885",
+      "view_count": 24819,
+      "like_count": 1458
+    },
+    {
+      "id": "2119132202952798369",
+      "author_name": "@levelsio",
+      "author_handle": "levelsio",
+      "text": "levelsio 说，Claude Code 可以逐件设计家具并给出物料清单，让人直接向供应商下单；他举例用 Opus 5.5 加 Blender 和 FreeCAD 绕过品牌溢价，理论上能省约 85%，把 3 万美元沙发降到 4500 美元。",
+      "url": "https://twitter.com/levelsio/status/2119132202952798369",
+      "view_count": 104186,
+      "like_count": 1301
+    },
+    {
+      "id": "2118896417834156382",
+      "author_name": "Herbert Ong",
+      "author_handle": "herbertong",
+      "text": "Herbert Ong 发图吐槽：Grok 把这片天际线认成了达拉斯。",
+      "url": "https://twitter.com/herbertong/status/2118896417834156382",
+      "view_count": 33790,
+      "like_count": 1037
+    },
+    {
+      "id": "2119114537442189652",
+      "author_name": "Andrej Karpathy",
+      "author_handle": "karpathy",
+      "text": "Karpathy 把 Tristan 的 YouTube 频道榜单做成了 TristanTube：收录 4.7 万个硬核视频，还带 TV 模式；他说这是用 Claude Code 三分钟一次性搞定的。",
+      "url": "https://twitter.com/karpathy/status/2119114537442189652",
+      "view_count": 405551,
+      "like_count": 4890
+    },
+    {
+      "id": "2119102876521824572",
+      "author_name": "Taelin",
+      "author_handle": "VictorTaelin",
+      "text": "Taelin 坦言没有大基金相信 HOC 能盈利，于是把融资缩到 800 万美元、投后估值 1.2 亿美元，自己跟投 100 万美元，并决定 all in 核心 AI 研究，尤其是更可解释、可能更安全的符号模型；他承认大概率会失败，但不想再做一个小应用。",
+      "url": "https://twitter.com/VictorTaelin/status/2119102876521824572",
+      "view_count": 164241,
+      "like_count": 2597
+    }
+  ]
+}

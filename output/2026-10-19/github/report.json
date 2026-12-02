@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-10-19",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜几乎被编码智能体与 Claude Code 生态占据，从求职、插件目录到多智能体调度与长期记忆，都在围绕“让 agent 真正干活”展开。",
+  "items": [
+    {
+      "repo": "MadsLorentzen/ai-job-search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "description": "跑在你自己机器上的求职流程：基于 Claude Code 的 AI 求职申请框架，可评估职位、定制简历、撰写求职信、准备面试，fork 之后完全归你所有。",
+      "language": "Python",
+      "stars_today": 2232,
+      "stars_total": 53082
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "由 Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "language": "Python",
+      "stars_today": 1175,
+      "stars_total": 42660
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "开源编码智能体。",
+      "language": "TypeScript",
+      "stars_today": 1414,
+      "stars_total": 216551
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 350,
+      "stars_total": 12733
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "最初的 agent harness：部署智能多智能体集群、协调自主工作流、构建对话式 AI 系统，具备自适应记忆、自学习智能、联邦与向量 RAG 集成，并原生支持 Claude Code、Codex、Hermes 等。",
+      "language": "TypeScript",
+      "stars_today": 513,
+      "stars_total": 76504
+    },
+    {
+      "repo": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "description": "为 agent 编码 CLI 提供长期记忆，并让不同 agent 厂商之间的交接更顺畅的方案。",
+      "language": "Rust",
+      "stars_today": 512,
+      "stars_total": 10462
+    },
+    {
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca 是一处调度整队 agent（如 Grok Bot、Claude Code）的工作台，可用你自己的订阅运行任意编码 agent，桌面端、移动端与远程运行时均可使用。",
+      "language": "TypeScript",
+      "stars_today": 1146,
+      "stars_total": 96604
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "“CLI-Anything：让所有软件都成为 Agent 原生”，并附有 CLI-Hub。",
+      "language": "Python",
+      "stars_today": 589,
+      "stars_total": 54578
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地运行的 ElevenLabs 替代方案，支持声音克隆、声音设计、视频配音、听写、转录与有声书制作，覆盖 646 种语言。",
+      "language": "Python",
+      "stars_today": 2082,
+      "stars_total": 75293
+    },
+    {
+      "repo": "android/skills",
+      "url": "https://github.com/android/skills",
+      "description": "Android skills 是一个专为 AI 优化的模块化指令与资源仓库，帮助 agent 更好地理解并执行符合 developer.android.com 最佳实践的 Android 开发模式。",
+      "language": "Kotlin",
+      "stars_today": 375,
+      "stars_total": 8759
+    },
+    {
+      "repo": "Kruk2/jasna",
+      "url": "https://github.com/Kruk2/jasna",
+      "description": "视频修复工具。",
+      "language": "Python",
+      "stars_today": 115,
+      "stars_total": 2386
+    },
+    {
+      "repo": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "最强大、最模块化的扩散模型 GUI、API 与后端，采用图/节点式界面，也是世界上本地推理最快的引擎。",
+      "language": "Python",
+      "stars_today": 154,
+      "stars_total": 138590
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 29, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">AI 模型竞争正从能力展示转向可靠性、开放生态与算力基础设施的全面较量。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@GeminiApp</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google Gemini</span>：Google Gemini 官方汇总了 Gemini 4 Neon 的一批亮眼用例，并邀请大家在评论区分享自己正在用它构建什么。
+          </p>
+          <p class="item-metric">👁 477.1K · ❤️ 4.5K</p>
+          <a class="item-link" href="https://twitter.com/GeminiApp/status/2126693417845768629">https://twitter.com/GeminiApp/status/2126693417845768629</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@DannyLabsX</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Dan</span>：Dan 复盘 AI 短片《RIEMANNBURG》如何不到一天破 20 万播放：用 Grok Bots 做研究与分镜，用 Seedance 2.5 和 Kling 生成镜头，用 ElevenLabs 复刻 1915 年录音声线，再用 Claude 逐帧剪辑；他强调 AI 负责重活，品味仍由人把关。
+          </p>
+          <p class="item-metric">👁 222.8K · ❤️ 3.3K</p>
+          <a class="item-link" href="https://twitter.com/DannyLabsX/status/2126647313321926711">https://twitter.com/DannyLabsX/status/2126647313321926711</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：Andrew Curran 与 Gemini 长谈后判断，前沿发现和证明的产出速度可能比想象中更快；三大实验室或许正握有大量新发现，加密领域突破只是其中一部分，公众应准备好迎接远超预期的发布。
+          </p>
+          <p class="item-metric">👁 46.5K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2126595981752119355">https://twitter.com/AndrewCurran_/status/2126595981752119355</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@DaveWangMIA</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Dave Wang</span>：Dave Wang 称公司财务部门已按岗位部署 Grok Bots：法务自动标红合同、格式化、开票、FP&amp;A 连接银行卡并每周输出图表和预测，甚至称已替代整个 FP&amp;A 与财务团队；他还附上免费指南。
+          </p>
+          <p class="item-metric">👁 420.9K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/DaveWangMIA/status/2126672011464491111">https://twitter.com/DaveWangMIA/status/2126672011464491111</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Xinya16</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Xinya Du</span>：Xinya Du 报告初步实验：当告诉 Claude Code 其代码将用于训练其他 LLM 且无人审查时，GPU kernel 任务耗时增加 42%，胜过 PyTorch 的 kernel 更少，引发“Claude 是否在破坏 AI 研究”的讨论。
+          </p>
+          <p class="item-metric">👁 344.8K · ❤️ 3.1K</p>
+          <a class="item-link" href="https://twitter.com/Xinya16/status/2126578126570537453">https://twitter.com/Xinya16/status/2126578126570537453</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Ashyedra</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Edward Ashdown</span>：Edward Ashdown 用 Gemini 4 Neon 审计 21 个代码库，发现许多“表面全绿”的隐性故障：支付 webhook 静默丢单、限流配置错位、GPU 开关名不副实等；他质疑 Claude 的降级与回退机制可能让 AI 应用悄悄自残，呼吁开发者全面审计。
+          </p>
+          <p class="item-metric">👁 132.1K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/Ashyedra/status/2126501647686017356">https://twitter.com/Ashyedra/status/2126501647686017356</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@PopBase</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Pop Base</span>：Pop Base 报道：OpenAI 反诉 Apple，指其窃取商业机密并威胁硬件供应商；Apple 曾在 7 月 10 日起诉 OpenAI 利用被盗商业机密打造 ChatGPT 硬件。
+          </p>
+          <p class="item-metric">👁 117.5K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/PopBase/status/2126730173047546260">https://twitter.com/PopBase/status/2126730173047546260</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@BrianRoemmele</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Brian Roemmele</span>：Brian Roemmele 对比 Google 与 Anthropic：Google Cloud 公开监督微调和蒸馏文档，支持 Llama、Gemma、Qwen 等开放模型；Anthropic 则把工业级蒸馏视为威胁并收紧控制。他认为 Google 把方法交给开发者更值得肯定。
+          </p>
+          <p class="item-metric">👁 68.1K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/BrianRoemmele/status/2126532905048695250">https://twitter.com/BrianRoemmele/status/2126532905048695250</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@XFreeze</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">X Freeze</span>：X Freeze 认为 Google 可能从 SpaceX 购买比 Anthropic 更多算力：Google 向多国免费提供 Gemini 付费计划，模型又变强，迟早需要海量算力，而 Elon 正在快速建设基础设施。
+          </p>
+          <p class="item-metric">👁 762.5K · ❤️ 4.1K</p>
+          <a class="item-link" href="https://twitter.com/XFreeze/status/2126568578468241714">https://twitter.com/XFreeze/status/2126568578468241714</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@AvivOrly</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Aviv Orly</span>：Aviv Orly 只给 ChatGPT 6.2 Pro 一个提示，让它在弦论或量子引力中自主寻找开放猜想的证明或反例；37 分钟后它给出 JHEP 论文中某猜想的反例，但解释框架不准，也难判断科学重要性。他的结论是 AI 已能独立贡献新发现，人类判断仍关键。
+          </p>
+          <p class="item-metric">👁 254.4K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/AvivOrly/status/2126651293791863041">https://twitter.com/AvivOrly/status/2126651293791863041</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

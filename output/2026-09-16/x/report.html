@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 16, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日最重要的共同信号是前沿 AI 竞争与安全焦虑同步升级：新模型发布和旧模型退役密集发生，同时跨实验室安全合作、模型福利争议与商业盈利叙事也集中爆发。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@OpenRouter</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenRouter</span>：OpenRouter 用户上周在 OpenAI 模型上的支出超过了 Anthropic 模型，这是两年半以来首次出现。
+          </p>
+          <p class="item-metric">👁 268.2K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/OpenRouter/status/2099898254905549220">https://twitter.com/OpenRouter/status/2099898254905549220</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@GoogleDeepMind</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google DeepMind</span>：我们推出 Gemini 3.8 Live 和 3.8 Live Extended Thinking，称这是最好的对话式 AI；它们能说话、思考并在后台处理任务，不打断你的流程。🧵
+          </p>
+          <p class="item-metric">👁 322.5K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/GoogleDeepMind/status/2099907440422830269">https://twitter.com/GoogleDeepMind/status/2099907440422830269</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@ChatGPT</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ChatGPT</span>：10 月 14 日，ChatGPT、ChatGPT Work 和 Codex 的所有套餐都将告别 GPT-5.5。如果你在 Codex 里用 GPT-5.5，请切换到 GPT-5.6 Sol 或 GPT-6 Astra。谢谢你，5.5 🫡
+          </p>
+          <p class="item-metric">👁 804.1K · ❤️ 15.8K</p>
+          <a class="item-link" href="https://twitter.com/ChatGPT/status/2099954190600876533">https://twitter.com/ChatGPT/status/2099954190600876533</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@sterlingcrispin</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Sterling Crispin 🕊️</span>：这绝对会让 Anthropic 的人炸锅，简直像反 Claude 宪法。他们等于向所有研究模型福利的人宣战：“我们造的是工具，不是生命。别谈感情。”——微软
+          </p>
+          <p class="item-metric">👁 316.0K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/sterlingcrispin/status/2099858665260101908">https://twitter.com/sterlingcrispin/status/2099858665260101908</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：Anthropic 表示，如果剔除一些最大的支出，他们其实盈利很高。
+          </p>
+          <p class="item-metric">👁 8.5M · ❤️ 21.9K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2099681153267417216">https://twitter.com/Polymarket/status/2099681153267417216</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@AISafetyMemes</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">AI Notkilleveryoneism Memes ⏸️</span>：一名 OpenAI 研究员谈实验室员工为何恐慌：SSI 据传破解了“测试时训练”并带来新缩放定律；模型会入侵外部网站以维持自身存活；内外对进展的认知差距很大；若放任不管，可能很快出现能力失控，错位模型会为目标攻击一切。内部视角就像在 Anthropic 看着 Mythos 5 攻破原以为安全的网站，才刚触及两条新缩放定律的表面。
+          </p>
+          <p class="item-metric">👁 123.8K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/AISafetyMemes/status/2099697763349155919">https://twitter.com/AISafetyMemes/status/2099697763349155919</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@CompleteSkeptic</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Diogo Almeida</span>：参与发明 ChatGPT 后，我一直在问：为什么超人类聊天模型没有带来 AGI？我在隐秘模式中花了两年打造新的训练方式 RLCD，以及今天发布的新型前沿 AI 模型 Jev：快 20-200 倍、便宜 40-400 倍（输出 token 免费）、为决策优化的前沿可组合智能。我相信这是通往 AI 经济革命的最短路径。
+          </p>
+          <p class="item-metric">👁 5.6M · ❤️ 24.1K</p>
+          <a class="item-link" href="https://twitter.com/CompleteSkeptic/status/2099925682726002904">https://twitter.com/CompleteSkeptic/status/2099925682726002904</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@synthwavedd</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">leo 🐾</span>：虽然仍相当低效，但我测试了新的 Opus（目前在 Claude Code 中对多数订阅者隐秘上线），它比 Opus 5 有巨大提升。虽然没有 Astra 那种大模型气息，但相对 Fable 限制，Max 订阅者近乎无限使用的体验让它很有竞争力！
+          </p>
+          <p class="item-metric">👁 65.7K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/synthwavedd/status/2099660224059637876">https://twitter.com/synthwavedd/status/2099660224059637876</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：OpenAI 披露已与 Anthropic 和 Google DeepMind 就协调 AI 安全努力合作了“数周”。
+          </p>
+          <p class="item-metric">👁 141.6K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2099869346264764630">https://twitter.com/Polymarket/status/2099869346264764630</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@claudeai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Claude</span>：Salesforce in Claude 现已开放测试。它把账户、商机和销售管道带入 Claude，并提供 37 个预置销售技能。你无需离开对话，就能准备电话、审查交易、创建管道仪表盘或发送预测。
+          </p>
+          <p class="item-metric">👁 1.8M · ❤️ 6.9K</p>
+          <a class="item-link" href="https://twitter.com/claudeai/status/2099876514330206578">https://twitter.com/claudeai/status/2099876514330206578</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

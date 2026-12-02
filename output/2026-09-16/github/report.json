@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-09-16",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的核心方向是 AI Agent 工具链与本地化大模型推理：从编码/研究 Agent 的技能与运行时，到纯 C 流式加载 MoE 模型和本地语音克隆，都在把智能能力搬到开发者自己手里。",
+  "items": [
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "在阿里巴巴规模下久经考验的高效代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，给出精确到行的评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars_today": 2756,
+      "stars_total": 28566
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "在你已有的硬件上运行前沿 MoE 模型——纯 C、零依赖，专家参数从磁盘流式加载；引擎极小，模型极大。🐦",
+      "language": "C",
+      "stars_today": 2026,
+      "stars_total": 33836
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是完全本地运行的开源 ElevenLabs 替代方案——支持 646 种语言的语音克隆、音色设计、视频配音、听写、转写与有声书制作。",
+      "language": "Python",
+      "stars_today": 2072,
+      "stars_total": 30972
+    },
+    {
+      "repo": "melgarafael/DeskcommCRM",
+      "url": "https://github.com/melgarafael/DeskcommCRM",
+      "description": "开源 AI 销售操作系统——带原生 AI Agent 与 WhatsApp（WAHA）的自托管 CRM，是 Kommo、Octadesk 与 Intercom 的开源替代，面向所有靠聊天成交的业务，支持 MCP、多租户与 LGPD。",
+      "language": "TypeScript",
+      "stars_today": 193,
+      "stars_total": 2833
+    },
+    {
+      "repo": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "把你的编码智能体变成研究智能体。",
+      "language": "Rust",
+      "stars_today": 531,
+      "stars_total": 3359
+    },
+    {
+      "repo": "danny-avila/LibreChat",
+      "url": "https://github.com/danny-avila/LibreChat",
+      "description": "增强版 ChatGPT 克隆：具备 Agents、MCP、Skills、DeepSeek、Anthropic、AWS、OpenAI、Responses API、Azure、Groq、o1、GPT-5、Mistral、OpenRouter、Vertex AI、Gemini、Artifacts、AI 模型切换、消息搜索、Code Interpreter、langchain、DALL-E-3、OpenAPI Actions、Functions、安全多用户认证与预设，可开源自托管。",
+      "language": "TypeScript",
+      "stars_today": 254,
+      "stars_total": 43834
+    },
+    {
+      "repo": "MG1937/ASC",
+      "url": "https://github.com/MG1937/ASC",
+      "description": "ASC 是一款超高速的 Android 反编译前端，专为 Agent 与移动端研究者设计。",
+      "language": "Python",
+      "stars_today": 129,
+      "stars_total": 1172
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编码智能体的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 307,
+      "stars_total": 94798
+    },
+    {
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent 工具包：统一的 LLM API、agent 循环、TUI 与编码 agent CLI。",
+      "language": "TypeScript",
+      "stars_today": 458,
+      "stars_total": 105711
+    }
+  ]
+}

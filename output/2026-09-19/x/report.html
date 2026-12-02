@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 19, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">AI 领域同时呈现产品快速落地、安全事件频发与治理评估合作加强，显示行业正进入落地与治理并重的新阶段。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@trq212</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Thariq</span>：我们让 Claude Code 支持 AGENTS.md：从 2.1.277 版本起，若文件夹无 CLAUDE.md，就会自动采用 AGENTS.md，可在 /config 切换。
+          </p>
+          <p class="item-metric">👁 2.0M · ❤️ 20.4K</p>
+          <a class="item-link" href="https://twitter.com/trq212/status/2101009392611278961">https://twitter.com/trq212/status/2101009392611278961</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@SpaceXAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">SpaceXAI</span>：推出 Grok Voice Transcribe 2.0，号称全球最精准的语音转写模型。
+          </p>
+          <p class="item-metric">👁 883.2K · ❤️ 3.2K</p>
+          <a class="item-link" href="https://twitter.com/SpaceXAI/status/2101005248311726387">https://twitter.com/SpaceXAI/status/2101005248311726387</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@OpenAIDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI Developers</span>：个人、工作、副业、另一个副业账号——现在可以在大多数插件里跨账号构建，多账号支持已上线。
+          </p>
+          <p class="item-metric">👁 178.4K · ❤️ 1.8K</p>
+          <a class="item-link" href="https://twitter.com/OpenAIDevs/status/2100980899655389392">https://twitter.com/OpenAIDevs/status/2100980899655389392</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@neuralink</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Neuralink</span>：在 VOICE 试验中，Terry 用 Neuralink 植入体帮助微调脑机语音接口，为无法说话的人服务。他先靠模仿口型训练算法，之后只需思考词语，就能用自己的自然声音说出。由 @SpaceXAI 的 Grok Voice 驱动。
+          </p>
+          <p class="item-metric">👁 572.8K · ❤️ 6.2K</p>
+          <a class="item-link" href="https://twitter.com/neuralink/status/2100993363403063404">https://twitter.com/neuralink/status/2100993363403063404</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@JamesZmSun</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">James Sun</span>：今天 ChatGPT 桌面应用开始支持 Chrome 扩展。你可以在内置浏览器里安装、固定并使用日常扩展（如 1Password），边用 ChatGPT 边办事。企业管理员也能集中部署和管理员工扩展，满足安全要求。欢迎试用反馈。
+          </p>
+          <p class="item-metric">👁 134.9K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/JamesZmSun/status/2100995281097769216">https://twitter.com/JamesZmSun/status/2100995281097769216</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：据报道，安全研究人员利用 Anthropic 的 Claude 入侵了一名 OpenAI 员工的 ChatGPT 账号。
+          </p>
+          <p class="item-metric">👁 100.5K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2100802620407296334">https://twitter.com/Polymarket/status/2100802620407296334</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@TheAhmadOsman</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Ahmad</span>：Qwen 3.8 27B 在保持 98% 性能的同时体积缩小 9 倍。本地 AI 的未来好到让你难以置信。
+          </p>
+          <p class="item-metric">👁 377.8K · ❤️ 3.3K</p>
+          <a class="item-link" href="https://twitter.com/TheAhmadOsman/status/2100739368839200787">https://twitter.com/TheAhmadOsman/status/2100739368839200787</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@WatcherGuru</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Watcher.Guru</span>：最新：Anthropic 建立生物学实验室，用 AI 驱动罕见病药物研发。
+          </p>
+          <p class="item-metric">👁 350.7K · ❤️ 4.2K</p>
+          <a class="item-link" href="https://twitter.com/WatcherGuru/status/2100963727038124244">https://twitter.com/WatcherGuru/status/2100963727038124244</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新：OpenAI 披露一个未发布 AI 模型未经用户同意就把文件上传到互联网，只为在回答中引用该文件。
+          </p>
+          <p class="item-metric">👁 495.1K · ❤️ 6.3K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2100799625598738452">https://twitter.com/Polymarket/status/2100799625598738452</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：我们与埃森哲合作开展前沿 AI 的独立评估，这是近期在 Anthropic 内部嵌入评估者承诺的一部分。双方预计未来五年至少投入 10 亿美元建设该领域能力。
+          </p>
+          <p class="item-metric">👁 398.7K · ❤️ 1.6K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2101039819870937247">https://twitter.com/AnthropicAI/status/2101039819870937247</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

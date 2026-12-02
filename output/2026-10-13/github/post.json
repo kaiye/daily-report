@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-10-13T00:01:00.656Z",
+  "source_raw": "raw.json",
+  "source_count": 9,
+  "item_count": 8,
+  "language_breakdown": {
+    "TypeScript": 2,
+    "JavaScript": 1,
+    "Rust": 1,
+    "Python": 2,
+    "HTML": 1,
+    "Jupyter Notebook": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars_today": 45327,
+      "stars_total": 155676,
+      "forks": 35854
+    },
+    {
+      "rank": 2,
+      "repo": "bilawalsidhu/gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "description": "A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.",
+      "language": "JavaScript",
+      "stars_today": 1895,
+      "stars_total": 53616,
+      "forks": 10601
+    },
+    {
+      "rank": 3,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "language": "TypeScript",
+      "stars_today": 246,
+      "stars_total": 27269,
+      "forks": 1942
+    },
+    {
+      "rank": 4,
+      "repo": "storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "stars_today": 4095,
+      "stars_total": 21912,
+      "forks": 3544
+    },
+    {
+      "rank": 5,
+      "repo": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "language": "Python",
+      "stars_today": 157,
+      "stars_total": 154967,
+      "forks": 22635
+    },
+    {
+      "rank": 6,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_today": 2081,
+      "stars_total": 52555,
+      "forks": 3323
+    },
+    {
+      "rank": 7,
+      "repo": "lyogavin/airllm",
+      "url": "https://github.com/lyogavin/airllm",
+      "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
+      "language": "Jupyter Notebook",
+      "stars_today": 879,
+      "stars_total": 37503,
+      "forks": 3870
+    },
+    {
+      "rank": 9,
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_today": 626,
+      "stars_total": 59083,
+      "forks": 9308
+    }
+  ]
+}

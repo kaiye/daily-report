@@ -1,0 +1,71 @@
+{
+  "report_date": "2026-11-04",
+  "section": "media",
+  "title": "媒体资讯",
+  "summary": "头部AI公司正围绕搜索入口、代理可控性与模型身份验证展开竞争，同时资本继续流向推理基础设施和AI代理工具。",
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI称ChatGPT搜索使用量已相当于谷歌的20%",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
+      "published_at": "2026-11-03T18:30:42.000Z",
+      "summary": "OpenAI消费产品负责人Adam Fry透露，ChatGPT的搜索查询量已达到谷歌的20%，反映部分用户正把“Ask Chat”当作搜索入口。"
+    },
+    {
+      "source": "极客公园",
+      "title": "马斯克称Grok Bot服务成本高到难以为继，Anthropic第三季度营收近170亿美元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115814&idx=1&sn=ad06ea700854e4d905fa2dd79c661376",
+      "published_at": "2026-11-03T00:42:00.000Z",
+      "summary": "Anthropic在更新后的S-1中披露第三季度营收达169.6亿美元、环比增长47%，马斯克则回应Grok Bot额度消耗过快是因为服务成本高到难以为继。"
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "从OpenClaw到Super Agent：AI代理产品如何演进",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807992&idx=1&sn=821997daaf7926936b0b4f59fd82ceb0",
+      "published_at": "2026-11-03T09:35:00.000Z",
+      "summary": "文章以DeepSeek Harness产品团队发布的Super Agent为切入点，梳理今年Agent产品从聊天工具里的Bot走向更复杂Super Agent的演进逻辑。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic正研发FlashProve系统以验证AI模型身份",
+      "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
+      "published_at": "2026-11-03T22:41:03.000Z",
+      "summary": "该系统名为FlashProve，旨在让任何人都能核查某条AI回复是否确实来自其所声称的模型。"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "“逆向博弈论”如何约束AI代理",
+      "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
+      "published_at": "2026-11-03T10:43:41.000Z",
+      "summary": "这种新方法通过设计激励机制，让强大的AI模型倾向于遵守规则，从而服务于AI对齐目标。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Y Combinator的Garry Tan每年在AI代理token上花费高达20万美元",
+      "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
+      "published_at": "2026-11-03T00:35:52.000Z",
+      "summary": "他在Walter Isaacson播客《The Builders》中自嘲因过度使用AI代理而出现“网络精神病”，并称自己有时几乎不睡。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "谷歌允许学校关闭AI工具，但代价是失去搜索服务",
+      "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/",
+      "published_at": "2026-11-03T16:30:34.000Z",
+      "summary": "由于AI功能已整合进搜索引擎，选择全面限制AI的学校将无法继续使用Google Search。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "苹果开始让Siri AI接入第三方应用",
+      "url": "https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps",
+      "published_at": "2026-11-03T20:16:17.000Z",
+      "summary": "随着iOS 27.3更新推出，开发者可将Siri AI的新功能集成到“所有应用”中，让语音助手基于用户数据执行跨应用操作。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI推理初创公司Fal估值翻倍至160亿美元",
+      "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
+      "published_at": "2026-11-03T19:34:43.000Z",
+      "summary": "这家成立五年的公司完成由Bessemer领投的13亿美元融资，需求激增推动其估值升至160亿美元。"
+    }
+  ]
+}

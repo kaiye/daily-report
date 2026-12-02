@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 25, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期最核心的信号是 AI 模型与算力竞争白热化，同时安全审查、天价订阅和基础设施风险正成为行业共同关注的焦点。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@pcshipp</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">pc</span>：如果 Codex 不解决使用限制，用户会从 GPT-6 Astra 转向 Opus 5.5。
+          </p>
+          <p class="item-metric">👁 47.9K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/pcshipp/status/2103070226036527255">https://twitter.com/pcshipp/status/2103070226036527255</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@addyosmani</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Addy Osmani</span>：Claude Opus 5.5 用 JavaScript 逐帧绘制了这段动画，40 秒讲清“浏览器如何工作”。
+          </p>
+          <p class="item-metric">👁 85.4K · ❤️ 1.6K</p>
+          <a class="item-link" href="https://twitter.com/addyosmani/status/2103009037164110327">https://twitter.com/addyosmani/status/2103009037164110327</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：Grok 即将加入 𝕏 群聊，像普通成员一样参与对话。
+          </p>
+          <p class="item-metric">👁 128.7K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2103216023394812260">https://twitter.com/Polymarket/status/2103216023394812260</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@testingcatalog</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">🚨 AI News | TestingCatalog</span>：OpenAI 🔥：即将推出的 ChatGPT Pro Max 订阅价为 500 美元，将成为市面上最贵的 AI 订阅之一；希望它“值得等待”👀
+          </p>
+          <p class="item-metric">👁 224.5K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/testingcatalog/status/2103238785278312463">https://twitter.com/testingcatalog/status/2103238785278312463</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新调查显示，前 Anthropic 研究员 Jacob Coxon 在发起警告 AI 存在性风险的病毒式活动时，曾与一家“末日论公关公司”合作。
+          </p>
+          <p class="item-metric">👁 50.2K · ❤️ 989</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2103259306372276381">https://twitter.com/Polymarket/status/2103259306372276381</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@XFreeze</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">X Freeze</span>：很多人不知道，SpaceX 实际上为 Anthropic 和 Google 提供 AI 算力：Anthropic 每月为 Colossus 算力支付 12.5 亿美元，Google 每月为约 11 万块 GPU 支付近 10 亿美元。Elon 的数据中心建设速度几乎无人能及。
+          </p>
+          <p class="item-metric">👁 54.1K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/XFreeze/status/2103168123608392114">https://twitter.com/XFreeze/status/2103168123608392114</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@emollick</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Ethan Mollick</span>：进展快得惊人：2025 年 9 月，顶级超级预测者认为 AI 到 2026 年 9 月解决千禧年难题的概率仅 1.7%，更乐观的行业专家也只给 4.6%；他们还严重低估了 AI 实验室的收入。
+          </p>
+          <p class="item-metric">👁 137.8K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/emollick/status/2102926079791124760">https://twitter.com/emollick/status/2102926079791124760</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：今天起，Claude 对在回应前被安全措施拦截的请求恢复计费，仅限生物学、蒸馏攻击和前沿 LLM 开发等低误报类别。近期出现协同攻击，这是防御层之一；测试中 99.7% 的 Claude Code、Claude.ai 或 Cowork 账户未触发这些“计费拦截”，分类器误报率低于 0.1%。若认为误拦，请用 /feedback 报告。
+          </p>
+          <p class="item-metric">👁 655.7K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2103170368794185758">https://twitter.com/ClaudeDevs/status/2103170368794185758</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@zerohedge</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">zerohedge</span>：重磅：Oracle 就新墨西哥州数据中心发出不可抗力通知。
+          </p>
+          <p class="item-metric">👁 620.4K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/zerohedge/status/2103098576096428446">https://twitter.com/zerohedge/status/2103098576096428446</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@bryan_johnson</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Bryan Johnson</span>：很酷：一个 AI 智能体通过把原始遗传密码当纯文本阅读，发现了新的类 CRISPR 系统。这次是幸运发现，因为智能体在生物软件中连续十次都错过了它。看来身体也得变成纯文本，我们才不会死。
+          </p>
+          <p class="item-metric">👁 142.7K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/bryan_johnson/status/2102936137203667334">https://twitter.com/bryan_johnson/status/2102936137203667334</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

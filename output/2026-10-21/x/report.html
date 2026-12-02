@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">OCT 21, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">AI 代理正从演示走向真实工作流，同时本地化部署与开放模型生态成为竞争焦点。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@ktoya_me</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Boris Starkov</span>：我们上线了一个巨大的伦敦等距像素地图，灵感来自 @_coenen 九个月前的纽约演示。我的 agent 完成了数据集创建、微调 qwen 图像 LoRA 适配器、多日推理，还搭了一个高效的瓦片查看器。
+          </p>
+          <p class="item-metric">👁 241.4K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/ktoya_me/status/2112439926071693741">https://twitter.com/ktoya_me/status/2112439926071693741</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@thsottiaux</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Tibo</span>：周末有用户反映用量消耗异常。我们查明约 4 万个账户的用量限制与实际套餐不一致，已逐一联系并修正，会为受影响用户补充额度。抱歉这次搞错了。
+          </p>
+          <p class="item-metric">👁 656.7K · ❤️ 8.9K</p>
+          <a class="item-link" href="https://twitter.com/thsottiaux/status/2112592264686149749">https://twitter.com/thsottiaux/status/2112592264686149749</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@sama</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Sam Altman</span>：我很感激 Aleksander 接受邀请来做这件事；面对超级智能带来的安全与安保挑战，他的能力非常合适。
+          </p>
+          <p class="item-metric">👁 334.1K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/sama/status/2112652656602923366">https://twitter.com/sama/status/2112652656602923366</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@tianyi</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Tianyi Cui</span>：我们发布 DeepInfer、deepseek-recipe 等关键组件，希望更多公司和机构能部署 DeepSeek 模型并从中获益。
+          </p>
+          <p class="item-metric">👁 60.3K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/tianyi/status/2112529760748437977">https://twitter.com/tianyi/status/2112529760748437977</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@AravSrinivas</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Aravind Srinivas</span>：现在可以在 Mac 上完全本地运行 Perplexity Computer，无需云推理，甚至不用 WiFi。享受吧！
+          </p>
+          <p class="item-metric">👁 92.5K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/AravSrinivas/status/2112583333825950207">https://twitter.com/AravSrinivas/status/2112583333825950207</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@JackEllis</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Jack Ellis</span>：昨晚我让 ChatGPT 帮我做一个替代每月 10 美元应用的工具，想加些自定义功能。醒来发现它做出了完美克隆；然后我觉得这项目纯属浪费时间，就删了。
+          </p>
+          <p class="item-metric">👁 483.2K · ❤️ 5.1K</p>
+          <a class="item-link" href="https://twitter.com/JackEllis/status/2112385564905550146">https://twitter.com/JackEllis/status/2112385564905550146</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@SawyerMerritt</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Sawyer Merritt</span>：SpaceX 宣布 Grok @Bot 本月早些时候付费周用户达 80 万，较上月翻倍多。
+          </p>
+          <p class="item-metric">👁 38.7K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/SawyerMerritt/status/2112649901196894438">https://twitter.com/SawyerMerritt/status/2112649901196894438</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@gabriel1</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">gabriel</span>：我让 Claude 加倍努力，并一次性问完所有问题，这样我就能去睡觉、让它继续干活；它听完偏好后还祝我晚安。
+          </p>
+          <p class="item-metric">👁 33.4K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/gabriel1/status/2112435003607175168">https://twitter.com/gabriel1/status/2112435003607175168</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@theo</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Theo - t3.gg</span>：我费尽心思隐藏自己提前拿到模型的事。结果 Fable 5.1 调用 Opus 5.5 后犯糊涂，幻觉出 Fable 5.5（在 Julius 电脑上），现在大家都说我们泄露了一个根本不存在的模型？笑死。
+          </p>
+          <p class="item-metric">👁 148.8K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/theo/status/2112503499774890100">https://twitter.com/theo/status/2112503499774890100</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@MistralAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Mistral AI</span>：推出 Voxtral 3：业界领先的转写与语音模型，为 Mistral 新的语音 agents API 提供支持。🧵
+          </p>
+          <p class="item-metric">👁 145.2K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/MistralAI/status/2112574615318876178">https://twitter.com/MistralAI/status/2112574615318876178</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

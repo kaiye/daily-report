@@ -1,0 +1,72 @@
+{
+  "report_date": "2026-10-08",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的共同主线是 AI 编码智能体生态，智能体技能包、跨会话记忆与面向智能体的专业能力扩展成为最集中的方向。",
+  "items": [
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "用智能体逆向工程任何东西，从应用行为一直深入到原生二进制文件。",
+      "language": "TypeScript",
+      "stars_today": 4655,
+      "stars_total": 14920
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1403,
+      "stars_total": 279560
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "让编码智能体不再把答案埋起来的技能，输出对 ADHD 友好。",
+      "language": "Python",
+      "stars_today": 619,
+      "stars_total": 55092
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Factory Droid 和 Pi 的编辑级图表设计，42 种图表类型，自包含 HTML + SVG，没有阴影，也没有 Mermaid 式的粗糙感。",
+      "language": "HTML",
+      "stars_today": 825,
+      "stars_total": 44942
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编码智能体的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 677,
+      "stars_total": 102794
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为每个智能体带来跨会话的持久上下文——捕捉智能体在会话中的一切操作，用 AI 压缩，再把相关上下文注入未来的会话，兼容 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 578,
+      "stars_total": 97699
+    },
+    {
+      "repo": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "用开源驱动、跨操作系统机群以及面向训练、评估和数据生成的基准，扩展 computer-use 2.0。",
+      "language": "Rust",
+      "stars_today": 228,
+      "stars_total": 28733
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向编码智能体的技能，用于多阶段安全审计，产出经过独立验证、机器可读的发现。",
+      "language": "JavaScript",
+      "stars_today": 576,
+      "stars_total": 26033
+    }
+  ]
+}

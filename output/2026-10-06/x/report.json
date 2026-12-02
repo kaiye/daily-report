@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-10-06",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "今日 X 上最明显的共同信号是：围绕 GPT-6.1 Sol、Claude Opus 5.5 等新模型的竞争已从单纯跑分转向订阅性价比、智能体工作流与实际工具生态的全面较量。",
+  "items": [
+    {
+      "id": "2107158998495748264",
+      "author_name": "Tibo",
+      "author_handle": "thsottiaux",
+      "text": "第 1 天：我们已将订阅内 GPT-6 Astra 与 GPT-6.1 Sol 的默认速度整体提升约 50%，覆盖所有使用 Sign in With ChatGPT 的产品与合作伙伴（包括 OpenCode、Pi、Amp、Devin 等）。你无需做任何改动，两小时内就能感受到。",
+      "url": "https://twitter.com/thsottiaux/status/2107158998495748264",
+      "view_count": 1397282,
+      "like_count": 16447
+    },
+    {
+      "id": "2107161990808674404",
+      "author_name": "Liquid AI",
+      "author_handle": "liquidai",
+      "text": "Liquid AI 发布支持视觉的 d1 决策模型：可输入图像、文本或两者，在六个真实场景（如客服工单过滤、电路板检查）中，四项任务追平或超过 GPT-6.1 Sol；成本低 19 至 200 倍，文本决策仅需 200 至 300 毫秒，且无需生成 token。",
+      "url": "https://twitter.com/liquidai/status/2107161990808674404",
+      "view_count": 64026,
+      "like_count": 1054
+    },
+    {
+      "id": "2107180306390544775",
+      "author_name": "LiveAvatar",
+      "author_handle": "TryLiveAvatar",
+      "text": "LiveAvatar 说，学语言最难的口语练习一直依赖真人陪练，而这种情况刚刚被改变；他们介绍了这对学习者、教师、学校和产品团队意味着什么。",
+      "url": "https://twitter.com/TryLiveAvatar/status/2107180306390544775",
+      "view_count": 341556,
+      "like_count": 1445
+    },
+    {
+      "id": "2106949633406640500",
+      "author_name": "Matt Shumer",
+      "author_handle": "mattshumer_",
+      "text": "Matt Shumer：如果 Claude Opus 5.5 具备 Codex 级别的电脑操作能力，那它将无可匹敌。",
+      "url": "https://twitter.com/mattshumer_/status/2106949633406640500",
+      "view_count": 112179,
+      "like_count": 1756
+    },
+    {
+      "id": "2107086714820870617",
+      "author_name": "Jayden Davis",
+      "author_handle": "JaydenDavisNC",
+      "text": "Jayden Davis 用 Fable 5.5 在 Blender 里做出一段很棒的动画：音乐、模型、动画和绑定全部由该模型完成。他感叹这模型确实厉害，并强调这不是 OpenAI 的宣传片。",
+      "url": "https://twitter.com/JaydenDavisNC/status/2107086714820870617",
+      "view_count": 131258,
+      "like_count": 2086
+    },
+    {
+      "id": "2107192901537329354",
+      "author_name": "Thariq",
+      "author_handle": "trq212",
+      "text": "Thariq 正在开发一个能让 Claude Code 生成更好 HTML 计划的 skill：它用简单语言说明、展示代码片段、暴露问题并生成原型图，静态检查还能减少 Claude 常见失败情况。他希望在大范围发布前听听反馈。",
+      "url": "https://twitter.com/trq212/status/2107192901537329354",
+      "view_count": 100231,
+      "like_count": 2039
+    },
+    {
+      "id": "2106925306736955566",
+      "author_name": "imjustnewatai",
+      "author_handle": "imjustnewatai",
+      "text": "有传言称，OpenAI 的 Bel 模型极强，比 Fable 5.5 好很多，可能在年底、甚至 12 月发布；但 Anthropic 也不会输，据说它上周刚完成一次非常大的新预训练。接下来会很有看头。",
+      "url": "https://twitter.com/imjustnewatai/status/2106925306736955566",
+      "view_count": 134744,
+      "like_count": 1757
+    },
+    {
+      "id": "2107210694970237017",
+      "author_name": "Chubby♨️",
+      "author_handle": "kimmonismus",
+      "text": "Chubby♨️ 引用 SemiAnalysis 称，在相同订阅价格下，Opus 5.5 在智能体工作负载上的 API 等效价值是 GPT-6.1 Sol 的 5 倍以上，Anthropic 订阅性价比优势明显；再加上 OpenAI 刚把 200 美元 ChatGPT 套餐的使用限额砍半。",
+      "url": "https://twitter.com/kimmonismus/status/2107210694970237017",
+      "view_count": 116016,
+      "like_count": 2037
+    },
+    {
+      "id": "2107132994045743171",
+      "author_name": "Token Gremlin",
+      "author_handle": "TokenGremlin",
+      "text": "Token Gremlin：OpenAI 开始为 ChatGPT 和 Codex 生成的文本推出不可见水印，一个时代结束了；好消息是它开源了，所以极客们大概五分钟后就能做出去除工具。笑死。",
+      "url": "https://twitter.com/TokenGremlin/status/2107132994045743171",
+      "view_count": 61431,
+      "like_count": 1353
+    },
+    {
+      "id": "2107025949439201347",
+      "author_name": "Howard Luck",
+      "author_handle": "pheenoh",
+      "text": "Howard Luck 担心，最近基于 LLM 的游戏逆向工程爆发，会迫使游戏公司重新大力转向游戏串流。",
+      "url": "https://twitter.com/pheenoh/status/2107025949439201347",
+      "view_count": 79197,
+      "like_count": 2157
+    }
+  ]
+}

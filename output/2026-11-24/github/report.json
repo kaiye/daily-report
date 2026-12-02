@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-11-24",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热方向是面向编码智能体的技能包与 Agent 工作流框架，多个项目围绕 Claude Code、Cursor 等工具的技能库和智能体方法论集中爆发。",
+  "items": [
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包——82 个技能、15 个斜杠命令、覆盖 24 个核心漏洞类别的 681 个已披露报告模式，以及企业身份与基础设施攻击矩阵。",
+      "language": "Python",
+      "stars_today": 2029,
+      "stars_total": 19715
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一个真正能用的智能体技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 840,
+      "stars_total": 325037
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "“CLI-Anything：让所有软件都成为智能体原生”——CLI-Hub：https://clianything.cc/",
+      "language": "Python",
+      "stars_today": 790,
+      "stars_total": 63601
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars_today": 828,
+      "stars_total": 69436
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 397,
+      "stars_total": 18793
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "让智能体更聪明的知识基础设施，通过一个 API 搜索、抓取并接入 550+ 数据提供方。",
+      "language": "TypeScript",
+      "stars_today": 924,
+      "stars_total": 207895
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包。",
+      "language": "C++",
+      "stars_today": 184,
+      "stars_total": 12276
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计，52 种图表类型，自包含 HTML + SVG，没有阴影，也没有 Mermaid 式的敷衍。",
+      "language": "HTML",
+      "stars_today": 620,
+      "stars_total": 70949
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "一个 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和全网研究任意话题，并综合出有依据的总结。",
+      "language": "Python",
+      "stars_today": 797,
+      "stars_total": 73423
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "一套配合 Stitch MCP 服务使用的 Agent Skills 库，每个技能都遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。",
+      "language": "TypeScript",
+      "stars_today": 422,
+      "stars_total": 12269
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "帮你避开 App Store 与 Google Play 的常见拒审——开放手册与提交前守卫，含 124 个已记录的拒审模式与修复方案、隐私清单与数据安全核查、112 个跟踪中的截止日期（EU AI Act、DSA、COPPA、年龄相关法规），以及一个面向 AI 编码智能体的技能。",
+      "language": "Shell",
+      "stars_today": 761,
+      "stars_total": 4942
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "面向 CI/CD 可靠性的开源智能体。",
+      "language": "Python",
+      "stars_today": 436,
+      "stars_total": 14821
+    }
+  ]
+}

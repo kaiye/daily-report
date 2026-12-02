@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-09-24",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热的方向是围绕 AI 智能体的运行时、编排框架与配套开发工具链，从 Google 的编排运行时到各类 agent harness 与技能框架都获得大量关注。",
+  "items": [
+    {
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "面向投资银行、股票研究、私募股权和财富管理等最常见金融服务工作流的参考智能体、技能与数据连接器，同一套系统提示词和技能既可作为 Claude Cowork 插件安装，也可通过 Claude Managed Agents API 部署在自己的工作流引擎后面运行。",
+      "language": "Python",
+      "stars_today": 664,
+      "stars_total": 36926
+    },
+    {
+      "repo": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Google 开源的智能体编排运行时。",
+      "language": "Go",
+      "stars_today": 1543,
+      "stars_total": 9021
+    },
+    {
+      "repo": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "description": "用于配置和监控 Claude Code 的 CLI 工具。",
+      "language": "Python",
+      "stars_today": 389,
+      "stars_total": 31486
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一套真正有效的智能体技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 474,
+      "stars_total": 290675
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "面向 AI 智能体的 Office Harness——把电子表格、文档、幻灯片、画布、关系表和 PDF 放进同一个运行时。",
+      "language": "TypeScript",
+      "stars_today": 1142,
+      "stars_total": 16314
+    },
+    {
+      "repo": "agent-substrate/substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate：核心系统。",
+      "language": "Go",
+      "stars_today": 558,
+      "stars_total": 3482
+    },
+    {
+      "repo": "strands-agents/harness-sdk",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "description": "构建一个智能体 harness 并端到端地掌控它，这是面向生产级 AI 智能体的开源 SDK，支持 Python 与 TypeScript，任意模型、任意云。",
+      "language": "Python",
+      "stars_today": 115,
+      "stars_total": 7830
+    },
+    {
+      "repo": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "description": "智能体工具的 OpenRouter。",
+      "language": "Python",
+      "stars_today": 506,
+      "stars_total": 2698
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "让你的 AI harness 在设计上表现更好的设计语言。",
+      "language": "JavaScript",
+      "stars_today": 304,
+      "stars_total": 70325
+    },
+    {
+      "repo": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "description": "高性能代码智能 MCP 服务器，把代码库索引成持久化的知识图谱——普通仓库毫秒级完成，支持 158 种语言、亚毫秒级查询、token 消耗减少 99%，单个静态二进制文件，零依赖。",
+      "language": "C",
+      "stars_today": 190,
+      "stars_total": 44554
+    },
+    {
+      "repo": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "description": "用编码智能体来剪辑视频。",
+      "language": "Python",
+      "stars_today": 746,
+      "stars_total": 26484
+    }
+  ]
+}

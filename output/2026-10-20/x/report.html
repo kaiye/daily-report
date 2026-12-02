@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">OCT 20, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日 AI 圈的核心信号是官方账号集中发布模型与开发工具更新，覆盖扩散模型、低资源语言编码、开源安全扫描等多条产品线。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@opencode</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenCode</span>：DeepSeek V4.1 Flash 已在 OpenCode Go 和 Free 中更新到 1017 版本，用户端无需做任何改动。
+          </p>
+          <p class="item-metric">👁 250.4K · ❤️ 8.8K</p>
+          <a class="item-link" href="https://twitter.com/opencode/status/2112220734768779441">https://twitter.com/opencode/status/2112220734768779441</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@StefanoErmon</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Stefano Ermon</span>：我们发布 Mercury 3：目前最强的扩散式 LLM，质量超过 GPT-6 Luna 和 Haiku 5.5，速度可达 1000+ token/秒。
+          </p>
+          <p class="item-metric">👁 233.7K · ❤️ 3.4K</p>
+          <a class="item-link" href="https://twitter.com/StefanoErmon/status/2112222911218291051">https://twitter.com/StefanoErmon/status/2112222911218291051</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@marclou</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Marc Lou</span>：用 Opus 5.5 做 vibe coding 简直离谱，像那种高智商朋友，一次做对还不跟你啰嗦细节——80/20 的 AGI。
+          </p>
+          <p class="item-metric">👁 74.0K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/marclou/status/2112155806854693095">https://twitter.com/marclou/status/2112155806854693095</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：我们的新模型增强了对 COBOL、Fortran、Visual Basic 等低资源语言的软件构建与迁移能力，这些语言支撑着银行、政府和企业的关键系统；欢迎企业告诉我们下一步该处理哪些语言和工作流。
+          </p>
+          <p class="item-metric">👁 209.7K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2112310345863930168">https://twitter.com/OpenAI/status/2112310345863930168</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@bot</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Grok Bot</span>：Grok Bot 更进一步：把它设为 iPhone 操作按钮，按一下就能和 Bot 对话。
+          </p>
+          <p class="item-metric">👁 685.8K · ❤️ 10.3K</p>
+          <a class="item-link" href="https://twitter.com/bot/status/2112252507762368684">https://twitter.com/bot/status/2112252507762368684</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：我们推出 OSS Scanner，用最强模型为关键开源项目提供免费定期漏洞扫描，每项发现都附 PoC，并在可能时给出补丁。
+          </p>
+          <p class="item-metric">👁 174.6K · ❤️ 4.1K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2112299602510749992">https://twitter.com/ClaudeDevs/status/2112299602510749992</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@coldniko</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Niko Veit</span>：Strata 0.2.0 公测上线，自带应用内 harness 和终端服务界面，性能大幅提升并支持低端设备。
+          </p>
+          <p class="item-metric">👁 77.1K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/coldniko/status/2112180436810232188">https://twitter.com/coldniko/status/2112180436810232188</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@kimmonismus</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Chubby♨️</span>：Claude 在帮忙做一个温度计应用时抓到一个挖矿程序：“Mac 上跑着不是我放的挖矿程序。”
+          </p>
+          <p class="item-metric">👁 536.7K · ❤️ 9.3K</p>
+          <a class="item-link" href="https://twitter.com/kimmonismus/status/2112047187936907275">https://twitter.com/kimmonismus/status/2112047187936907275</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@__d_1ggin</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Leo</span>：别忘了，LLM 今天能这么快写代码，是因为有海量手写开源代码做训练语料。换成 COBOL、ALGOL 或 Eiffel 这种语料极少的语言试试看。
+          </p>
+          <p class="item-metric">👁 173.2K · ❤️ 5.8K</p>
+          <a class="item-link" href="https://twitter.com/__d_1ggin/status/2112102963137417615">https://twitter.com/__d_1ggin/status/2112102963137417615</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：前谷歌 CEO Eric Schmidt 被曝持有约 1% 的 Anthropic 股份，在 IPO 前价值可能高达 200 亿美元。
+          </p>
+          <p class="item-metric">👁 144.2K · ❤️ 1.6K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2112299065354735715">https://twitter.com/Polymarket/status/2112299065354735715</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

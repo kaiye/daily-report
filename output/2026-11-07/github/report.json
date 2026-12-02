@@ -1,0 +1,40 @@
+{
+  "report_date": "2026-11-07",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "智能体技能成为今日 AI 相关项目中最集中的热点方向。",
+  "items": [
+    {
+      "repo": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology 是一个 Python 框架，可在数据之上构建语义化、基于图的推理层，让 LLM 与智能体工作流获得确定性查询生成、更好的上下文检索和更可解释的 AI。",
+      "language": "Python",
+      "stars_today": 2015,
+      "stars_total": 8988
+    },
+    {
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Google 产品与技术相关的 Agent Skills。",
+      "language": "Python",
+      "stars_today": 534,
+      "stars_total": 22822
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 2070,
+      "stars_total": 316687
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向多阶段安全审计的编码智能体技能，发现结果经独立验证且机器可读。",
+      "language": "JavaScript",
+      "stars_today": 2548,
+      "stars_total": 63939
+    }
+  ]
+}

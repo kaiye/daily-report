@@ -1,0 +1,451 @@
+{
+  "generated_at": "2026-11-26T00:00:16.506Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 37,
+  "items": [
+    {
+      "source": "新智元",
+      "title": "Gemini 4 Neon登顶LiveBench！长流程榜甩开Claude和GPT",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=2&sn=9e2398515e5d4f23adafd26dd399519e",
+      "published_at": "2026-11-25T09:40:00.000Z",
+      "summary": "ASI启示录 2026-11-25 17:40 北京\n\nNeon在LiveBench领先2.5分登顶，可换个榜排第三，单任务成本还输给Astra，这个第一值多少？\n\n### **新智元报道**\n\n这个11月，AI圈在上演「十天三连杀」。\n\n9号 Anthropic 推出 Claude Fable 5.2，17号 OpenAI 甩出 GPT-6.2 Astra，18号谷歌亮出夹在 Carbon 和 Hydrogen 之间的 Gemini 4 Neon。\n\n四天后，博主 @AI_Screening 晒出 LiveBench 2.0 截图：\n\nNeon 以 **87.4分** 登顶总榜，把并列84.",
+      "priority_score": 428,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "published_at": "2026-11-25T20:03:27.000Z",
+      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+      "priority_score": 300,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "不再一味堆参数：General Looped Model向计算深度要智能",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076132&idx=2&sn=a96369759d1abdfef8c456a9c776b291",
+      "published_at": "2026-11-25T03:10:00.000Z",
+      "summary": "机器之心 2026-11-25 11:10 山东\n\n通过权重共享与循环计算，以更少的参数实现更强的模型能力。\n\n机器之心发布\n\n11 月 23 日，智谱发布新一代旗舰模型 GLM-5.4。它最值得关注的地方，是首次在旗舰模型中引入了 Looped Transformer（循环 Transformer）架构。\n\n28 层网络，循环运行两轮。智谱称，其智能水平已经可以媲美拥有 2 万亿至 3 万亿参数的模型。\n\n与此同时，据 The Information 报道，OpenAI 正在研发的 Astra 模型也采用了类似的循环深度技术。\n\n一时间，循环架构突然成了大模型领域的新热点。\n\n不过，当行业还",
+      "priority_score": 250,
+      "matched_keywords": [
+        "OpenAI",
+        "GLM"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117405&idx=1&sn=4636e0f3c33ab7e3f4a623cf79adc1cc",
+      "published_at": "2026-11-25T06:23:00.000Z",
+      "summary": "原创Cynthia 2026-11-25 14:23 江苏\n\nAI 视频制作成本的斩杀线，被开源模型刷新了。\n\n**作者｜Cynthia** **编辑｜郑玄**\n\n2026 年的视频大模型圈子，有一个心照不宣的保留节目：无论哪家推出新模型，最终的成绩页上，永远会留一行和 Seedance 2.5 的对标数据。\n\n这款上半年坐稳行业标杆的闭源模型，如今成了整条赛道公认的「基准线」—— 快手可灵 Kling 3.0 上线，要比镜头控制与生成时长；阿里 Wan 3.0 推出，主打同画质下的性价比；MiniMax 发 H3 系列，也要在 AA 榜单上标清和 Seedance 的 Elo 分差。\n\n你方",
+      "priority_score": 228,
+      "matched_keywords": [
+        "AGI",
+        "MiniMax"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "9400万参数硬刚50亿，权重显存直降98%！Loop架构被这家中国团队玩明白了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=2&sn=61a2886291c3e9354bfb6286ce284e33",
+      "published_at": "2026-11-25T09:46:00.000Z",
+      "summary": "关注前沿科技 2026-11-25 17:46 北京\n\n揭秘General Looped Model\n\n##### 允中 发自 凹非寺 量子位 | 公众号QbitAI\n\n**Loop架构** 最近正在席卷大模型行业。\n\nOpenAI Astra依靠循环深度刷新基准榜单；智谱GLM-5.4把Loop Transformer搬进国产旗舰基座，7500亿参数实现对标2到3万亿参数模型的效果，循环迭代一夜之间从学术概念变成了行业共识。\n\n大多数讨论都顺着海外大厂的脉络复盘技术演进，却很少留意，其实早有国内初创团队先把这条路线跑通了完整闭环。\n\n更耐人寻味的是，这家团队曾短暂对外放出了一份名为 **《G",
+      "priority_score": 222,
+      "matched_keywords": [
+        "OpenAI",
+        "GLM"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "published_at": "2026-11-25T19:44:24.000Z",
+      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Where scientists draw the line on AI agents",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "published_at": "2026-11-25T18:52:55.000Z",
+      "summary": "",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
+      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+      "published_at": "2026-11-25T14:12:33.000Z",
+      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace,[according to a report from, Fortune](https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/). The discussions, which could end[Amazon's block on Muse](https://www.thever",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+      "published_at": "2026-11-25T14:10:18.000Z",
+      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "OpenAI两次拆掉机器人团队：只靠大模型，为什么撑不起物理AI？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=1&sn=ceb9e5e6e7769f185549b5dccd311d65",
+      "published_at": "2026-11-25T09:46:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-25 17:46 北京\n\n在既有智算底座之上，按物理AI负载结构做扩展\n\n##### 克雷西 发自 凹非寺 量子位 | 公众号QbitAI\n\nOpenAI的机器人团队，又一次说拆就拆了。\n\n11月13日，机器人学习顶会CoRL在美国奥斯汀开幕。\n\n其中的208号展位已被OpenAI提前订好，可到了现场，整块展区直接空着，没摆出任何演示样机，连公司标志都没挂。\n\n就在同一天，消息传出，OpenAI再度撤销了独立运作的机器人团队，把研究员和硬件人员分别拆进了核心研究与应用部门。\n\nOpenAI这一举动，容易被误读成物理AI遇了挫，但产业里的看法恰好相反。\n\n机器人",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "通用大模型已经杀进来了，具身智能靠「微调续命」还能撑多久？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076132&idx=1&sn=b275d89079bea4d585f24b284a83baa0",
+      "published_at": "2026-11-25T03:10:00.000Z",
+      "summary": "原创关注具身智能的 2026-11-25 11:10 山东\n\n零样本泛化离我们还遥远吗？\n\n编辑｜杨文\n\n最近，具身智能行业有些坐不住了。\n\n11 月 13 日， [OpenAI 宣布已撤销独立机器人研究团队](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651074444&amp;idx=1&amp;sn=8802e751ed8276417ea65d3fc8d457dc&amp;scene=21#wechat_redirect) ，将相关人员并入通用模型研发体系。\n\n就在今年 9 月，OpenAI 还在大规模招聘机器人",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "豆包个人 AI 助理「小豆」开启公测；存储承压，小米三季度经调整净利润下滑近六成；红果短剧上线时间管理功能 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117339&idx=1&sn=3a331036558dc4991a4e06b0eb4879cf",
+      "published_at": "2026-11-25T01:09:00.000Z",
+      "summary": "于程程 2026-11-25 09:09 北京\n\n特斯拉 SpaceX 合并最新进展曝光；谷歌收购伦敦大楼建 AI 研发中心；音乐平台 Tidal 宣布封禁纯 AI 生成音乐，近三个月上传歌曲超四成为 AI 生成\n\n## 豆包旗下 AI 个人助理「小豆」开启公测，能够帮你处理日常事务\n\n11 月 24 日消息，豆包官方今天宣布「小豆」正式开启公测，采用邀请制开放。用户凭邀请码即可开启体验，并获赠一定量免费额度。\n\n小豆是豆包旗下的 AI 个人助理产品，采用对话式交互方式，在用户明确指令与授权范围内，协助你高效处理日常事务。官方宣称它是「一个懂你，还能主动帮你办事的豆包」。未来，小豆上的能力与体",
+      "priority_score": 52,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "具身评测提速约16倍：上交发布一站式评测工具RoboScopeKit",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=3&sn=eaf3306d057eab82672904a997f934f7",
+      "published_at": "2026-11-25T09:40:00.000Z",
+      "summary": "新智元 2026-11-25 17:40 北京\n\n### **新智元报道**\n\n视觉-语言-动作（VLA）模型的研发高度依赖仿真评测。无论是比较两个训练检查点、切换随机种子，还是观察训练中途的泛化表现，研发人员都要在LIBERO、RoboTwin、CALVIN、RoboCasa、RoboDojo等仿真Benchmark上，把几百到几千个回合完整重跑一遍。\n\n在实际研发闭环中，这一评测环节主要面临两个瓶颈：\n\n**1、** **对接繁琐。** 每个Benchmark都有独立的启动脚本、相机命名、观测格式与动作约定，每个模型家族又带着各自的预处理与推理流程。要把多个模型放到多个Benchmark上",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "How data centers are driving a US natural-gas boom",
+      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+      "published_at": "2026-11-25T17:00:00.000Z",
+      "summary": "In May 2025, my colleague David Rotman wrote a[feature story](https://www.technologyreview.com/2025/05/20/1116272/ai-natural-gas-data-centers-energy-power-plants/)describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been prove",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nothing offers a full look at its AI earbuds and charging case",
+      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+      "published_at": "2026-11-25T16:00:59.000Z",
+      "summary": "Nothing[is showing off a much more detailed look](https://x.com/nothing/status/2125590327189021093?a=Su5GIj_FqQDB3ddRSgE&amp;s=20)at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize y",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "不用自建后端，前端页面也能接入云端数据了：Pages Data SDK 正式上线",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524676&idx=1&sn=d3c8dba365471f3ed41af535bebbead5",
+      "published_at": "2026-11-25T10:11:00.000Z",
+      "summary": "视频架构 2026-11-25 18:11 北京\n\nAI 帮你把页面做出来了，也部署上线了。换个设备打开，却发现之前添加的内容没了，因为数据还留在上一台电脑的浏览器里。想让所有人看到同一份数据，通常得再搭一个后端，申请数据库、写接口、处理部署。这条路，跟快速做出一个可用的应用刚好背道而驰。\n\nIGA Pages 是火山引擎全站加速产品体系中的 Web 应用托管和部署能力。Pages Data SDK 让你在 Web 页面应用（Pages 项目）里直接创建、查询、更新和删除云端数据，不需要额外搭建后端服务和数据库。数据操作在 Pages 服务端完成，页面请求项目内的服务端接口，由服务端调用 Da",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "阿里技术",
+      "title": "从真实问题出发，复旦大学 × 阿里巴巴格造社启动",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512946&idx=1&sn=c1bd7ddd6535cf7a4abbabcc0ffe2393",
+      "published_at": "2026-11-25T10:01:00.000Z",
+      "summary": "原创阿里技术 2026-11-25 18:01 浙江\n\n11 月 24 日， 复旦大学 × 阿里巴巴 AI Native 人才培养计划暨格造社启动日活动 在复旦大学江湾校区举行。围绕“从好奇到创造”，活动发布首批18项创新实践课题，并以学生项目分享、课题交流和两场动手工作坊，把提出问题、动手验证和开放协作贯穿现场，探索让学生从AI使用者走向创造者的实践路径。\n\n复旦大学计算与智能创新学院副院长彭鑫，阿里集团 CTO 办公室负责人余亮，平头哥半导体软件生态资深总监陆生华，以及校内相关单位负责人、企业技术团队代表和师生代表参加活动。\n\n彭鑫表示，人工智能时代的大学教育不止于教会学生使用工具，更要培",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "神秘模型突降热搜！一夜爆火HungerG，到底是谁？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=1&sn=07553853fe2c0df02d2209ea8a3f6c90",
+      "published_at": "2026-11-25T09:40:00.000Z",
+      "summary": "ASI启示录 2026-11-25 17:40 北京\n\n### **新智元报道**\n\nHungerG，到底是谁？\n\n昨夜，这个神秘的代号，毫无征兆地空降 X 热搜。\n\n事情起因很简单。\n\n两大 AI 编程平台 Qoder 和 OpenCode 突然「天降福利」，上线了一个纯匿名的隐身模型。\n\n官方介绍给出了几个关键信息：\n\n100万超长上下文。\n\n原生多模态输入。\n\n承诺绝不拿用户数据做训练。\n\n更吸引开发者的是，这款匿名模型还有限免福利：Qoder 用户可以免费体验，OpenCode Go 订阅用户本周也可免费调用。\n\n短短几个小时，实测贴满天飞。\n\n有人看着它自己手搓 3D 聚变反应堆；有",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "published_at": "2026-11-25T17:44:51.000Z",
+      "summary": "In[an announcement on Wednesday](https://docs.fcc.gov/public/attachments/DOC-427572A1.pdf), the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned[company's \"Starmind\" initiative](https://www.spacex.com/spacexsi/starmind). With[several ",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Has vibe coding made open source the new normal for synths?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+      "published_at": "2026-11-25T13:00:00.000Z",
+      "summary": "The emergence of powerful vibe-coding agents and tools like[Reverse Engineer Anything](https://github.com/morluto/rea)has[caused chaos in the music gear world](https://www.theverge.com/gadgets/1013493/vibe-coding-ai-music-gear-hacking-custom-firmware), leaving companies scrambling to figure out how ",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
+      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+      "published_at": "2026-11-25T13:00:00.000Z",
+      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "An Indic Voice Agent with CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "published_at": "2026-11-25T10:22:09.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "published_at": "2026-11-25T22:44:32.000Z",
+      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "published_at": "2026-11-25T21:51:26.000Z",
+      "summary": "Last year,[Google filed a patent](https://www.digitaltrends.com/movies/google-filed-a-patent-for-an-ai-channel-that-casts-you-as-the-lead/)for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+      "published_at": "2026-11-25T19:54:57.000Z",
+      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
+      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+      "published_at": "2026-11-25T18:11:46.000Z",
+      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "published_at": "2026-11-25T17:35:58.000Z",
+      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+      "published_at": "2026-11-25T15:41:43.000Z",
+      "summary": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: AI swamping open records, and firefighting for permafrost",
+      "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+      "published_at": "2026-11-25T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### **AI is straining Ameri",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "一个向量库，两种检索：VikingDB 关键词检索实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524676&idx=2&sn=d75e8a013600c2a94fb64ae29fde4d7c",
+      "published_at": "2026-11-25T10:11:00.000Z",
+      "summary": "VikingDB 2026-11-25 18:11 北京\n\n**引言**\n\n用户搜索内容时，既可能用自然语言描述问题，也可能直接输入关键词。向量检索按语义相似度匹配文本，即使用词不同，也能找到意思相近的内容。\n\n但有些查询需要区分具体的名称、型号或编号。这类词语即使只差一个字符，也可能指向不同的对象，相关文档讨论的主题却很接近。语义相似并不等于关键词匹配。\n\nWindows 蓝屏错误手册就是一个例子。下面五篇文档都在讲蓝屏，具体的错误码、故障原因和处理步骤却不一样。\n\n用户遇到蓝屏，通常直接拿屏幕上的错误码去搜，比如输入“0xC000021A蓝屏”，想找的是这个错误码对应的处理手册。向量检索返",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "AI is straining America’s open records systems",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "published_at": "2026-11-25T10:00:00.000Z",
+      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=5&sn=0944b50fe8fe75fae1a0f86487fa0642",
+      "published_at": "2026-11-25T09:46:00.000Z",
+      "summary": "关注前沿科技 2026-11-25 17:46 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "活动报名｜一场大会看懂明年AI风向：量子位「MEET2027智能未来大会」即将启幕",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=4&sn=76f52f0753aac8e23c84211d54cffbb2",
+      "published_at": "2026-11-25T09:46:00.000Z",
+      "summary": "关注前沿科技 2026-11-25 17:46 北京\n\n12.9 北京，来MEET2027现场\n\n##### MEET组委会 发自 凹非寺 量子位 | 公众号QbitAI\n\n2026年，AI领域最显著的变化发生在交付现场：模型开始接手任务，机器人离开舞台走进产线，智能体被嵌进组织的日常流程。这些事分散在不同行业与场景里，我们却从中看到了同一条线索。\n\n12月9日，量子位主办的 MEET2027智能未来大会 将在北京·金茂万丽酒店举行。 学术、产业、投资 不同方向上的一线实践者，将在这里共同来回答：当AI从模型能力变成可交付的系统产出，是谁在把它送进真实场景，又是谁在底层为它提供支撑？\n\n来ME",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=3&sn=a51c0d66a7562356c37f201518d9c738",
+      "published_at": "2026-11-25T09:46:00.000Z",
+      "summary": "关注前沿科技 2026-11-25 17:46 北京\n\n北大共占三席。\n\n##### 文婷 发自 凹非寺 量子位 | 公众号QbitAI\n\n韦神又获奖了！\n\n新一届北京市科学技术奖颁出，北京大学数学科学学院长聘副教授、研究员 **韦东奕** 荣获 **杰出青年中关村奖** 。\n\n该奖项设立于2019年，专门奖励具有引领未来科技发展巨大潜力的青年科学家， **每年授奖人数不超过30人。**\n\n此次共有29名青年科学家获奖，其中，韦东奕由两位中国科学院院士文兰、王诗宬共同提名， **50万元奖金** 全部归个人所有。\n\n同期获奖的还有专攻肿瘤精准诊疗的 **朱华研究员** 、深耕无人集群协同控制的",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "CodeBuddy 三位一体 AI 全栈开发落地实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808323&idx=1&sn=efa282d3273912ecf90ce04af25cfe6f",
+      "published_at": "2026-11-25T09:41:00.000Z",
+      "summary": "原创腾讯程序员 2026-11-25 17:41 广东\n\n从需求对齐、方案决策到可信交付\n\n作者：yorion， 全栈开发工程师\n\n接口挂了，业务还能不能继续？过去要对全部接口逐个注入故障、操作页面、观察结果，再把截图和结论整理到文档里。\n\n快跑平台的强弱依赖分析功能把这些步骤串了起来：复用业务用例，逐接口注入故障，查看强弱依赖和判断依据，再导出报告用于复查。\n\n在已有平台上增加这项功能，既要确认“什么情况下能判断强弱依赖”，也要弄清已有执行器、变量和脚本怎样复用。代码写完之后，还要检查这些能力是否真正接起来，结果能否准确呈现在页面上。\n\n本文记录了在 CodeBuddy 中处理这些问题的做法",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "石头洗地机：把「蒸汽热水」做成又一张技术名片",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117406&idx=1&sn=bc40c908e5f4be92aeae89734c0295f4",
+      "published_at": "2026-11-25T09:00:00.000Z",
+      "summary": "原创Moonshot 2026-11-25 17:00 江苏\n\n洗地机均价下探，石头逆势增长。\n\n**作者｜Moonshot** **编辑｜郑玄**\n\n洗地机赛道，究竟谁最「争气」？\n\n2026 年，洗地机的功能越做越多，价格却开始下探。奥维云网数据显示，2026 年上半年，国内洗地机行业均价下降 11.3%，零售额同比仅增长 1.5%。\n\n图片来源：奥维云网\n\n当全行业陷入价格战，却有人始终在另一种节奏上，凭借着偏向中高端的产品结构，保持着全行业最高的均价，且市场份额还在增长，这就是石头科技。\n\n今年双 11，石头的多品类增长也得到了进一步验证。扫地机 P30 系列累计销量接近 35 万台，",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
+      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+      "published_at": "2026-11-25T00:12:02.000Z",
+      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

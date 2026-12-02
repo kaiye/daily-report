@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-11-12",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热门项目几乎全部围绕 AI 编程智能体展开，从技能库、浏览器自动化到代码审计与设计系统，都在为智能体补齐可执行的专业能力。",
+  "items": [
+    {
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "一套完全可定制、并且为智能体准备就绪的开源设计系统。",
+      "language": "TypeScript",
+      "stars_today": 2776,
+      "stars_total": 24921
+    },
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。",
+      "language": "Python",
+      "stars_today": 278,
+      "stars_total": 70194
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "GoogleChrome/modern-web-guidance 的源码仓库，包含编写、校准与评估其内容的代码和文档——Modern Web Guidance 是一组把 Web 平台专业知识、最佳实践与浏览器兼容性数据直接嵌入编码智能体的技能，帮助智能体摆脱旧有模式，转向善用现代 Web 平台的能力。",
+      "language": "TypeScript",
+      "stars_today": 159,
+      "stars_total": 1725
+    },
+    {
+      "repo": "shadcn/improve",
+      "url": "https://github.com/shadcn/improve",
+      "description": "用你最强的模型审计代码库并写出计划，再交给更便宜的模型去执行。",
+      "language": "Unknown",
+      "stars_today": 361,
+      "stars_total": 10845
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编程智能体的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 787,
+      "stars_total": 115918
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "为 AI 智能体提供的浏览器自动化命令行工具。",
+      "language": "Rust",
+      "stars_today": 708,
+      "stars_total": 49846
+    },
+    {
+      "repo": "homeassistant-ai/ha-mcp",
+      "url": "https://github.com/homeassistant-ai/ha-mcp",
+      "description": "借助 Claude、ChatGPT 及其他 AI 助手配置和自动化 Home Assistant。",
+      "language": "Python",
+      "stars_today": 645,
+      "stars_total": 7345
+    }
+  ]
+}

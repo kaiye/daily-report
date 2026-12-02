@@ -1,0 +1,71 @@
+{
+  "report_date": "2026-10-03",
+  "section": "media",
+  "title": "媒体资讯",
+  "summary": "本日 AI 新闻聚焦于 AI 代理向企业及消费场景的快速渗透，同时伴随围绕大模型推理能力与安全治理的持续讨论。",
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI 的 Dot 代理是一款还能帮你订晚餐的企业软件",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1004096/openai-chatgpt-dots-hands-on-agent",
+      "published_at": "2026-10-02T18:00:00.000Z",
+      "summary": "OpenAI 新推出的 Dot 代理定位为企业软件，同时具备订晚餐等生活化能力。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta 开源代码，允许用户自制 Muse AI 小工具",
+      "url": "https://www.theverge.com/tech/1004330/meta-muse-ai-gadgets-home-link",
+      "published_at": "2026-10-02T21:08:37.000Z",
+      "summary": "Meta 公开了 Muse 小工具的 SDK，让开发者能基于其新 AI 代理制作显示提醒等功能的硬件设备。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "苹果因 AI 代理风险收紧 macOS 全磁盘访问权限",
+      "url": "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/",
+      "published_at": "2026-10-02T18:11:27.000Z",
+      "summary": "苹果宣布将为 macOS 的全磁盘访问权限增加新限制，因为功能日益强大的 AI 代理让用户文件、邮件和浏览历史面临更大风险。"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "别被迷惑：大语言模型并不会推理",
+      "url": "https://www.technologyreview.com/2026/10/02/1145639/dont-be-fooled-llms-dont-reason/",
+      "published_at": "2026-10-02T08:00:00.000Z",
+      "summary": "作者通过回顾 AlphaGo 第 37 手的经历，论证大语言模型并不具备真正的推理能力。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "白宫将 AI 改称“超级智能”，并推动 AI 安全承诺",
+      "url": "https://techcrunch.com/video/its-not-ai-anymore-its-super-intelligence-according-to-the-white-house/",
+      "published_at": "2026-10-02T17:48:16.000Z",
+      "summary": "包括扎克伯格、贝索斯、马斯克和 Anthropic 的 Dario Amodei 在内的科技领袖齐聚白宫，签署了特朗普称为“道德约束”的 AI 安全承诺。"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "谷歌汇总 2026 年 9 月 AI 更新",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
+      "published_at": "2026-10-02T15:00:00.000Z",
+      "summary": "谷歌发布了 9 月 AI 更新汇总，涵盖该公司在人工智能领域的最新发布和进展。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI 音乐工具 Suno 新增语音生成功能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1003925/suno-speech-ai-voice-feature-beta-availability",
+      "published_at": "2026-10-02T09:42:19.000Z",
+      "summary": "Suno 将其能力从 AI 音乐拓展至语音生成，新功能可根据脚本或提示描述合成口语内容，并已在网页和移动端公测。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "肖恩·帕克围绕音乐业务重组 Stability AI",
+      "url": "https://techcrunch.com/2026/10/02/sean-parker-is-rebuilding-stability-ai-around-music/",
+      "published_at": "2026-10-02T21:09:14.000Z",
+      "summary": "曾让音乐行业头疼的肖恩·帕克如今获得唱片公司的支持与资金，正将 Stability AI 转型为以音乐为核心的公司。"
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "AutoSynthData：为企业代理生成训练数据",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+      "published_at": "2026-10-02T04:01:31.000Z",
+      "summary": "ServiceNow AI 在 Hugging Face 上发布 AutoSynthData，用于自动生成面向企业 AI 代理的训练数据。"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-10-26",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热方向是围绕 Claude Code、Cursor 等 AI 编码智能体的技能与智能体生态，从设计、安全审计到 SEO 都在为 AI harness 补齐能力。",
+  "items": [
+    {
+      "repo": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "想到，就能做到——开源、开箱即用的 AI Agent。",
+      "language": "TypeScript",
+      "stars_today": 675,
+      "stars_total": 4833
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "面向 Claude Code、Cursor 和 Codex 的反 AI 味设计技能。",
+      "language": "CSS",
+      "stars_today": 1317,
+      "stars_total": 33710
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地的 ElevenLabs 替代方案——语音克隆、音色设计、视频配音、听写、转写与有声书制作，覆盖 646 种语言。",
+      "language": "Python",
+      "stars_today": 1592,
+      "stars_total": 86762
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "让你的 AI harness 在设计上更出色的设计语言。",
+      "language": "Rust",
+      "stars_today": 1092,
+      "stars_total": 87666
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents：多智能体 LLM 金融交易框架。",
+      "language": "Python",
+      "stars_today": 381,
+      "stars_total": 114576
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "为编码智能体准备的多阶段安全审计技能，产出可独立验证、机器可读的审计发现。",
+      "language": "JavaScript",
+      "stars_today": 2878,
+      "stars_total": 46835
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "description": "面向 Claude Code 的通用 SEO 技能，26 个子技能加 19 个子智能体，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、智能体可读性（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商、国际 SEO、Google API 以及 PDF/Excel 报告，另有 9 个可选扩展接入实时 SEO 数据。",
+      "language": "Python",
+      "stars_today": 197,
+      "stars_total": 20828
+    }
+  ]
+}

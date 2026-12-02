@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-09-30",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热的共同方向是围绕自主 AI 智能体的基础设施与工具——从本地语音克隆、安全运行时、智能体记忆到办公与部署层面的智能体工作台。",
+  "items": [
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源的、完全本地运行的 ElevenLabs 替代方案——在 646 种语言中实现语音克隆、音色设计、视频配音、听写、转写与有声书制作。",
+      "language": "Python",
+      "stars_today": 4758,
+      "stars_total": 48037
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell 是面向自主 AI 智能体的安全、私密运行时。",
+      "language": "Rust",
+      "stars_today": 990,
+      "stars_total": 10562
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "description": "Hindsight：会学习的智能体记忆。",
+      "language": "Python",
+      "stars_today": 2575,
+      "stars_total": 42812
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "大家都在用来在工作中管理智能体的开源应用。",
+      "language": "TypeScript",
+      "stars_today": 2458,
+      "stars_total": 94431
+    },
+    {
+      "repo": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "25 MB 的轻量级跨平台数据库客户端，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server、达梦等 100+ 数据库，内置 AI 助手、MCP Server、CLI、桌面端与 Docker。",
+      "language": "Rust",
+      "stars_today": 232,
+      "stars_total": 21968
+    },
+    {
+      "repo": "mvschwarz/openrig",
+      "url": "https://github.com/mvschwarz/openrig",
+      "description": "把 Claude Code 和 Codex 作为一个系统一起运行的多智能体框架。",
+      "language": "TypeScript",
+      "stars_today": 737,
+      "stars_total": 2421
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "学会它。构建它。交付给他人。",
+      "language": "Python",
+      "stars_today": 786,
+      "stars_total": 61327
+    },
+    {
+      "repo": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "description": "📑 PageIndex：面向无向量、基于推理的 RAG 的文档索引。",
+      "language": "Python",
+      "stars_today": 835,
+      "stars_total": 37326
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "面向 AI 智能体的 Office 运行时——把电子表格、文档、幻灯片、画布、关系表和 PDF 统一在一个运行时中。",
+      "language": "TypeScript",
+      "stars_today": 696,
+      "stars_total": 21840
+    }
+  ]
+}

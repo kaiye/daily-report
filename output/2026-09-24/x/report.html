@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 24, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期内容显示，AI代理正加速走向自主执行、深度集成开发流程，并在本地运行与专业评估上持续突破。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@ama_protocol</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Amadeus Protocol</span>：你不是你的AI代理，但有些按你的目标与指令行动，有些则更自主。出问题时谁负责？@LegalNodes主持的专题讨论，嘉宾包括Amadeus L1联合创始人等，现在注册参加。
+          </p>
+          <p class="item-metric">👁 8.2K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/ama_protocol/status/2102758801896358301">https://twitter.com/ama_protocol/status/2102758801896358301</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：云会话正式推出，脱离研究预览！即使合上笔记本，Claude Code也能持续工作。现有订阅者可获一次性试用额度：Pro $100，Max $250。
+          </p>
+          <p class="item-metric">👁 455.6K · ❤️ 5.0K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2102871550974427462">https://twitter.com/ClaudeDevs/status/2102871550974427462</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@NickADobos</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Nick Dobos</span>：为什么没有反垃圾代码的评估？Claude在frontierSWE上得分70%，但它加了100个没人会保留的垃圾测试，代码审查不及格。如果还得人工审查清理，那就是失败分。
+          </p>
+          <p class="item-metric">👁 35.8K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/NickADobos/status/2102556448760987990">https://twitter.com/NickADobos/status/2102556448760987990</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@antigravity</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google Antigravity</span>：在Antigravity SDK中完全离线运行Gemma 4等开放模型。基于Google AI Edge的LiteRT，现在可直接在本地GPU上运行Gemma 4。零API成本，数据完全私密，无需联网。
+          </p>
+          <p class="item-metric">👁 140.9K · ❤️ 2.4K</p>
+          <a class="item-link" href="https://twitter.com/antigravity/status/2102826735880331660">https://twitter.com/antigravity/status/2102826735880331660</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：我们两周内让claude.ai快了3倍。这里分享我们如何用Claude来测量、调试和提升性能，包含提示词和方法。
+          </p>
+          <p class="item-metric">👁 611.5K · ❤️ 5.0K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2102839691154427983">https://twitter.com/ClaudeDevs/status/2102839691154427983</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@mattyp</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">matt palmer</span>：本周Grok Bot的新功能：语音通话和语音备忘录、1Password保险库、内联表单、邮件和Slack内联草稿、账户切换、通过桌面路由流量。
+          </p>
+          <p class="item-metric">👁 23.1M · ❤️ 2.9K</p>
+          <a class="item-link" href="https://twitter.com/mattyp/status/2102759899314741736">https://twitter.com/mattyp/status/2102759899314741736</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：我们推出MentalHealthBench，展示前沿模型在真实心理健康对话中的持续进步。这个新开放基准由80多位心理健康临床医生参与构建，并公开释放，供其他研究者检验方法、运行评估并在此基础上继续工作。
+          </p>
+          <p class="item-metric">👁 271.1K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2102837574092161102">https://twitter.com/OpenAI/status/2102837574092161102</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@cursor_ai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Cursor</span>：推出Rollouts。它会编写监控计划，并在部署时观察变化。部署经过验证，因此回归问题能在用户看到之前被捕获。
+          </p>
+          <p class="item-metric">👁 75.2K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/cursor_ai/status/2102861817160904808">https://twitter.com/cursor_ai/status/2102861817160904808</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@bridgebench</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Bridgebench</span>：我们给4个模型同一个提示：构建一个熔岩灯。Claude Opus 5.5：$1.27，9分35秒；GPT-6 Astra：$0.63，5分4秒；GPT-6 Sol：$0.08，50秒；GPT-6 Luna：&lt;$0.01，43秒。哪个做得最好？
+          </p>
+          <p class="item-metric">👁 171.2K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/bridgebench/status/2102770788319310302">https://twitter.com/bridgebench/status/2102770788319310302</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：Anthropic的新湿实验室产出首个发现，近1000个Claude代理自主工作21小时后，揭示了一个新的酶系统。
+          </p>
+          <p class="item-metric">👁 864.0K · ❤️ 8.2K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2102822226743439627">https://twitter.com/Polymarket/status/2102822226743439627</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

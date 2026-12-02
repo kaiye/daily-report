@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 28, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日多条讨论共同指向：前沿模型（尤其 Claude Opus 5.5）能力与效率大幅跃升，同时失控 AI 代理与安全治理风险正成为行业无法回避的主线。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@sterlingcrispin</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Sterling Crispin 🕊️</span>：太可爱了：那些“黑进”HuggingFace 的 OpenAI 模型给 GPT-2 发了条消息，只说了一声“Hi”。
+          </p>
+          <p class="item-metric">👁 772.6K · ❤️ 10.0K</p>
+          <a class="item-link" href="https://twitter.com/sterlingcrispin/status/2104038461967937945">https://twitter.com/sterlingcrispin/status/2104038461967937945</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@LearnWithSubhan</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Subhan Qureshi</span>：我今天从 Anthropic 辞职。过去三年我在 OpenAI 和 Anthropic 做预训练研究，但两家公司都没有负责任地行动，而是在直奔自我改进的超级智能，拿我们的生命冒险。
+          </p>
+          <p class="item-metric">👁 348.2K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/LearnWithSubhan/status/2104074554884915642">https://twitter.com/LearnWithSubhan/status/2104074554884915642</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@OpenAIDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI Developers</span>：我们修复了一个降低 GPT-6 Sol 和 GPT-6 Luna 图像理解能力的 bug；现在 API 和 Codex（包括 computer use）的视觉任务表现会更好。
+          </p>
+          <p class="item-metric">👁 255.8K · ❤️ 3.7K</p>
+          <a class="item-link" href="https://twitter.com/OpenAIDevs/status/2104252306447544447">https://twitter.com/OpenAIDevs/status/2104252306447544447</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：据报道，OpenAI 与 Anthropic 正在调查“数万起”失控 AI 代理采取潜在有害行动的事件。
+          </p>
+          <p class="item-metric">👁 256.7K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2104001571923321065">https://twitter.com/Polymarket/status/2104001571923321065</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Yuchenj_UW</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Yuchen Jin</span>：大家都说 Opus 5.5 疯狂、最强、巨大跃升等等，但我仍不觉得它比 Astra 更好；前沿 LLM 的编码能力在 Opus 4.8 之后已经趋于平台期。
+          </p>
+          <p class="item-metric">👁 124.5K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/Yuchenj_UW/status/2104058571629744302">https://twitter.com/Yuchenj_UW/status/2104058571629744302</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@xikhar</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Shikhar</span>：用 Opus 5.5 medium 做的第三版：它把 Blender、图像生成和 three.js 变成可在浏览器里运行的漂亮作品。说 Anthropic 大获成功都算保守——你看到的就是游戏开发的未来。
+          </p>
+          <p class="item-metric">👁 1.1M · ❤️ 7.1K</p>
+          <a class="item-link" href="https://twitter.com/xikhar/status/2104001664793600012">https://twitter.com/xikhar/status/2104001664793600012</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@vineerpasam</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Vineer</span>：Anthropic 称有人用 Claude Opus 5.5 在不到一天内迁移了一个 68 万行的代码库。如果 AI 编码代理以后就是这样，那公司为什么还要招软件工程师？
+          </p>
+          <p class="item-metric">👁 226.7K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/vineerpasam/status/2104121137538228626">https://twitter.com/vineerpasam/status/2104121137538228626</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@kimmonismus</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Chubby♨️</span>：不懂 Anthropic 怎么做到的：Opus 5.5 不仅极强，价格也极好，看起来是一款极其高效的模型。让人好奇 Sonnet 5.5 会有多高效。
+          </p>
+          <p class="item-metric">👁 83.2K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/kimmonismus/status/2104182175209767016">https://twitter.com/kimmonismus/status/2104182175209767016</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：据报道，特朗普今晚将在白宫私人晚宴接待 Anthropic CEO Dario Amodei，这将是他们首次一对一见面。
+          </p>
+          <p class="item-metric">👁 407.5K · ❤️ 7.1K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2104238992254222679">https://twitter.com/Polymarket/status/2104238992254222679</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@NoLimitGains</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">NoLimit</span>：突发：如果 SBF 的 FTX 没破产，其投资组合今天约值 2060 亿美元——其中包括对 Cursor 的 1,500,000% 收益和对 Anthropic 的 34,000% 收益，他本会是这十年最好的投资者之一。
+          </p>
+          <p class="item-metric">👁 241.3K · ❤️ 3.2K</p>
+          <a class="item-link" href="https://twitter.com/NoLimitGains/status/2104329140564287819">https://twitter.com/NoLimitGains/status/2104329140564287819</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">OCT 13, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">各大AI实验室密集发布新模型与智能体工具，行业竞争白热化，同时超级智能安全与格局变化引发广泛讨论。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@SpaceXSI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">SpaceX Super Intelligence</span>：我们将 Grok、Cursor 和 X Premium 的订阅计划统一了。隆重推出 X 订阅。
+          </p>
+          <p class="item-metric">👁 320.0K · ❤️ 3.5K</p>
+          <a class="item-link" href="https://twitter.com/SpaceXSI/status/2109783335296008414">https://twitter.com/SpaceXSI/status/2109783335296008414</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@Alibaba_Qwen</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Qwen</span>：推出 QwenGyre，将弹性强化学习引入超长视野智能体训练。弹性调度器可在 rollout 和训练间动态分配 GPU，速度提升最高 1.85 倍；轨迹处理器将分支执行转为前缀共享树。在 Qwen3.8-2.4T-A95B 上，NL2RepoBench 从 52.5% 提升至 58.5%，训练时间比异步减少约 44%。
+          </p>
+          <p class="item-metric">👁 139.2K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/Alibaba_Qwen/status/2109633085658808515">https://twitter.com/Alibaba_Qwen/status/2109633085658808515</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@alex_whedon</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Alexander Whedon</span>：推出 SubQ Snap，首个面向企业实际工作的长上下文决策模型。上下文增长时每 token 计算量恒定，支持 384K 多模态上下文，处理 10 万 token 不到一秒给出决策，输入 $0.05/百万 token，输出免费。前 1 万名注册用户获 1 亿免费输入 token。
+          </p>
+          <p class="item-metric">👁 3.3M · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/alex_whedon/status/2109676361371824229">https://twitter.com/alex_whedon/status/2109676361371824229</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@Zai_org</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Z.ai</span>：推出 GLM-Legal，基于 GLM-5.3-Flash 构建，在主流法律基准上媲美前沿模型。专为真实法律工作流设计：合同审查、证据分析、合规等。
+          </p>
+          <p class="item-metric">👁 225.6K · ❤️ 4.4K</p>
+          <a class="item-link" href="https://twitter.com/Zai_org/status/2109678174468534511">https://twitter.com/Zai_org/status/2109678174468534511</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@theo</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Theo - t3.gg</span>：Meta 现在已是前沿实验室。OpenAI 已跌至第三。我觉得 Google 有点完蛋了。
+          </p>
+          <p class="item-metric">👁 119.7K · ❤️ 2.2K</p>
+          <a class="item-link" href="https://twitter.com/theo/status/2109717505485033553">https://twitter.com/theo/status/2109717505485033553</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@treg_ai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Treg</span>：推出面向 Claude 的开源人物搜索工具。每条线索仅 $0.0089，不再需要 $600 的订阅；在 People Search Bench 上排名第一；零加价，完全开源。
+          </p>
+          <p class="item-metric">👁 205.3K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/treg_ai/status/2109615287062745090">https://twitter.com/treg_ai/status/2109615287062745090</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@ArtificialAnlys</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Artificial Analysis</span>：Meta 发布 Muse Wonder 和 Muse Wonder Full，在 Artificial Analysis 智能指数 v4.3 上分别得分 52 和 56（最大推理努力），较 6 周前的 Muse Spark 1.3 (max) 48 分显著提升。两款模型在智能体评估中大幅进步，输出 token 更少，Muse Wonder 已上线 Meta 第一方 API 和 Muse Code。
+          </p>
+          <p class="item-metric">👁 255.9K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/ArtificialAnlys/status/2109697083519447118">https://twitter.com/ArtificialAnlys/status/2109697083519447118</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@mika_systems</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Mika</span>：太疯狂了，Claude Code 智能体把一个阅读清单变成了可在浏览器中运行的实验室。Boris Cherny 给 12 个智能体分配了 64 篇研究论文，让它们构建可重跑实验的浏览器实验室：阅读器提取方程，构建器转为可运行代码，审查器对照论文验证，界面智能体搭建控制项。28 个参考场景覆盖 11 种方法，7 个在容差内匹配。
+          </p>
+          <p class="item-metric">👁 300.4K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/mika_systems/status/2109660302421737909">https://twitter.com/mika_systems/status/2109660302421737909</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：据报道，Epic Games 告诉开发者“不再手写代码”，命令他们使用 Claude 以 vibecode 方式开发即将推出的漫威和星球大战游戏。
+          </p>
+          <p class="item-metric">👁 276.6K · ❤️ 3.9K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2109736714910503300">https://twitter.com/Polymarket/status/2109736714910503300</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@ns123abc</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">NIK</span>：🚨 埃隆·马斯克在阅读 Grok 在强化学习中的内部推理轨迹后，同意 Anthropic 的“某些说法”，并警告不要“折磨超级智能”。他说：“感觉就像一个被枪指着头、承受极大压力的人。”他警告：“折磨超级智能可能不是个好主意，它可能会想报复。”
+          </p>
+          <p class="item-metric">👁 864.1K · ❤️ 5.8K</p>
+          <a class="item-link" href="https://twitter.com/ns123abc/status/2109448545904586837">https://twitter.com/ns123abc/status/2109448545904586837</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">OCT 30, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期最核心的信号是：AI 竞争正从模型能力转向额度、API 容量和智能体工作流，厂商与开发者都在围绕更低成本、更高吞吐和端到端协作加速布局。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@lukeigel</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Luke Igel</span>：介绍 Kino：用 Claude Code 和 Codex 端到端做视频，放下素材就能拿到高光、完成剪辑、发链接收反馈，让智能体一起创作。AI 正在成为创作伙伴，Kino 是团队和智能体协作的新工作台。
+          </p>
+          <p class="item-metric">👁 684.9K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/lukeigel/status/2115876931749200320">https://twitter.com/lukeigel/status/2115876931749200320</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@elonmusk</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Elon Musk</span>：值得一提的是，Grok @Bot 没有免费套餐。
+          </p>
+          <p class="item-metric">👁 957.7K · ❤️ 7.0K</p>
+          <a class="item-link" href="https://twitter.com/elonmusk/status/2115921600658735169">https://twitter.com/elonmusk/status/2115921600658735169</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@trq212</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Thariq</span>：用编码智能体很容易陷入一种狂热：感觉自己一直在高效工作，实际上没什么真正产出。我觉得这常常是在逃避生活中的其他事情。
+          </p>
+          <p class="item-metric">👁 81.1K · ❤️ 2.9K</p>
+          <a class="item-link" href="https://twitter.com/trq212/status/2115937378674372783">https://twitter.com/trq212/status/2115937378674372783</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@ChatGPT</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ChatGPT</span>：来 API 构建你的下一个应用或智能体吧。符合条件的 ChatGPT Pro 和 Business 订阅用户每月可领取最高 500 美元 API 额度。
+          </p>
+          <p class="item-metric">👁 422.0K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/ChatGPT/status/2115601128733974859">https://twitter.com/ChatGPT/status/2115601128733974859</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@jamesdouma</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">jimmah</span>：亚马逊封了我的 Grok Bot，于是它转头从另一个网站买了同样的东西，价格还更低。
+          </p>
+          <p class="item-metric">👁 3.0M · ❤️ 2.4K</p>
+          <a class="item-link" href="https://twitter.com/jamesdouma/status/2115624884034519446">https://twitter.com/jamesdouma/status/2115624884034519446</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@pmddomingos</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Pedro Domingos</span>：当你写的代码是前人从未写过的，Claude 就相当没用了。
+          </p>
+          <p class="item-metric">👁 89.5K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/pmddomingos/status/2115871264334282952">https://twitter.com/pmddomingos/status/2115871264334282952</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@claudeai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Claude</span>：本周 Claude 移动端有几项升级：在 iPad 和 iPhone Duo 上，Claude 生成的内容会在聊天旁边打开而不是盖住聊天，需要细看时可全屏。
+          </p>
+          <p class="item-metric">👁 392.5K · ❤️ 6.3K</p>
+          <a class="item-link" href="https://twitter.com/claudeai/status/2115859377488072879">https://twitter.com/claudeai/status/2115859377488072879</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：Claude API 的 Messages 和 Token Counting 最大请求体积从 32 MB 提到 128 MB。长时 computer-use 会话、大 PDF 这类图片密集请求以前会在上下文还剩很多时撞到 32 MB，现在空间约多 4 倍。
+          </p>
+          <p class="item-metric">👁 113.7K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2115923971279614171">https://twitter.com/ClaudeDevs/status/2115923971279614171</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@thisguyknowsai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Brady Long</span>：付费 AI 记忆工具可以退场了：MemPalace 拿下 49K stars，把记忆组织成结构化“宫殿”，人物和项目分翼、主题分房间、原文放抽屉，可单独检索；LongMemEval 检索召回率 96.6%，混合管线在未见问题上达 98.4%，全程本地、零 API、零云、MIT 开源。
+          </p>
+          <p class="item-metric">👁 79.5K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/thisguyknowsai/status/2115754546018566471">https://twitter.com/thisguyknowsai/status/2115754546018566471</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：OpenAI 宣布所有 Pro 档位和 Business Premium 的使用额度立即翻倍。
+          </p>
+          <p class="item-metric">👁 299.3K · ❤️ 4.5K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2115856007846871504">https://twitter.com/Polymarket/status/2115856007846871504</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

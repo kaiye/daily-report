@@ -1,0 +1,89 @@
+{
+  "source": "github_trending",
+  "collected_at": "2026-09-23T00:01:16.315Z",
+  "since": "daily",
+  "lang_filter": "all",
+  "count": 8,
+  "items": [
+    {
+      "rank": 1,
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "Reference agents, skills, and data connectors for the financial-services workflows we see most — investment banking, equity research, private equity, and wealth management.\n\nEverything here is available two ways from one source : install it as a Claude Cowork plugin, or deploy it through the Claude Managed Agents API behind your own workflow engine. Same system prompt, same skills — you choose where it runs.",
+      "language": "Python",
+      "stars_total": 36309,
+      "forks": 5314,
+      "stars_today": 438
+    },
+    {
+      "rank": 2,
+      "repo": "agent-substrate/substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate: the core system",
+      "language": "Go",
+      "stars_total": 2957,
+      "forks": 383,
+      "stars_today": 245
+    },
+    {
+      "rank": 3,
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime.",
+      "language": "TypeScript",
+      "stars_total": 15376,
+      "forks": 1368,
+      "stars_today": 255
+    },
+    {
+      "rank": 4,
+      "repo": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "description": "CLI tool for configuring and monitoring Claude Code",
+      "language": "Python",
+      "stars_total": 31108,
+      "forks": 3538,
+      "stars_today": 64
+    },
+    {
+      "rank": 5,
+      "repo": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Google's open agentic orchestration runtime",
+      "language": "Go",
+      "stars_total": 7555,
+      "forks": 352,
+      "stars_today": 2305
+    },
+    {
+      "rank": 6,
+      "repo": "mvt-project/mvt",
+      "url": "https://github.com/mvt-project/mvt",
+      "description": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
+      "language": "Python",
+      "stars_total": 14087,
+      "forks": 1357,
+      "stars_today": 441
+    },
+    {
+      "rank": 7,
+      "repo": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "language": "Python",
+      "stars_total": 2203,
+      "forks": 217,
+      "stars_today": 230
+    },
+    {
+      "rank": 8,
+      "repo": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "description": "Edit videos with coding agents",
+      "language": "Python",
+      "stars_total": 25826,
+      "forks": 3116,
+      "stars_today": 191
+    }
+  ]
+}

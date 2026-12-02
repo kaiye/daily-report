@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-10-07",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热度最集中的方向是面向编码 Agent 的技能、上下文记忆与领域能力扩展，开发者正围绕 Agent 生态快速堆叠工具链。",
+  "items": [
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接取自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 889,
+      "stars_total": 278104
+    },
+    {
+      "repo": "earthtojake/text-to-cad",
+      "url": "https://github.com/earthtojake/text-to-cad",
+      "description": "给你的 agent 装上一身 CAD 超能力。",
+      "language": "Python",
+      "stars_today": 619,
+      "stars_total": 17962
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "让 AI harness 在设计中表现更出色的设计语言。",
+      "language": "JavaScript",
+      "stars_today": 616,
+      "stars_total": 77673
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为每个 Agent 提供跨会话的持久上下文——捕捉 agent 会话期间的一切操作，用 AI 压缩后再把相关上下文注入后续会话，支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 534,
+      "stars_total": 97155
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "一个让编码 agent 不再把答案埋在长文里的技能，输出对 ADHD 友好。",
+      "language": "Python",
+      "stars_today": 326,
+      "stars_total": 54388
+    },
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "用 agent 逆向工程任何东西，从应用行为一路深入原生二进制。",
+      "language": "TypeScript",
+      "stars_today": 2956,
+      "stars_total": 9296
+    },
+    {
+      "repo": "deepseek-ai/DeepGEMM",
+      "url": "https://github.com/deepseek-ai/DeepGEMM",
+      "description": "DeepGEMM：GPU 上简洁高效的 BLAS 内核库。",
+      "language": "Cuda",
+      "stars_today": 199,
+      "stars_total": 8685
+    },
+    {
+      "repo": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "触手可及的完整 AI 机构——从前端巫师到 Reddit 社区忍者，从奇思妙想注入者到现实检验员，每个 agent 都是带有个性、流程和可靠交付成果的专业专家。",
+      "language": "Shell",
+      "stars_today": 623,
+      "stars_total": 157813
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Factory Droid 和 Pi 的编辑级图表设计，42 种图表类型，自包含 HTML + SVG，不用阴影，也不做 Mermaid 式的敷衍。",
+      "language": "HTML",
+      "stars_today": 228,
+      "stars_total": 44008
+    }
+  ]
+}

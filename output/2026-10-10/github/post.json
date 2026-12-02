@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-10-10T00:01:23.487Z",
+  "source_raw": "raw.json",
+  "source_count": 11,
+  "item_count": 9,
+  "language_breakdown": {
+    "TypeScript": 1,
+    "C++": 1,
+    "Shell": 1,
+    "HTML": 1,
+    "Go": 1,
+    "Python": 2,
+    "JavaScript": 1,
+    "Rust": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars_today": 14927,
+      "stars_total": 45375,
+      "forks": 7195
+    },
+    {
+      "rank": 2,
+      "repo": "boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "language": "C++",
+      "stars_today": 5868,
+      "stars_total": 22222,
+      "forks": 1812
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1687,
+      "stars_total": 282647,
+      "forks": 23679
+    },
+    {
+      "rank": 4,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_today": 1739,
+      "stars_total": 47837,
+      "forks": 3033
+    },
+    {
+      "rank": 5,
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "stars_today": 326,
+      "stars_total": 45183,
+      "forks": 3260
+    },
+    {
+      "rank": 6,
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "language": "Python",
+      "stars_today": 709,
+      "stars_total": 28238,
+      "forks": 3243
+    },
+    {
+      "rank": 8,
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stars_today": 436,
+      "stars_total": 103971,
+      "forks": 10868
+    },
+    {
+      "rank": 9,
+      "repo": "storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "stars_today": 3752,
+      "stars_total": 11404,
+      "forks": 1727
+    },
+    {
+      "rank": 10,
+      "repo": "Robbyant/lingbot-map",
+      "url": "https://github.com/Robbyant/lingbot-map",
+      "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+      "language": "Python",
+      "stars_today": 110,
+      "stars_total": 17688,
+      "forks": 1950
+    }
+  ]
+}

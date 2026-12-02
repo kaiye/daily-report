@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-12T00:00:37.190Z",
+  "source_raw": "raw.json",
+  "source_count": 10,
+  "item_count": 8,
+  "language_breakdown": {
+    "TypeScript": 2,
+    "Python": 2,
+    "Unknown": 1,
+    "JavaScript": 1,
+    "Rust": 1,
+    "Ruby": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_today": 2776,
+      "stars_total": 24921,
+      "forks": 1948
+    },
+    {
+      "rank": 2,
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars_today": 278,
+      "stars_total": 70194,
+      "forks": 56833
+    },
+    {
+      "rank": 3,
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "This repo is the source repository for GoogleChrome/modern-web-guidance and includes the code and documentation for authoring, calibrating, and evaluating its contents.\n\nModern Web Guidance is a set of skills that embed web platform expertise, best practices, and browser compatibility data directly into your coding agents. It helps to steer your coding agents away from legacy patterns, and instead toward solutions that harness the power and capabilities of the modern web platform.",
+      "language": "TypeScript",
+      "stars_today": 159,
+      "stars_total": 1725,
+      "forks": 138
+    },
+    {
+      "rank": 4,
+      "repo": "shadcn/improve",
+      "url": "https://github.com/shadcn/improve",
+      "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
+      "language": "Unknown",
+      "stars_today": 361,
+      "stars_total": 10845,
+      "forks": 442
+    },
+    {
+      "rank": 5,
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stars_today": 787,
+      "stars_total": 115918,
+      "forks": 12158
+    },
+    {
+      "rank": 6,
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars_today": 708,
+      "stars_total": 49846,
+      "forks": 3487
+    },
+    {
+      "rank": 7,
+      "repo": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars_today": 1078,
+      "stars_total": 12934,
+      "forks": 957
+    },
+    {
+      "rank": 8,
+      "repo": "homeassistant-ai/ha-mcp",
+      "url": "https://github.com/homeassistant-ai/ha-mcp",
+      "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+      "language": "Python",
+      "stars_today": 645,
+      "stars_total": 7345,
+      "forks": 454
+    }
+  ]
+}

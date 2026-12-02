@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-10-03",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜几乎被 AI agent 生态占据，从技能框架、上下文与 token 优化到安全运行时，都在为 coding agent 补足能力与效率。",
+  "items": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "让你的 AI agent 拥有看遍整个互联网的眼睛，用一个 CLI、零 API 费用读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili 与小红书。",
+      "language": "Python",
+      "stars_today": 696,
+      "stars_total": 88593
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "能用少量 token 解决的事何必用很多 token——这个爆火的 coding agent 技能与代理，靠像原始人一样说话砍掉 65% 的 token。",
+      "language": "Go",
+      "stars_today": 209,
+      "stars_total": 109091
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一套真正行之有效的 agentic 技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 556,
+      "stars_total": 294446
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI agent 像房间里最懒的资深开发者那样思考——最好的代码就是你从没写过的代码。",
+      "language": "JavaScript",
+      "stars_today": 1435,
+      "stars_total": 151772
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "让 AI harness 在设计上更出色的设计语言。",
+      "language": "JavaScript",
+      "stars_today": 722,
+      "stars_total": 74305
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 955,
+      "stars_total": 274690
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell 是面向自主 AI agent 的安全、私密运行时。",
+      "language": "Rust",
+      "stars_today": 594,
+      "stars_total": 14425
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "面向 Claude Code 和 AI agent 的营销技能：CRO、文案、SEO、分析与增长工程。",
+      "language": "JavaScript",
+      "stars_today": 140,
+      "stars_total": 52401
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "写 HTML，渲染视频，为 agent 而生。",
+      "language": "TypeScript",
+      "stars_today": 580,
+      "stars_total": 55885
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "为 AI 编程 agent 优化上下文窗口：沙箱化工具输出（减少 98%）、持久化会话记忆，并通过 MCP + hooks 在 17 个平台上执行路由。",
+      "language": "TypeScript",
+      "stars_today": 282,
+      "stars_total": 25026
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 163,
+      "stars_total": 9496
+    },
+    {
+      "repo": "mvschwarz/openrig",
+      "url": "https://github.com/mvschwarz/openrig",
+      "description": "用 Claude Code、Codex 和 Pi 搭建属于你自己的 agent 网络：拥有角色、共享上下文和各自负责任务的常驻团队。",
+      "language": "TypeScript",
+      "stars_today": 683,
+      "stars_total": 4294
+    }
+  ]
+}

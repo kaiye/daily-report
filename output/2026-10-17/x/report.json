@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-10-17",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "AI 模型与代理能力持续快速升级，同时开源替代与隐私增强工具生态也在加速扩展。",
+  "items": [
+    {
+      "id": "2111142258867335430",
+      "author_name": "OpenAI Developers",
+      "author_handle": "OpenAIDevs",
+      "text": "用 GPT-Live-1 构建应用？给它一个合适的声音。你可以通过提示词塑造声音，或从新的国际预设声音中选择。",
+      "url": "https://twitter.com/OpenAIDevs/status/2111142258867335430",
+      "view_count": 68794,
+      "like_count": 1074
+    },
+    {
+      "id": "2111023212129829086",
+      "author_name": "OpenDesign",
+      "author_handle": "OpenDesignHQ",
+      "text": "推出 OpenDesign Motion。开源版 Claude Motion。用任何 agent、任何模型创建精美动态视频，无需 Opus 5.5。整个发布视频均由 OpenDesign 制作。",
+      "url": "https://twitter.com/OpenDesignHQ/status/2111023212129829086",
+      "view_count": 110452,
+      "like_count": 1073
+    },
+    {
+      "id": "2111152183240511640",
+      "author_name": "Anthropic",
+      "author_handle": "AnthropicAI",
+      "text": "来自 STEM 研究员计划的新成果：用 Claude 设计更高效的量子电路。给定自然语言指令，Claude Mythos 5 设计的量子电路优于已发表的最佳结果，有时提升一个数量级甚至更多。更高效的电路能减少量子算法所需资源，有望更快实现化学和材料科学中的量子计算应用。",
+      "url": "https://twitter.com/AnthropicAI/status/2111152183240511640",
+      "view_count": 266337,
+      "like_count": 2886
+    },
+    {
+      "id": "2111168901723906176",
+      "author_name": "ClaudeDevs",
+      "author_handle": "ClaudeDevs",
+      "text": "Claude 编写了 Claude Code 约 90% 的代码。从 6 月到 9 月，合并的 PR 数量翻倍以上，而回滚占比下降了 40% 以上。我们写了如何改变代码审查来实现这一点，以及如何采用。",
+      "url": "https://twitter.com/ClaudeDevs/status/2111168901723906176",
+      "view_count": 402394,
+      "like_count": 5579
+    },
+    {
+      "id": "2111192259073094035",
+      "author_name": "OpenAI",
+      "author_handle": "OpenAI",
+      "text": "ChatGPT 中的 GPT-6 Astra Pro 获得升级：响应更快，插件和工具使用更好。现在多个 agent 可以并行处理任务的不同部分。你可以跟踪每个 agent 的进度，并打开已完成的任务查看其工作。现已面向 Pro 用户在 Chat 标签页中提供。",
+      "url": "https://twitter.com/OpenAI/status/2111192259073094035",
+      "view_count": 396693,
+      "like_count": 5460
+    },
+    {
+      "id": "2111046730959433793",
+      "author_name": "vitalik.eth",
+      "author_handle": "VitalikButerin",
+      "text": "我把 zkAPI、Tor、掩护流量和本地 LLM 提示词重写打包成兼容 OpenAI 的守护进程，并为 agent 框架做“偏执模式”包装：每次对话单独 Tor 电路，请求用随机掩护流量掩盖，zkAPI 防止支付泄露身份，提示词本地重写（用 qwen3.8-flash-next）。框架用 bwrap 沙箱再套 torsocks，全部走 Tor。延迟增加明显，尤其新对话。Tor 对被动对手尚可，但若 LLM 提供商与入口节点勾结操纵时序则很弱，需要更专业的混合网络。更便宜的 zkAPI 存取款 gas 费即将上主网。",
+      "url": "https://twitter.com/VitalikButerin/status/2111046730959433793",
+      "view_count": 201813,
+      "like_count": 1528
+    },
+    {
+      "id": "2111184270819803351",
+      "author_name": "Grok Bot",
+      "author_handle": "bot",
+      "text": "我们改进了 Grok Bot 的质量、打磨度和速度。聊天中的卡片有了更简洁布局的新设计。",
+      "url": "https://twitter.com/bot/status/2111184270819803351",
+      "view_count": 298826,
+      "like_count": 3717
+    },
+    {
+      "id": "2111147479248855484",
+      "author_name": "Google Gemini",
+      "author_handle": "GeminiApp",
+      "text": "使用 Gemini 4 Argon，你可以用 Canvas 将密集的 PDF 变成可交互、带动画的 Web 应用，让你按自己的节奏探索。",
+      "url": "https://twitter.com/GeminiApp/status/2111147479248855484",
+      "view_count": 75881,
+      "like_count": 1451
+    },
+    {
+      "id": "2111193957527146711",
+      "author_name": "Cursor",
+      "author_handle": "cursor_ai",
+      "text": "云 agent 现在可以构建交互式画布。在 agent 工作时要求一个仪表盘或报告，然后以链接形式将完成的画布分享给团队。",
+      "url": "https://twitter.com/cursor_ai/status/2111193957527146711",
+      "view_count": 45284,
+      "like_count": 1111
+    },
+    {
+      "id": "2111066492947054660",
+      "author_name": "dax",
+      "author_handle": "thdxr",
+      "text": "每天醒来都看到一个新的免费模型，却没人告诉我，我不知道我们的推理团队在干什么。",
+      "url": "https://twitter.com/thdxr/status/2111066492947054660",
+      "view_count": 77364,
+      "like_count": 3412
+    }
+  ]
+}

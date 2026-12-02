@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Github 趋势</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #111827;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #91caff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #cfe2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #e9f2ff 0%, #f6f9ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #d6e4ff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #d6e4ff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #91caff 88%, white) 0%,
+      color-mix(in srgb, #91caff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #d6e4ff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">GitHub Trending Snapshot</p>
+        </div>
+        <p class="date-chip">NOV 02, 2026</p>
+      </div>
+      <h1 class="hero-title">Github 趋势</h1>
+      <p class="hero-summary">今日热榜集中指向 AI 智能体落地生态：跨会话记忆、智能体控制面、多智能体协作与安全运营等工具成为共同热点。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">thedotmack/claude-mem</span>：为每个智能体提供跨会话的持久上下文：捕获智能体在会话中的一切操作，用 AI 压缩，并把相关上下文注入后续会话，支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。
+          </p>
+          <p class="item-metric">⭐ +1.5K today · 109.2K total</p>
+          <a class="item-link" href="https://github.com/thedotmack/claude-mem">https://github.com/thedotmack/claude-mem</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">Zig</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">lightpanda-io/browser</span>：Lightpanda：专为 AI 与自动化设计的无头浏览器。
+          </p>
+          <p class="item-metric">⭐ +825 today · 40.1K total</p>
+          <a class="item-link" href="https://github.com/lightpanda-io/browser">https://github.com/lightpanda-io/browser</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">shiyu-coder/Kronos</span>：Kronos：面向金融市场语言的基础模型。
+          </p>
+          <p class="item-metric">⭐ +630 today · 45.4K total</p>
+          <a class="item-link" href="https://github.com/shiyu-coder/Kronos">https://github.com/shiyu-coder/Kronos</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">pingdotgg/t3code</span>：T3 Code 是“智能体 harness 控制面”，可通过一流的移动应用（iOS、Android）、Web 应用和基于 Electron 的桌面应用控制你机器上的智能体，并与你在 Claude Code、Codex、Cursor、Grok Build、OpenCode、Google Antigravity 等上的订阅配合使用——只要它们已在你电脑上配置好，T3 Code 就能控制它们。
+          </p>
+          <p class="item-metric">⭐ +3.1K today · 37.9K total</p>
+          <a class="item-link" href="https://github.com/pingdotgg/t3code">https://github.com/pingdotgg/t3code</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">milind-soni/OpenMausBot</span>：开源的 Grok Bot 替代方案，内置可供机器人使用的虚拟机。
+          </p>
+          <p class="item-metric">⭐ +922 today · 10.5K total</p>
+          <a class="item-link" href="https://github.com/milind-soni/OpenMausBot">https://github.com/milind-soni/OpenMausBot</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">Rust</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">cjpais/Handy</span>：完全离线运行、免费开源且可扩展的语音转文字应用。
+          </p>
+          <p class="item-metric">⭐ +339 today · 36.5K total</p>
+          <a class="item-link" href="https://github.com/cjpais/Handy">https://github.com/cjpais/Handy</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">Shell</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Donchitos/Claude-Code-Game-Studios</span>：把 Claude Code 变成完整的游戏开发工作室——49 个 AI 智能体、72 项工作流技能，以及一套对应真实工作室层级的完整协作系统。
+          </p>
+          <p class="item-metric">⭐ +967 today · 32.2K total</p>
+          <a class="item-link" href="https://github.com/Donchitos/Claude-Code-Game-Studios">https://github.com/Donchitos/Claude-Code-Game-Studios</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">kornia/kornia</span>：🐍 面向空间 AI 的几何计算机视觉库。
+          </p>
+          <p class="item-metric">⭐ +101 today · 11.8K total</p>
+          <a class="item-link" href="https://github.com/kornia/kornia">https://github.com/kornia/kornia</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">beenuar/AiSOC</span>：开源 AI 安全运营中心，具备告警融合、LLM 智能体分诊、MITRE ATT&amp;CK 调查和为每个智能体步骤提供可回放决策账本的能力，可自托管、无需 API 密钥运行，采用 MIT 许可，并附带面向 Claude、Cursor 和 Continue 的 MCP 服务器。
+          </p>
+          <p class="item-metric">⭐ +446 today · 6.2K total</p>
+          <a class="item-link" href="https://github.com/beenuar/AiSOC">https://github.com/beenuar/AiSOC</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">Rust</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">anomalyco/hex</span>：面向 macOS、Windows 和 Linux 的本地语音听写。
+          </p>
+          <p class="item-metric">⭐ +1.2K today · 3.2K total</p>
+          <a class="item-link" href="https://github.com/anomalyco/hex">https://github.com/anomalyco/hex</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">11</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">CopilotKit/OpenBot</span>：开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个动作在执行前决定、执行后记录，可接入任意 AG-UI 智能体。
+          </p>
+          <p class="item-metric">⭐ +175 today · 9.5K total</p>
+          <a class="item-link" href="https://github.com/CopilotKit/OpenBot">https://github.com/CopilotKit/OpenBot</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">12</span>
+            <span class="item-badge">Unknown</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">togg53192-cmd/jailbreaks</span>：我的全部越狱（jailbreak）列表。
+          </p>
+          <p class="item-metric">⭐ +726 today · 12.9K total</p>
+          <a class="item-link" href="https://github.com/togg53192-cmd/jailbreaks">https://github.com/togg53192-cmd/jailbreaks</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">13</span>
+            <span class="item-badge">Jupyter Notebook</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">patchy631/ai-engineering-hub</span>：关于 LLM、RAG 和真实世界 AI 智能体应用的深度教程。
+          </p>
+          <p class="item-metric">⭐ +1.2K today · 40.2K total</p>
+          <a class="item-link" href="https://github.com/patchy631/ai-engineering-hub">https://github.com/patchy631/ai-engineering-hub</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

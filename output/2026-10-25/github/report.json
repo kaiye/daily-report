@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-10-25",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜集中在面向 AI 编码代理的技能、运行时与设计规范。",
+  "items": [
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向编码代理的多阶段安全审计技能，产出可独立验证的机器可读结果。",
+      "language": "JavaScript",
+      "stars_today": 2264,
+      "stars_total": 44509
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell 是面向自主 AI 代理的安全、私密运行时。",
+      "language": "Rust",
+      "stars_today": 896,
+      "stars_total": 19467
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路化设计技能。",
+      "language": "CSS",
+      "stars_today": 455,
+      "stars_total": 32122
+    },
+    {
+      "repo": "luongnv89/claude-howto",
+      "url": "https://github.com/luongnv89/claude-howto",
+      "description": "以可视化、示例驱动的方式讲解 Claude Code，从基础概念到进阶代理，并提供可直接复制粘贴、立即可用的模板。",
+      "language": "Python",
+      "stars_today": 392,
+      "stars_total": 44547
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "一套让 AI harness 更擅长设计的设计语言。",
+      "language": "Rust",
+      "stars_today": 619,
+      "stars_total": 86387
+    },
+    {
+      "repo": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "想到，就能做到——开源、开箱即用的 AI Agent。",
+      "language": "TypeScript",
+      "stars_today": 477,
+      "stars_total": 4085
+    }
+  ]
+}

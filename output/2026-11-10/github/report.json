@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-11-10",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜明显集中在 AI agent 生态：从 Agent Skills、agent 就绪设计系统到面向 agent 的浏览器自动化与 bot 运行时，围绕 agent 搭建与落地的项目最受关注。",
+  "items": [
+    {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Agent Skills 的公开仓库。",
+      "language": "Python",
+      "stars_today": 1038,
+      "stars_total": 190925
+    },
+    {
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "完全可定制、为 agent 做好准备的开源设计系统。",
+      "language": "TypeScript",
+      "stars_today": 3278,
+      "stars_total": 19954
+    },
+    {
+      "repo": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "description": "Multi-Joint dynamics with Contact，一款通用物理模拟器。",
+      "language": "C++",
+      "stars_today": 574,
+      "stars_total": 16892
+    },
+    {
+      "repo": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "description": "一组帮助开发者用 Claude API 快速上手构建可部署应用的项目。",
+      "language": "Python",
+      "stars_today": 551,
+      "stars_total": 19999
+    },
+    {
+      "repo": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "description": "Garry 带有个人主张的 OpenClaw/Hermes Agent 大脑。",
+      "language": "TypeScript",
+      "stars_today": 216,
+      "stars_total": 32122
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "面向 AI agent 的浏览器自动化命令行工具。",
+      "language": "Rust",
+      "stars_today": 916,
+      "stars_total": 48441
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView 把普通 WiFi 信号转化为实时空间智能、生命体征监测与存在感知，全程不需要一个视频像素。",
+      "language": "Rust",
+      "stars_today": 172,
+      "stars_total": 103425
+    },
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统，提供多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。",
+      "language": "Python",
+      "stars_today": 506,
+      "stars_total": 68814
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "开源 Grok Bot 替代方案，自带一个供 bot 使用的虚拟机。",
+      "language": "TypeScript",
+      "stars_today": 1587,
+      "stars_total": 19641
+    }
+  ]
+}

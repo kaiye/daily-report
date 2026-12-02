@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-11-09T00:00:57.019Z",
+  "source_raw": "raw.json",
+  "source_count": 9,
+  "item_count": 7,
+  "language_breakdown": {
+    "Python": 2,
+    "Go": 1,
+    "TypeScript": 3,
+    "Rust": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars_today": 2373,
+      "stars_total": 103406,
+      "forks": 12119
+    },
+    {
+      "rank": 2,
+      "repo": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke",
+      "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
+      "language": "Go",
+      "stars_today": 345,
+      "stars_total": 834,
+      "forks": 110
+    },
+    {
+      "rank": 3,
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars_today": 1439,
+      "stars_total": 18215,
+      "forks": 2532
+    },
+    {
+      "rank": 5,
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars_today": 815,
+      "stars_total": 47559,
+      "forks": 3257
+    },
+    {
+      "rank": 6,
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_today": 875,
+      "stars_total": 16659,
+      "forks": 1317
+    },
+    {
+      "rank": 7,
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars_today": 792,
+      "stars_total": 189605,
+      "forks": 22346
+    },
+    {
+      "rank": 9,
+      "repo": "ranxianglei/billion-context",
+      "url": "https://github.com/ranxianglei/billion-context",
+      "description": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
+      "language": "TypeScript",
+      "stars_today": 460,
+      "stars_total": 5121,
+      "forks": 404
+    }
+  ]
+}

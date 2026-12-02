@@ -1,0 +1,366 @@
+{
+  "generated_at": "2026-11-14T00:00:11.079Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 30,
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
+      "published_at": "2026-11-13T20:45:10.000Z",
+      "summary": "After launching its[Dots AI agents platform](https://www.theverge.com/ai-artificial-intelligence/1004096/openai-chatgpt-dots-hands-on-agent)earlier this year, OpenAI is[launching a wallet](https://openai.com/index/introducing-chatgpt-wallet/)for the agents. ChatGPT Wallet is[rolling out starting tod",
+      "priority_score": 450,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "后GPT-6时代，具身数据怎么做？Ropedia发布Xperience 2，给出下一代数据基石金标准",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=1&sn=c3ceac43168f01cb87b9bb3c28fa9877",
+      "published_at": "2026-11-13T06:28:00.000Z",
+      "summary": "机器之心 2026-11-13 14:28 北京\n\n建立下一代具身数据的金标准。\n\n机器之心发布\n\n11 月 9 日，Anthropic 发布 Claude Fable 5.2。据报道，它在机器人控制基准 RoboDojo 上拿到 64.9% 的成绩，是上一代 Fable 5.1（27.6%）的两倍多。而就在两个月前，GPT-6 Astra 刚以 22.48% 的平均成功率登顶这一榜单，超过全部 40 个公开策略。\n\n通用大模型的具身能力正以惊人的速度提升，但榜单上的分数，还不等于真实世界里的能力。在一项联合研究 [1] 中，GPT-6 Astra 被部署到 8 种真机配置上：插插头 11 次",
+      "priority_score": 328,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
+      "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
+      "published_at": "2026-11-13T16:00:12.000Z",
+      "summary": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
+      "priority_score": 322,
+      "matched_keywords": [
+        "ChatGPT",
+        "GPT",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Claude’s Duet agent is a little neurotic and surprisingly helpful",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
+      "published_at": "2026-11-13T14:00:00.000Z",
+      "summary": "Let’s get to work. | Photo: Allison Johnson / The Verge\nNormally, the products I test don't offer to help me write up my experience with them. Duet is different.\n\nClaude Duet is Anthropic's AI agent for consumers, the latest attempt by an AI company to try to convince us that agents can be useful fo",
+      "priority_score": 322,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agent startup LangChain hits $3B valuation",
+      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
+      "published_at": "2026-11-13T19:37:57.000Z",
+      "summary": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith.",
+      "priority_score": 146,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "斯坦福让GPT-6 Astra直接修改机器人参数：只动65行词嵌入，修复一类指令失灵",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=2&sn=5a8b2bef8739a7443d5e57b276c4d80a",
+      "published_at": "2026-11-13T06:28:00.000Z",
+      "summary": "机器之心 2026-11-13 14:28 北京\n\n含被改词元的 335 条留出指令，成功率从 74.3%升至 87.5%；另外 430 个回合，成败结果逐一不变。\n\n只改 65 行词嵌入，GPT-6 Astra 修复了一类机器人「换种说法就失败」的问题。\n\n任务是打开炉灶。研究者给机器人的指令是「activate the cooking appliances heat source」——启动烹饪设备的热源。原始策略却伸手去拿盘子，执行 300 步后仍未完成任务。\n\n换上修改后的权重，同一个场景、同一条指令、同一个随机种子，机器人在第 78 步完成了任务。编辑过程中没有做梯度更新，也没有新增机",
+      "priority_score": 122,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
+      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+      "published_at": "2026-11-13T14:05:22.000Z",
+      "summary": "",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Llama"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Silicon Valley claims to know the future. So why did it get the midterms so wrong?",
+      "url": "https://www.technologyreview.com/2026/11/13/1148498/silicon-valley-claims-to-know-the-future-so-why-did-it-get-the-midterms-so-wrong/",
+      "published_at": "2026-11-13T10:00:00.000Z",
+      "summary": "The self-styled visionaries of Silicon Valley, leaders like OpenAI chief executive Sam Altman and SpaceX boss Elon Musk, have built careers claiming to see the future. Long-term vision is currency: Meta’s Mark Zuckerberg built a[10-year road map](https://www.businessinsider.com/facebook-f8-ten-year-",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "openJiuwen发布RSI原生AgentOS，让Agent自由变身，持续迭代！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247943733&idx=2&sn=ec01ea8f00f9e007db2594633f94e039",
+      "published_at": "2026-11-13T02:54:00.000Z",
+      "summary": "量子位 2026-11-13 10:54 北京\n\n想要什么功能，让Agent自己开发\n\n##### 允中 发自 凹非寺 量子位 | 公众号QbitAI\n\n用WorkSwarm时，想加个新功能，能不能直接把需求告诉Agent，让它自己做出来，装上试试？\n\n这个问题正好对应[HyperAgent架构解读](https://mp.weixin.qq.com/s?__biz=MzYzMjM3MjgyOQ==&amp;mid=2247487792&amp;idx=1&amp;sn=0f6ef96150e5f28ef46cef61590c0df1&amp;scene=21#wechat_redirect)",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "端侧 AI 迎来「高智能」时刻，比肩云端模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653116438&idx=1&sn=2e18630683ad7644a8f2695d8f2e4255",
+      "published_at": "2026-11-13T06:00:00.000Z",
+      "summary": "极客公园 2026-11-13 14:00 江苏\n\n可以 Vibe Coding 的千亿参数端侧模型。\n\n2024 年，苹果尚未正式公布 Apple Intelligence，关于哪家模型企业能成为苹果在中国的 AI 合作伙伴，一度成了给国产大模型排座次的隐形榜单。这个榜单上，百度、阿里、腾讯、字节跳动的名字都曾陆续被提及。到 2025 年 2 月，阿里一度因为确认参与合作，当天港股盘中大涨 9.2%。\n\nAI 尚未真正落地端侧，市场就已经为它写好了 Make Mobile Phone Great Again 的新剧本。\n\n直到 2026 年 10 月底，苹果终于公布国行版本的上线安排。那个能",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
+      "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
+      "published_at": "2026-11-13T22:43:00.000Z",
+      "summary": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
+      "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+      "published_at": "2026-11-13T18:40:30.000Z",
+      "summary": "New research shows the most advanced AI models from China were trained on banned Nvidia chips.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: Silicon Valley’s blind spot and Nvidia’s chip-tracking plan",
+      "url": "https://www.technologyreview.com/2026/11/13/1148551/the-download-silicon-valley-midterms-nvidia-chip-tracking/",
+      "published_at": "2026-11-13T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### **Silicon Valley claims",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808188&idx=1&sn=9493b80e2a1e4c6ab409e77f2ac57584",
+      "published_at": "2026-11-13T09:36:00.000Z",
+      "summary": "原创腾讯程序员 2026-11-13 17:36 广东\n\nFrom Coding to Ontology: 本体, Memory 与 Loop RSI的研发实践\n\n一个 Agent 怎样才能逐渐熟悉一个项目? 通用模型提供了代码和推理能力, 但具体项目里的概念, 约定和历史, 还需要从团队的材料与实际工作中获得。 拿到这些信息之后, Agent 还要判断它们在什么条件下成立, 应该怎样影响当前任务。\n\n这涉及两个不同的问题。 一个是如何表达项目知识, 让模型理解我们在讨论什么。 另一个是如何利用执行反馈, 让后续任务受益。 本体和 RSI 分别从这两个方向提供了思路, Memory 则承担知识",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "ICSE 2027 | 清华提出CoACT：降低Coding Agent 33% Token开销",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=3&sn=da18bc335c6b6345ee976e60b4009347",
+      "published_at": "2026-11-13T06:28:00.000Z",
+      "summary": "机器之心 2026-11-13 14:28 北京\n\n能否在不影响任务完成的前提下压缩上下文？\n\nCoding Agent 的上下文越长，每一步调用的开销越高，能否在不影响任务完成的前提下压缩上下文？\n\nCoding Agent 解决软件问题时，需要反复查看代码、修改程序、运行测试：每一步返回的文件内容、搜索结果和日志，都会留在上下文里，下一轮调用时还要整段重新带上。任务越难，上下文越长，每一步要处理的 token 就越多，费用也越高。统计发现，在 SWE-bench Verified 上，这些 observation 占了总 token 消耗的 45.7%，在 Terminal-Bench 上",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌追着A社打，Carbon刚出就发最强小模型：给旗舰打工Token消耗猛砍24%",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247943733&idx=3&sn=745bfc3f58406752d2d63db1306d234c",
+      "published_at": "2026-11-13T02:54:00.000Z",
+      "summary": "关注前沿科技 2026-11-13 10:54 北京\n\n提速2.5倍，代码能力翻3倍，幻觉率降5倍\n\n##### 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI\n\nGoogle这次的小杯，有点猛了。\n\n跑得 **比上一代快2.5倍** ，代码Agent成绩翻了三倍多，连自家大杯都被它反超了？？？\n\n刚刚，Gemini 4家族的新成员——\n\n**Gemini 4 Hydrogen** ，正式登场。\n\n作为接替Gemini 3.8 Flash的轻量级模型，Hydrogen原本应该老老实实负责快速响应、日常编程，以及那些不需要出动顶配模型的Agent任务。\n\n结果Google一公布成绩，好家伙",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Amazon has a plan to index the world’s online shopping data",
+      "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
+      "published_at": "2026-11-13T23:49:11.000Z",
+      "summary": "Amazon has plans to build a vault of data on every product sold anywhere on the internet, even products Amazon doesn't sell, and make the information available through its own site, according to[Reuters](https://www.reuters.com/business/media-telecom/amazons-plan-own-worlds-product-data-fight-ai-sho",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
+      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
+      "published_at": "2026-11-13T18:00:39.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "XYBench: Helping with the problem behind the question",
+      "url": "https://huggingface.co/blog/allenai/xybench",
+      "published_at": "2026-11-13T17:02:35.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "published_at": "2026-11-13T15:58:00.000Z",
+      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Whats really at stake in the Jensen Huang saga",
+      "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
+      "published_at": "2026-11-13T14:47:16.000Z",
+      "summary": "One part of[the saga surrounding Nvidia CEO Jensen Huang](https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang)ended on Thursday, when[Huang resigned](https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-nvidia-ceo-resigns)from his ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ElevenLabs’ new app combines meeting note-taking and dictation for teams",
+      "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
+      "published_at": "2026-11-13T14:44:48.000Z",
+      "summary": "ElevenAI is a new meeting notetaker and dictation app aimed at teams and enterprises.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Israel’s VCs see opportunity for challengers in Nvidia’s turmoil",
+      "url": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/",
+      "published_at": "2026-11-13T12:52:19.000Z",
+      "summary": "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang didn’t show confidence in his successor, report says",
+      "url": "https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/",
+      "published_at": "2026-11-13T12:28:23.000Z",
+      "summary": "Huang described Kress as a \"deer in the headlights\" during a meeting in summer.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Let’s talk about Jensen Huang’s many affairs!",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow",
+      "published_at": "2026-11-13T12:00:00.000Z",
+      "summary": "Usually, we'd be offering to answer your questions about a news event, but honestly we don't really have any answers about what the hell is going on over at Nvidia. I can't speak for Nilay but[at the rate Jensen Huang's new mistresses are dropping,](https://bsky.app/profile/tef.bsky.social/post/3n22",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "阿里技术",
+      "title": "基于本体的 AI 数据研发落地：淘宝行业经营分析实战",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512497&idx=1&sn=82924a5a7f2f62006617c12080a83fc2",
+      "published_at": "2026-11-13T10:01:00.000Z",
+      "summary": "左文雯 张哲旸 2026-11-13 18:01 浙江\n\n为 AI SQL Coding 提供精确输入\n\n这是2026年的第 81 篇文章\n\n（ 本文阅读时间：约 15 分钟 ）\n\nAI 写 SQL，快不等于能交付。在阿里的业务体系中，一个经营分析需求往往要关联数十甚至上百张表，同名字段在不同场景下含义不同，指标口径还会随业务迭代不断变化。更棘手的是，大量业务规则从没写进文档，只存在于历史生产代码和资深研发的经验里。新人要花几个月才能上手，团队的经验也很难复制。由于缺少对业务知识的了解，当大模型开始帮忙写 SQL时，这个问题就变得突出。\n\n为此，我们引入本体（Ontology），从生产代码中自",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "More autonomy, fewer NDAs: Volunteers have new requests for brain implant trials",
+      "url": "https://www.technologyreview.com/2026/11/13/1148474/more-autonomy-fewer-ndas-volunteers-have-new-requests-for-brain-implant-trials/",
+      "published_at": "2026-11-13T10:00:00.000Z",
+      "summary": "Scientists have been working on ways to decode brain activity for decades. Teams have developed brain implants that can be used to control robotic limbs and computers, and even to “speak.”\n\nThe people who volunteer for trials of those devices play a vital role in that research, and they ought to be ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "中国AI突破复杂肺癌诊疗！中美医疗圈集体坐不住了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247943733&idx=1&sn=6349b3258182996ecb696f0e716cdf72",
+      "published_at": "2026-11-13T02:54:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-13 10:54 北京\n\n250名国内顶尖三甲医院医生联合评测\n\n##### 鹭羽 发自 凹非寺 量子位 | 公众号 QbitAI\n\n了不起！国产AI首次完成 **大规模肺癌实证** ，挑战「头号癌症杀手」取得重大突破：\n\n围绕40例复杂肺癌病例，在完全统一的标准评估下， AI对医生 ， **88比12** 。\n\n几乎是临床表达上的断崖式领先。\n\n其中参与实验的250名医生，来自全国各地的三甲医院。\n\n多数还是主任或副主任医师，平时排号都排不上的那种……含金量自然不言而喻。\n\n该项研究由中国AI医疗公司 **“未来医生”** 与 **国内顶级三甲医院胸外科团队",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247943733&idx=4&sn=72d2f71ce06f270315055b175fbdcd6f",
+      "published_at": "2026-11-13T02:54:00.000Z",
+      "summary": "关注前沿科技 2026-11-13 10:54 北京\n\n量子位在寻找“能干”的答案\n\n##### 组委会 发自 凹非寺 量子位 | 公众号QbitAI\n\n2026年，人工智能走到了从技术验证到规模化落地的分水岭，技术不再只用参数衡量，而是看它能不能在真实场景里交付结果。当行业从“能想”迈入“能干”，谁在用技术解决真问题？谁在让行业建立新标准？谁在让AI真正创造价值？\n\n**量子位人工智能年度榜单征集，已经进入最后一周。** 企业、产品、人物，我们仍在寻找这些有意义的答案。\n\n我们相信，这既是一份年度观察笔记，也是引领AI进程的坐标：它梳理这一年的技术演进与产业实践，为行业提供可参考的样本，为决",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "黄仁勋宣布辞职，特朗普：库克适合接任；微信「看一看」测试短剧入口；《GTA 6》还没发售就狂卖近千万份｜极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653116381&idx=1&sn=d0224c19324c5791bc29f2bb53dba06a",
+      "published_at": "2026-11-13T00:19:00.000Z",
+      "summary": "Moonshot 2026-11-13 08:19 重庆\n\n黄仁勋辞职后全球 AI 相关股票震荡，AMD 和博通逆势上涨；\n\n美国拟扩大英伟达 AI 芯片出口管制，限制中企通过海外数据中心获取算力；\n\n腾讯回应「裁员 50%」传闻：系对内部讲话的误读\n\n## 黄仁勋宣布辞职，英伟达股价重挫 13%\n美国时间 11 月 12 日美股开盘前，英伟达官方宣布，黄仁勋辞去总裁、首席执行官和董事会成员职务，即刻生效。\n\n首席财务官 科莱特·克雷斯 （Colette Kress）出任临时 CEO，同时继续兼管财务；董事哈维·琼斯（Harvey C. Jones）出任董事会主席。董事会已经开始物色正式 CE",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

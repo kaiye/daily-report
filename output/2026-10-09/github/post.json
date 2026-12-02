@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-10-09T00:00:58.087Z",
+  "source_raw": "raw.json",
+  "source_count": 9,
+  "item_count": 9,
+  "language_breakdown": {
+    "C++": 1,
+    "HTML": 1,
+    "TypeScript": 2,
+    "Shell": 1,
+    "C": 1,
+    "Python": 1,
+    "Rust": 1,
+    "Unknown": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "language": "C++",
+      "stars_today": 4669,
+      "stars_total": 15608,
+      "forks": 1230
+    },
+    {
+      "rank": 2,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_today": 1160,
+      "stars_total": 46293,
+      "forks": 2946
+    },
+    {
+      "rank": 3,
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars_today": 7738,
+      "stars_total": 25870,
+      "forks": 2905
+    },
+    {
+      "rank": 4,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1774,
+      "stars_total": 281042,
+      "forks": 23557
+    },
+    {
+      "rank": 5,
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "TypeScript",
+      "stars_today": 670,
+      "stars_total": 98446,
+      "forks": 8634
+    },
+    {
+      "rank": 6,
+      "repo": "EpicGames/raddebugger",
+      "url": "https://github.com/EpicGames/raddebugger",
+      "description": "A native, user-mode, multi-process, graphical debugger.",
+      "language": "C",
+      "stars_today": 279,
+      "stars_total": 8100,
+      "forks": 391
+    },
+    {
+      "rank": 7,
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "language": "Python",
+      "stars_today": 392,
+      "stars_total": 27521,
+      "forks": 3196
+    },
+    {
+      "rank": 8,
+      "repo": "storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "stars_today": 2103,
+      "stars_total": 7846,
+      "forks": 1094
+    },
+    {
+      "rank": 9,
+      "repo": "liquidslr/system-design-notes",
+      "url": "https://github.com/liquidslr/system-design-notes",
+      "description": "Notes of the book System Desgin Interview - An Insider's Guide",
+      "language": "Unknown",
+      "stars_today": 393,
+      "stars_total": 24592,
+      "forks": 4600
+    }
+  ]
+}

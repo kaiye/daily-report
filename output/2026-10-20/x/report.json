@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-10-20",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "今日 AI 圈的核心信号是官方账号集中发布模型与开发工具更新，覆盖扩散模型、低资源语言编码、开源安全扫描等多条产品线。",
+  "items": [
+    {
+      "id": "2112220734768779441",
+      "author_name": "OpenCode",
+      "author_handle": "opencode",
+      "text": "DeepSeek V4.1 Flash 已在 OpenCode Go 和 Free 中更新到 1017 版本，用户端无需做任何改动。",
+      "url": "https://twitter.com/opencode/status/2112220734768779441",
+      "view_count": 250406,
+      "like_count": 8832
+    },
+    {
+      "id": "2112222911218291051",
+      "author_name": "Stefano Ermon",
+      "author_handle": "StefanoErmon",
+      "text": "我们发布 Mercury 3：目前最强的扩散式 LLM，质量超过 GPT-6 Luna 和 Haiku 5.5，速度可达 1000+ token/秒。",
+      "url": "https://twitter.com/StefanoErmon/status/2112222911218291051",
+      "view_count": 233687,
+      "like_count": 3409
+    },
+    {
+      "id": "2112155806854693095",
+      "author_name": "Marc Lou",
+      "author_handle": "marclou",
+      "text": "用 Opus 5.5 做 vibe coding 简直离谱，像那种高智商朋友，一次做对还不跟你啰嗦细节——80/20 的 AGI。",
+      "url": "https://twitter.com/marclou/status/2112155806854693095",
+      "view_count": 73966,
+      "like_count": 2598
+    },
+    {
+      "id": "2112310345863930168",
+      "author_name": "OpenAI",
+      "author_handle": "OpenAI",
+      "text": "我们的新模型增强了对 COBOL、Fortran、Visual Basic 等低资源语言的软件构建与迁移能力，这些语言支撑着银行、政府和企业的关键系统；欢迎企业告诉我们下一步该处理哪些语言和工作流。",
+      "url": "https://twitter.com/OpenAI/status/2112310345863930168",
+      "view_count": 209700,
+      "like_count": 2514
+    },
+    {
+      "id": "2112252507762368684",
+      "author_name": "Grok Bot",
+      "author_handle": "bot",
+      "text": "Grok Bot 更进一步：把它设为 iPhone 操作按钮，按一下就能和 Bot 对话。",
+      "url": "https://twitter.com/bot/status/2112252507762368684",
+      "view_count": 685792,
+      "like_count": 10280
+    },
+    {
+      "id": "2112299602510749992",
+      "author_name": "ClaudeDevs",
+      "author_handle": "ClaudeDevs",
+      "text": "我们推出 OSS Scanner，用最强模型为关键开源项目提供免费定期漏洞扫描，每项发现都附 PoC，并在可能时给出补丁。",
+      "url": "https://twitter.com/ClaudeDevs/status/2112299602510749992",
+      "view_count": 174617,
+      "like_count": 4060
+    },
+    {
+      "id": "2112180436810232188",
+      "author_name": "Niko Veit",
+      "author_handle": "coldniko",
+      "text": "Strata 0.2.0 公测上线，自带应用内 harness 和终端服务界面，性能大幅提升并支持低端设备。",
+      "url": "https://twitter.com/coldniko/status/2112180436810232188",
+      "view_count": 77091,
+      "like_count": 1050
+    },
+    {
+      "id": "2112047187936907275",
+      "author_name": "Chubby♨️",
+      "author_handle": "kimmonismus",
+      "text": "Claude 在帮忙做一个温度计应用时抓到一个挖矿程序：“Mac 上跑着不是我放的挖矿程序。”",
+      "url": "https://twitter.com/kimmonismus/status/2112047187936907275",
+      "view_count": 536678,
+      "like_count": 9344
+    },
+    {
+      "id": "2112102963137417615",
+      "author_name": "Leo",
+      "author_handle": "__d_1ggin",
+      "text": "别忘了，LLM 今天能这么快写代码，是因为有海量手写开源代码做训练语料。换成 COBOL、ALGOL 或 Eiffel 这种语料极少的语言试试看。",
+      "url": "https://twitter.com/__d_1ggin/status/2112102963137417615",
+      "view_count": 173197,
+      "like_count": 5829
+    },
+    {
+      "id": "2112299065354735715",
+      "author_name": "Polymarket",
+      "author_handle": "Polymarket",
+      "text": "突发：前谷歌 CEO Eric Schmidt 被曝持有约 1% 的 Anthropic 股份，在 IPO 前价值可能高达 200 亿美元。",
+      "url": "https://twitter.com/Polymarket/status/2112299065354735715",
+      "view_count": 144173,
+      "like_count": 1608
+    }
+  ]
+}

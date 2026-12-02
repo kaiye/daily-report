@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-11-09T00:00:15.449Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 14,
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Apple is racing to make Siri more agentic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
+      "published_at": "2026-11-08T19:18:19.000Z",
+      "summary": "*Bloomberg's*Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to[accelerate the Siri roadmap](https://www.bloomberg.com/news/newsletters/2026-11-08/apple-explores-turning-siri-ai-into-chatgpt-dots-like-agent-ios-28-shake-up)and deliver a powerful AI agent that can compete with ",
+      "priority_score": 322,
+      "matched_keywords": [
+        "ChatGPT",
+        "GPT",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "AI接管一家8万Star开源公司，写代码、派任务、查Bug全包了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247940486&idx=1&sn=8678d2fd2fb6c737c7acfdcfd4733b86",
+      "published_at": "2026-11-08T14:32:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-08 22:32 北京\n\n超过Codex和Claude Code，通过率达70%。\n\n##### 文婷 发自 凹非寺 量子位 | 公众号 QbitAI\n\n一位AI主编领着三位AI小编，分别盯紧前沿大模型、开源项目和大厂人事。\n\n我把选题需求往主编Agent Sienna手里一塞，它转头便拆起了活，派人、收稿，汇总一气呵成。\n\n不到 **8分钟** ，它就给我端来了 **6条** 新鲜热辣的AI选题：\n\n不er，我茶都还没泡开呢，一天的选题工作就这么哼哧哼哧地跑完了？！\n\n早在半年前， **LobeHub团队** 就开始用自家的AI协作平台搞研发，让Agent参",
+      "priority_score": 150,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "NeurIPS'26 | 只干预10个维度，给智能体穿上安全机甲，准确率超97%",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741306&idx=3&sn=125c32144759fd0df0a00000fe3d01d6",
+      "published_at": "2026-11-08T09:47:00.000Z",
+      "summary": "新智元 2026-11-08 17:47 北京\n\n### **新智元报道**\n\nAI agent开始接管终端之后，安全问题也进入了执行现场。当智能体能够读取文件、编写脚本、运行命令，并根据系统反馈持续调整下一步操作，一次错误决策就可能影响真实的文件与系统状态。\n\n如何让智能体在完成任务的过程中及时识别可能会发生的风险，成为智能体安全研究的重要问题。涉及多轮执行的长程任务尤其考验防护机制。\n\n一次目录检查、一次脚本创建、一次配置修改，都需要结合任务目标、此前的操作和最新环境反馈判断风险。针对单轮执行的初始命令审查，很难覆盖长程任务的整段执行过程。\n\n来自佐治亚大学，罗格斯大学，南加州大学等机构的",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "AI亲手改写Transformer架构！DeepSeek自我改造暴涨7分",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741306&idx=1&sn=5e9646d1654e0942a26514d508e8f58d",
+      "published_at": "2026-11-08T09:47:00.000Z",
+      "summary": "ASI启示录 2026-11-08 17:47 北京\n\n### **新智元报道**\n\n**AI看着自己的脑子改写自己** ，这一天还是来了！\n\n7630亿参数的DeepSeek-V4.1-Flash，直接读取了自己做数学题时最深7层的内部激活状态。\n\n摸清「快要算偏」的信号规律后， 它在不改半个权重的前提下， 亲手写了一段Python代码塞进推理流程「读脑自救」！ 只要发现思路跑偏就当场回滚重算，在AIME与HMMT 2026数学竞赛上， 准确率原地暴涨7个百分点！\n\n而这，还只是今天刷屏AI圈的DoubleAI重磅研究里的一个切面。\n\n这家由Mobileye创始人Amnon Shashua创",
+      "priority_score": 100,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "只让Claude改页码！芝大教授吃顿午饭，一年的讲义没了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741306&idx=2&sn=ca3a968dc876193340e7e0975c1248e5",
+      "published_at": "2026-11-08T09:47:00.000Z",
+      "summary": "ASI启示录 2026-11-08 17:47 北京\n\n把小事交给AI可能赔上全年心血\n\n### **新智元报道**\n\n教授吃完饭回来，发现自己一年的讲义没了。\n\n芝加哥大学法学院教授William Baude让Claude更新一套旧讲义的页码。交代完，他就去吃午饭了。\n\n没想到，只是一顿饭功夫，Claude就把他一年的宪法课讲义误删了。\n\n一起被删的，还有这学期正在用的教学大纲。\n\n后来，Baude在X上跟贴说：多亏Dropbox，被删的文件全找回来了。\n\n他把这件事发出来，是想给大家提个醒。\n\n网友Gregory Stucky在他的帖子下调侃：\n\n奥特曼的方案干脆把Dropbox也接上吧。",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "GPT-6.1 Sol参与活体大脑手术！三轮定位，一次比一次准",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651072888&idx=2&sn=7451fe12fd75fc3295e0e71c0235040a",
+      "published_at": "2026-11-08T04:00:00.000Z",
+      "summary": "原创关注AI生物科学的 2026-11-08 12:00 北京\n\nAI开始从真实实验中学习。\n\n机器之心编辑部\n\n在小鼠脑部手术中，考验操作者的往往是进针之前的一个细节：找到头骨上几个极其关键的解剖标志。这些点看起来不起眼，却决定了后续手术坐标如何计算。位置稍有偏差，针头就可能无法准确抵达预定的脑区。\n\n现在，AI 也开始学习这项操作了。\n\n近日，生物科技初创公司 Exin Therapeutics 联合创始人兼 CEO Gabriel Ocana-Santero 分享了一组实验结果：团队让 GPT-6.1 Sol 连续参与三轮小鼠脑部手术定位。\n\n每次操作结束后，专业外科医生都会纠正模型的定",
+      "priority_score": 100,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "收购 EA 后，银湖资本与沙特基金 250 亿美元报价 Unity；超10万款应用已适配iPhone Duo；美国再发生 NVIDIA AI 设备失窃案 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653116204&idx=1&sn=e4bed63274b937ce9ebc94df50c39b28",
+      "published_at": "2026-11-08T01:07:00.000Z",
+      "summary": "美漪 2026-11-08 09:07 上海\n\n特斯拉将增加 Cybertruck 生产班次；Meta将Muse Wonder专用AI模型面向所有用户开放；Adobe 向初创企业抛出橄榄枝：免费使用 Firefly 和 Acrobat 等软件，最长 1 年\n\n## 收购 EA 之后，银湖资本与沙特公共投资基金据报出价 250 亿美元收购 Unity\n\n据路透社援引未具名知情人士的消息报道，由美国私募股权公司银湖资本（Silver Lake Partners）与沙特阿拉伯主权财富基金——公共投资基金（PIF）组成的投资者财团，已向 Unity Software 提出收购要约，对这家公司的估值约为",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
+      "published_at": "2026-11-08T22:54:50.000Z",
+      "summary": "Jensen Huang, chief executive officer of Nvidia Corp., attends a media briefing following the company's \"Japan AI Ecosystem\" reception in Tokyo, Japan, on Thursday, July 16, 2026. Japan is planning to buy 27,500 next-generation Rubin chips from Nvidia Corp. to build a homegrown foundational AI model",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "2026年度AI十大趋势征集中｜量子位智库",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247940486&idx=2&sn=df4cdc020d5083f56407202d83491cc4",
+      "published_at": "2026-11-08T14:32:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-08 22:32 北京\n\n快来分享你心中的2026十大AI趋势！\n\n##### 组委会 发自 凹非寺 量子位智库 | 公众号 AI123All\n\n2026年的AI，正从“能想”走向“能干”。\n\n智能体开始自主拆解目标、调度工具，承担完整的任务流程；物理AI从实验室演示走向真实作业，进入产线、仓库与门店；世界模型则为机器理解环境、预测行动后果，提供新的探索空间。\n\n与此同时， **AI也开始参与自身的研发与改进** 。从编写研究代码、运行实验，到寻找更高效的训练方法，“用AI研发更强的AI”正在成为新的探索方向。\n\n围绕RSI（递归自我改进）的尝试，也让我们开始",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
+      "url": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
+      "published_at": "2026-11-08T21:00:11.000Z",
+      "summary": "In a memo to the company, Huang admitted that he had an affair.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nvidia is investigating Jensen Huang’s relationship with a Chinese spy",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
+      "published_at": "2026-11-08T20:22:39.000Z",
+      "summary": "Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship with Megaspeed executive Alice Huang, who was reportedly recruited by China's Ministry of State Security to[spy on the company](https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy)",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Elvis and Eminem rights holders are suing Suno",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit",
+      "published_at": "2026-11-08T17:23:19.000Z",
+      "summary": "Suno is facing yet another[pair of lawsuits](https://variety.com/2026/music/news/elvis-eminem-sue-suno-ai-music-generator-1236941798/). A group of rights holders of Elvis Presley's music and the publisher of some of Eminem's biggest records are suing the AI music company, claiming it illegally gener",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "ICLR 2027首轮评审，槽点有点多",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651072888&idx=1&sn=653a56cbd49310e83158f277d56a993b",
+      "published_at": "2026-11-08T04:00:00.000Z",
+      "summary": "原创关注ICLR的 2026-11-08 12:00 北京\n\n有人被要求解释「标准差」，有人收到AI味评语\n\n机器之心编辑部\n\n这几天，机器学习顶会 ICLR 2027 的首轮评审意见陆续公开。\n\n对论文作者来说，这通常是一个颇为紧张的时刻。几个月甚至一两年的研究工作，终于要接受同行检验。审稿人会仔细检查方法、实验和理论推导，指出研究中真正存在的问题。\n\n但今年，一些研究者打开 OpenReview 后，看到的评审意见却让人有些哭笑不得。\n\nICLR 2027 的同行评审，一时间成了 AI 圈的一场大型吐槽现场。\n\n有人让作者解释标准差\n\n有人把 AI 提示词直接贴了上来\n\n先来看加州大学伯克",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "英伟达等重新设计VLA推理！机器人动作提速3.4倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651072888&idx=3&sn=75cf566a70af17c8a5cfa30d459aab8b",
+      "published_at": "2026-11-08T04:00:00.000Z",
+      "summary": "机器之心 2026-11-08 12:00 北京\n\n给VLA推理做了减法\n\n本文第一作者为纽约大学计算机科学博士生 Jack Lu，研究工作完成于他在英伟达实习期间。本文由英伟达资深研究科学家、Alpamayo 研究技术负责人 Yan Wang，以及英伟达自动驾驶研究负责人、斯坦福大学副教授 Marco Pavone 共同指导。\n\n如今，许多视觉 - 语言 - 动作（VLA）模型会先推理、再行动。在输出动作之前，模型先写一段简短的文本，比如对场景的描述、一个计划，或者下一步要完成的子任务。这样做的机器人成功率更高，但速度也更慢。推理文本需要逐个 token 自回归地生成，动作必须等文本写完才能",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "generated_at": "2026-11-25T00:00:17.742Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 36,
+  "items": [
+    {
+      "source": "量子位",
+      "title": "黎曼猜想证明两天砍掉240万行！全球接力压缩，马斯克在线围观",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948323&idx=2&sn=724e989c751e1f703b86f101e4c57951",
+      "published_at": "2026-11-24T06:27:00.000Z",
+      "summary": "关注前沿科技 2026-11-24 14:27 北京\n\nDeepSeek、GPT、Gemini全上了\n\n##### 克雷西 发自 凹非寺 量子位 | 公众号QbitAI\n\n6202年，人类开始给AI打工了，而且还是接力抢着干那种。\n\nClaude给出的1737万行黎曼猜想形式化证明，引发了一场全球接力压缩。\n\n形式化验证刚通过不久，GitHub官方仓库就已经涌进了359个拉取请求， **这套Lean 4代码的有效部分被砍掉了240多万行，文件数也删掉了2.5万多个** 。\n\n另一边的VerifyTask公开榜单上， **39个核心模块的压缩跑了近千轮，拿下了300余次突破，部分模块甚至压掉了9",
+      "priority_score": 300,
+      "matched_keywords": [
+        "Claude",
+        "GPT",
+        "DeepSeek"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "继黎曼猜想后，Claude给出VP≠VNP证明！通过Lean 4形式化验证",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=2&sn=b43990c90fd68a8fbf4fbe9d6d16f15b",
+      "published_at": "2026-11-24T03:05:00.000Z",
+      "summary": "机器之心 2026-11-24 11:05 广东\n\n代数版P vs NP迎来重大进展\n\n机器之心编辑部\n\n继黎曼猜想之后，Anthropic 这次把目标对准了理论计算机科学中最难啃的领域之一：计算复杂度下界。\n\n今天，Anthropic 提交了一篇 70 页的论文《VP ≠ VNP Over Every Field》，核心结论相当惊人：在所有域上，VP 都严格小于 VNP。\n\n论文地址：[https://www.alphaxiv.org/pdf/2611.vp-vnp-arithmetic-lower-bounds](https://www.alphaxiv.org/pdf/2611.vp-v",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "Claude证出「代数版P≠NP」！73000行Lean代码通过验证",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744860&idx=2&sn=70bef4b64297b541c7daa283d848930e",
+      "published_at": "2026-11-24T02:09:00.000Z",
+      "summary": "ASI启示录 2026-11-24 10:09 北京\n\n### **新智元报道**\n\n「黎曼猜想」传出证明，才刚过去三天！\n\n刚刚，Anthropic官方GitHub仓库悄无声息地放出了一篇长达70页论文，正式宣布——\n\nClaude证明了VP≠VNP，在特征不为2的任意域上都是成立。\n\n没错， 代数版P≠NP，今天也被AI拿下了。\n\n最离谱的是，全篇论文的作者一栏，仅有Claude自己。\n\n内部版Claude发现核心思路，撰写了70页论文，并写下 73000行Lean代码完成了形式化验证 。\n\n一道全人类苦攻43年都未能证明「m^2 \\log m」下界的顶级难题，就这么被一个Claude给破",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "560B开源，医疗健康版DeepSeek来了！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=1&sn=583b80f42ea942315343c859db884807",
+      "published_at": "2026-11-24T03:05:00.000Z",
+      "summary": "原创关注医疗AI的 2026-11-24 11:05 广东\n\n让AI学会像医生一样思考。\n\n编辑｜杜伟、冷猫\n\n现在，只需要说出一句「我头疼」，AI 就可以迅速列出偏头痛、紧张性头痛等一系列可能的病因。\n\n但在真实的医疗场景中，医生通常会先追问：头疼多长时间了？怎么个疼法？还有没有其他症状？最近有没有发生特殊情况？\n\n只有一一厘清这些信息，医生才能分析可能的病因，判断后续是否需要检查或转诊。这套问诊过程揭示了医疗 AI 面临的专业门槛。\n\n要让 AI 也能像医生一样，把一次健康咨询层层推进，光掌握医学知识显然不够。它既要看得懂影像报告，也要能在信息不足时主动追问、查找医学证据，还要识别潜在风险",
+      "priority_score": 128,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "published_at": "2026-11-24T18:30:42.000Z",
+      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
+      "priority_score": 124,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "国产AI黑马迎来大爆发！单季业绩三项破纪录，股价暴涨22%",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744860&idx=1&sn=7c02536b54e86523ba38503e8db10b0a",
+      "published_at": "2026-11-24T02:09:00.000Z",
+      "summary": "ASI启示录 2026-11-24 10:09 北京\n\n### **新智元报道**\n\n11月19日，Anthropic正式登陆纳斯达克，市值一度突破2万亿美元！\n\n这场人类史上最大规模的IPO，也改写了全球大模型行业的估值逻辑：\n\n模型好不好，不再看实验室里的跑分，而看企业客户愿不愿意用真金白银投票。\n\n招股书里的一组数字说明了一切。\n\n过去一年，超过1900家企业客户向Anthropic年付费超100万美元，其中250家的年账单更是突破千万美元。\n\n当企业开始把大模型写进核心业务，竞争逻辑就从比谁的模型更强，变成了比谁的每一个Token更值钱。\n\n几乎同一时间，国内具有十余年行业经验沉淀的大",
+      "priority_score": 124,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Even the best AI agents struggle with everyday life",
+      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+      "published_at": "2026-11-24T21:33:29.000Z",
+      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "published_at": "2026-11-24T21:32:38.000Z",
+      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
+      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+      "published_at": "2026-11-24T17:00:00.000Z",
+      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "答对全靠背，Agent只是假装搜索！仅24%准确率 | EMNLP'26 Oral",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744860&idx=3&sn=bfe63b458cde528011c151e4c0e9fdb1",
+      "published_at": "2026-11-24T02:09:00.000Z",
+      "summary": "新智元 2026-11-24 10:09 北京\n\n### **新智元报道**\n\n文档、视频、音频的理解基准一般把源文件直接交给模型，测的是给定媒体上的理解，例如DocVQA、MMLongBench-Doc、Video-MME、MMAU。\n\n网页和工具使用基准测浏览和多步操作，例如WebArena、OSWorld、GAIA。GAIA上人类大约92%，带插件的GPT-4大约15%；其中多数任务靠网页文本就能答，处理原始文件只是其中一种能力。\n\nCRAG、RAGBench这类检索增强生成基准则默认文档已经收集、切块并建入索引，系统再去查这个索引。\n\n得州大学阿灵顿分校、华东师范大学、佐治亚理工学院在",
+      "priority_score": 122,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "published_at": "2026-11-24T16:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\">Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Google Gemini"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
+      "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+      "published_at": "2026-11-24T15:51:07.000Z",
+      "summary": "Amazon’s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
+      "priority_score": 46,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "published_at": "2026-11-24T16:09:23.000Z",
+      "summary": "*The New York Times*is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI \"in ways that may not be apparent to users.\" In an email seen by*The Verge*and[posted on Threads](https://www.threads.com/@peterbaker/post/DgHHIz1FRpO/med",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+      "published_at": "2026-11-24T21:19:52.000Z",
+      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "published_at": "2026-11-24T15:15:16.000Z",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of[demand on the network](https://bluecatnetworks.com/resources/ema-network-megatrends-2026/). Now, agentic AI is adding to the load. Tasks conducte",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "从2D图像到3D点云，机器人操作性能能提升多少？北大等团队提出JEPA4R",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=3&sn=c8d8005bb205d8b88bfb2215f9066f8b",
+      "published_at": "2026-11-24T03:05:00.000Z",
+      "summary": "机器之心 2026-11-24 11:05 广东\n\n一个点云世界模型，让机器人学会抓取、推动和灵巧操作\n\n平行夹爪抓起桌上的胡萝卜，推动积木；灵巧手从固定槽位中取出瓶子和香蕉。\n\n这些操作背后的世界模型和动作策略头，都只在仿真环境中训练，随后直接部署到真实机械臂，没有进行真机数据微调。\n\n真机演示视频（2 倍速）\n\n这是 北京大学、UC Berkeley BAIR、布朗大学和芬兰奥卢大学 研究者合作提出的 JEPA4R 。这项工作将单台深度相机获取的三维点云引入 JEPA 世界模型，在表征潜空间中学习动作引起的关键场景因素变化，并通过读取这些表征的策略头完成机器人控制，在多项三维操作任务中，其",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+      "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+      "published_at": "2026-11-24T22:27:52.000Z",
+      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+      "published_at": "2026-11-24T21:48:27.000Z",
+      "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang reportedly tells Nvidia staff its ‘not true’ Trump got him rehired",
+      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+      "published_at": "2026-11-24T20:02:03.000Z",
+      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to[reports from, Bloomberg](https://www.bloomberg.com/news/artic",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
+      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
+      "published_at": "2026-11-24T18:15:00.000Z",
+      "summary": "Though[David Fincher](https://www.theverge.com/streaming/1004323/netflix-david-fincher-shawn-levy-mike-flanagan-duffer-brothers-greta-gerwig)'s fans had been eagerly anticipating*The Further Mis-Adventures of Cliff Booth*, early screenings of the*Once Upon a Time in Hollywood*sequel starring Brad Pi",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+      "published_at": "2026-11-24T18:02:59.000Z",
+      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Tidal will start banning AI-generated music next month",
+      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+      "published_at": "2026-11-24T17:17:09.000Z",
+      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day,[according to Tidal music lead Robert Andersen](https://x.com/rsa/status/2125227949163180409?a=_i",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+      "published_at": "2026-11-24T16:46:00.000Z",
+      "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+      "published_at": "2026-11-24T16:34:13.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang deepfakes are the hot new AI slop",
+      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
+      "published_at": "2026-11-24T16:30:00.000Z",
+      "summary": "Jensen Huang is partying it up in Ibiza. In[a video](https://www.instagram.com/gennyroth/reel/DfiAmL3oCKI/)with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket. Suddenly, from behind",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
+      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
+      "published_at": "2026-11-24T16:10:00.000Z",
+      "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
+      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
+      "published_at": "2026-11-24T16:02:37.000Z",
+      "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: AI’s gas power boom and a consciousness reality check",
+      "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
+      "published_at": "2026-11-24T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### **Data centers are gett",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "Plaud、影石、小红书、Looki......我们发起了一场 AI 硬件圈的年度聚会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117312&idx=1&sn=9c8f3a9aee0d9752b6d8dd5049019ae9",
+      "published_at": "2026-11-24T11:02:00.000Z",
+      "summary": "Hardwire 2026-11-24 19:02 北京\n\n以下文章来源于：Hardwire\n**Hardwire**\n来自极客公园，关注 AI 与硬件行业融合而产生的各种新机会、新想法和新产品。\n\n12 月初，现场聊聊今年硬件世界里值得关注的 3 个关键变量。\n\n在模型飞速演进的 2026 年，硬件世界反而开始告别「爽文叙事」。\n\n前两年聊 AI 硬件，行业里经常讨论做出一个取代智能手机的「下一代超级入口」的终局命题。听着很过瘾，但真干起来才发现，做硬件这事儿，哪有那么多一步登天。\n\n今年，气氛明显不一样了。\n\n创业者们扎进一个个具体的生活场景里，一批新形态的产品，正在一些新场景里逐渐成为共",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Data centers are getting their own natural gas power plants",
+      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
+      "published_at": "2026-11-24T11:00:00.000Z",
+      "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI b",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948323&idx=5&sn=be0a84d933cd0b599aafc312abbfd06b",
+      "published_at": "2026-11-24T06:27:00.000Z",
+      "summary": "关注前沿科技 2026-11-24 14:27 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "活动报名｜量子位「MEET2027智能未来大会」重磅嘉宾阵容公布！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948323&idx=4&sn=264e5ec16ae2f17b806652c2a2f566a2",
+      "published_at": "2026-11-24T06:27:00.000Z",
+      "summary": "关注前沿科技 2026-11-24 14:27 北京\n\n12.9 北京，来MEET2027现场\n\n##### MEET组委会 发自 凹非寺 量子位 | 公众号QbitAI\n\n2026年，AI领域最显著的变化发生在交付现场：模型开始接手任务，机器人离开舞台走进产线，智能体被嵌进组织的日常流程。这些事分散在不同行业与场景里，我们却从中看到了同一条线索。\n\n12月9日，量子位主办的 MEET2027智能未来大会 将在北京·金茂万丽酒店举行。 学术、产业、投资 不同方向上的一线实践者，将在这里共同来回答：当AI从模型能力变成可交付的系统产出，是谁在把它送进真实场景，又是谁在底层为它提供支撑？\n\n来ME",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "3万小时视频教会机器人干活，六项真机任务全登顶！阿里达摩院给出具身新策略",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948323&idx=3&sn=f554a3311a9945f2a61b4c13d2f3313c",
+      "published_at": "2026-11-24T06:27:00.000Z",
+      "summary": "关注前沿科技 2026-11-24 14:27 北京\n\n4B模型LIBERO拿下98.8%\n\n##### RynnVLA-Latent 团队 投稿 量子位 | 公众号QbitAI\n\n人类视频可以展示拿杯子、擦盘子等丰富操作，却没有机器人学习所需的关节与夹爪指令。\n\n不同硬件的示教数据，也很难直接放进同一套动作空间。\n\n针对这一问题，来自 **阿里达摩院、香港具身智能实验室** 等的研究团队提出 **RynnVLA-Latent** ，从视觉转移中提取具有三维几何约束的潜在动作，把约 **3.01万小时** 异构视频转化为策略监督。\n\n**先学习共享运动经验，再适配具体机器人，** 是这项工作的",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "业界首提“端侧超节点”，让端侧AI组队计算：AI效率暴涨270%，不用换芯片或模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948323&idx=1&sn=50c5278ad859db6be5e3ab737419e51e",
+      "published_at": "2026-11-24T06:27:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-24 14:27 北京\n\n端侧老炮辛米尔，打通物理AI规模化落地之路\n\n##### 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI\n\n同样一组芯片、同样一批模型，只是改变系统组织计算任务的方式，AI的有效任务吞吐量还能提升多少？\n\n一家长期深耕端侧AI基础设施的中国科技公司实测， **有效吞吐量能提升270%** 。\n\n**这背后的道理，可以从一座城市的交通系统说起。** 汽车的引擎决定单辆车的性能，道路网络和交通调度则决定整座城市的通行能力。即使车辆性能没有变化，只要优化行驶路线与交通调度，也能在现有条件下提升整个交通系统的运行效率。\n\n这个道理放到端",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "一家百年美妆公司的科技长期主义",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117288&idx=1&sn=37047a46ea286c801ab8f1c4290c4239",
+      "published_at": "2026-11-24T04:33:00.000Z",
+      "summary": "原创徐珊 2026-11-24 12:33 江苏\n\n当科学和前沿技术走进美妆，美可以变成什么样。\n\n**作者｜徐珊** **编辑｜郑玄**\n\n走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。\n\n巴黎卡诗 K-SPA「院线级」护理（K-SCAN+K-STATION）\n\n从不断推陈出新的美",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "黄仁勋重返英伟达，市值涨31.48%；马斯克：AI 研发落后对手，出租算力比自研更赚钱；新一代 AI 模型更爱「爆粗口」 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117276&idx=1&sn=564511b75dd7c2b0472364c4bdda83b8",
+      "published_at": "2026-11-24T00:40:00.000Z",
+      "summary": "苏子华 2026-11-24 08:40 新加坡\n\n· NASA 寻求商业航天合作伙伴，力争 2030 年前建成首个月球核反应堆\n\n## 黄仁勋重返英伟达\n\n黄仁勋在美国当地时间 11 月 23 日重返英伟达总部，现场员工聚集在大厅高声欢呼，迎接这位创办人回归。黄仁勋在现场表示：「感谢大家给我第二次机会，接下来我一定会成为更优秀的 CEO」。\n\n「我很荣幸能重返英伟达，并在新一轮工业革命伊始领导这家全球最具影响力的科技公司之一，」黄仁勋表示。\n\n「我将以最大的谦逊和焕然一新的承诺肩负起这一重任。我要感谢英伟达董事会在此过程中给予的信任与审慎考量。我尤其感谢哈维 · 琼斯（Harvey Jone",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

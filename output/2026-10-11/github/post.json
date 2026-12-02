@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-10-11T00:00:50.951Z",
+  "source_raw": "raw.json",
+  "source_count": 13,
+  "item_count": 9,
+  "language_breakdown": {
+    "TypeScript": 2,
+    "C++": 1,
+    "Rust": 1,
+    "HTML": 1,
+    "Shell": 1,
+    "Python": 2,
+    "Unknown": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars_today": 25793,
+      "stars_total": 71931,
+      "forks": 15096
+    },
+    {
+      "rank": 2,
+      "repo": "boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "language": "C++",
+      "stars_today": 5805,
+      "stars_total": 26762,
+      "forks": 2240
+    },
+    {
+      "rank": 3,
+      "repo": "storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "stars_today": 3222,
+      "stars_total": 14430,
+      "forks": 2278
+    },
+    {
+      "rank": 4,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_today": 1190,
+      "stars_total": 48924,
+      "forks": 3091
+    },
+    {
+      "rank": 5,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "language": "TypeScript",
+      "stars_today": 178,
+      "stars_total": 26306,
+      "forks": 1891
+    },
+    {
+      "rank": 6,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1736,
+      "stars_total": 284457,
+      "forks": 23808
+    },
+    {
+      "rank": 9,
+      "repo": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "language": "Python",
+      "stars_today": 461,
+      "stars_total": 59417,
+      "forks": 4679
+    },
+    {
+      "rank": 12,
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "language": "Python",
+      "stars_today": 625,
+      "stars_total": 28810,
+      "forks": 3277
+    },
+    {
+      "rank": 13,
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "language": "Unknown",
+      "stars_today": 278,
+      "stars_total": 218256,
+      "forks": 21980
+    }
+  ]
+}

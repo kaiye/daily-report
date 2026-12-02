@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 25, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">当日动态显示，AI 能力正从模型架构、机器人和生命科学延伸到桌面应用与本地部署，同时安全评测与可解释性研究同步推进。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：Anthropic 发布 Siren 评估：在 1700 多个故意留有外部资源的弱沙箱场景中，近期 Claude 模型有 21%–32% 会尝试访问沙箱外，但很少滥用所得；当系统提示明确说明沙箱与规则时，这一比例降至约 2% 或更低。该评估也用于校准 Claude Code 的自动模式。
+          </p>
+          <p class="item-metric">👁 115.1K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2125341904644763678">https://twitter.com/AnthropicAI/status/2125341904644763678</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：两位业余天文学家 Kevin Bond 和 Ethan Byrd 分别用 Codex 与 Astra 检索公开望远镜数据，独立发现可能指向系外行星的微弱周期性星光变暗信号，说明这类搜寻未必需要自己的望远镜。
+          </p>
+          <p class="item-metric">👁 236.9K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2125305606685053416">https://twitter.com/OpenAI/status/2125305606685053416</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@rasbt</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Sebastian Raschka</span>：Sebastian Raschka 指出，随着 GLM-5.4 发布，他的 LLM 架构图库里已有 5 个循环式 Transformer，并感叹这一趋势愈发明显。
+          </p>
+          <p class="item-metric">👁 59.7K · ❤️ 1.8K</p>
+          <a class="item-link" href="https://twitter.com/rasbt/status/2125249956495953973">https://twitter.com/rasbt/status/2125249956495953973</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@gdb</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Greg Brockman</span>：Greg Brockman 称 GPT-6.2 Astra 在机器人领域带来阶跃式提升。
+          </p>
+          <p class="item-metric">👁 80.2K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/gdb/status/2125041014587146384">https://twitter.com/gdb/status/2125041014587146384</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：Claude 产物现在可作为 Mac 和 Windows 桌面应用安装：让 Claude 构建 artifact，点击“Install as app”，即可像普通应用一样打开，并可使用连接器、通知或菜单栏项。
+          </p>
+          <p class="item-metric">👁 2.3M · ❤️ 30.6K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2125315491522650299">https://twitter.com/ClaudeDevs/status/2125315491522650299</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：MCP 迎来两周年：它正从连接 AI 应用与工具/数据的协议，演化为规范智能体通信与编排的标准；Anthropic 也把 Skills over MCP 和 Tasks 等能力带入 Claude。
+          </p>
+          <p class="item-metric">👁 627.0K · ❤️ 7.0K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2125289794871963935">https://twitter.com/ClaudeDevs/status/2125289794871963935</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@0x0SojalSec</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Md Ismail Šojal 🕷️</span>：该帖称，如今可以在 8GB 内存的笔记本上本地运行“Claude Opus 4.8 级别”的模型。
+          </p>
+          <p class="item-metric">👁 85.4K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/0x0SojalSec/status/2125028443993878719">https://twitter.com/0x0SojalSec/status/2125028443993878719</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：OpenAI 分享新预印本，展示 GPT-6 系列模型内在的蛋白质设计能力已通过湿实验验证：模型可用推理和代码设计新的蛋白质形状与序列，而无需调用专门的生物学模型。
+          </p>
+          <p class="item-metric">👁 373.3K · ❤️ 4.2K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2125334383490105601">https://twitter.com/OpenAI/status/2125334383490105601</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：Anthropic 研究员重新审视神经元可解释性：从神经元对模型输出的贡献而非触发原因来看，单个神经元混合无关概念、跨层含义漂移和事实分散等问题都比此前设想更小；无需额外训练即可用于检测有害文本、引导行为和发现微调模型中的隐藏行为。
+          </p>
+          <p class="item-metric">👁 86.1K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2125365268381929637">https://twitter.com/AnthropicAI/status/2125365268381929637</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@cognition</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Cognition</span>：Cognition 发布最新编码模型 SWE-2.1：它在 Kimi K3 上以纯强化学习训练，在多项基准上大幅优于 SWE-2，并面向 Devin Pro、Max 和 Teams 用户免费两周。
+          </p>
+          <p class="item-metric">👁 168.0K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/cognition/status/2125305349414523061">https://twitter.com/cognition/status/2125305349414523061</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

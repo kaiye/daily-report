@@ -1,0 +1,447 @@
+{
+  "generated_at": "2026-09-23T00:00:32.614Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 36,
+  "items": [
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Don’t be fooled by this summer of AI hype",
+      "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/",
+      "published_at": "2026-09-22T11:04:51.000Z",
+      "summary": "It’s been a busy few months for AI hype. At the end of April, Anthropic[claimed](https://x.com/AnthropicAI/status/2041578392852517128)that its model Claude Mythos is better at finding software vulnerabilities than most security experts. Then we had the OpenAI–Hugging Face hacking[incident](https://o",
+      "priority_score": 322,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes",
+      "url": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/",
+      "published_at": "2026-09-22T18:00:00.000Z",
+      "summary": "OpenAI is launching two new models, which it says are cut from the same cloth as Astra.",
+      "priority_score": 250,
+      "matched_keywords": [
+        "OpenAI",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic launches Claude Opus 5.5 with stricter safeguards for cybersecurity",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/998868/anthropic-claude-opus-5-5-cybersecurity",
+      "published_at": "2026-09-22T16:30:00.000Z",
+      "summary": "Anthropic says its new Claude Opus 5.5 model comes with stronger safeguards in the wake of recent rogue AI hacking incidents. In[an announcement on Tuesday](https://www.anthropic.com/claude-opus-5-5), Anthropic says Opus 5.5 comes with improvements to certain risky behaviors, including attempts to e",
+      "priority_score": 250,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "用GPT-6 Astra就能直接控制机器人？可具身真机没那么简单",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651059152&idx=1&sn=81dd2274b1d881df85d42dd3c710d1d2",
+      "published_at": "2026-09-22T04:30:00.000Z",
+      "summary": "原创关注具身智能的 2026-09-22 12:30 北京\n\n真实世界的复杂任务，需要的远不止一个强大的大脑。\n\n编辑｜冷猫\n\n谁也没想到， AGI 随着 GPT-6 的到来竟然来得这么快。\n\nGPT-6 Astra 的强大的基础通用模型能力有目共睹，大模型的 RSI 竟恐怖如斯。\n\n几家欢喜几家愁。在此之前，谁也没有想到，这个基础模型能够在具身智能领域掀起一场巨大的浪潮。\n\n就在 GPT-6 Astra 发布后的第二天，Robocurve 将它直接接入机器人执行任务，并惊奇的发现 GPT-6 Astra 在控制机器人方面强悍的夸张，Token 消耗也低的夸张。\n\nGPT-6 Astra 在一",
+      "priority_score": 228,
+      "matched_keywords": [
+        "GPT",
+        "AGI"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic releases Opus 5.5 with lower prices and Fable-level performance",
+      "url": "https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/",
+      "published_at": "2026-09-22T16:30:07.000Z",
+      "summary": "Anthropic called it \"the strongest-performing model we've tested to date.\"",
+      "priority_score": 150,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "黄仁勋：AI 时代，企业应该尽可能多付薪酬；宇树科技发布 Dex5-S 灵巧手；OpenAI 新模型 24 天解决 100+ 世界级数学难题 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653113959&idx=1&sn=13db4f7bc0be2f4aa064c4b35b5dcecf",
+      "published_at": "2026-09-22T00:47:00.000Z",
+      "summary": "任泓玲 2026-09-22 08:47 湖北\n\n华为 Mate 90 系列年度旗舰手机将在 9 月 29 日发布；英伟达员工平均年薪 28.2 万美元；2025 年全球售出约 7000 台人形机器人。\n\n## 消息称华为 Mate 90 系列年度旗舰手机将在 9 月 29 日发布\n\n9 月 21 日消息，昨日早些时候，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东刚刚宣布，智界 RX 及鸿蒙智行新品发布会定档 9 月 28 日 14:30 举行。\n\n根据此前爆料，华为 Mate 90 系列手机也将在本月发布，但遗憾的是，今天华为并未官宣这款年度旗舰的发布会时间。但博主 @熠熠",
+      "priority_score": 128,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Rabbit’s new AI agent doesn’t need an R1 to run",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
+      "published_at": "2026-09-22T20:52:40.000Z",
+      "summary": "Rabbit, the company behind the[underwhelming R1 device](https://www.theverge.com/2024/5/2/24147159/rabbit-r1-review-ai-gadget), is rolling out a standalone AI agent that you don't need its hardware to use, as[reported earlier by, Wired](https://www.wired.com/story/rabbit-r1-os3-jesse-lyu/). The[star",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "Grok 4.7来了！网友实测先把SpaceX玩坏了，大火箭走起",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247926174&idx=2&sn=cfaf8201badd3b719fad3acc7802e256",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "关注前沿科技 2026-09-22 23:00 北京\n\n加量不加价\n\n##### 梦瑶 发自 凹非寺 量子位 | 公众号 QbitAI\n\n看来啊，老马显然也知道，国庆前后这几天的基模圈不好混。\n\n所以先发先占坑——Grok 4.7，来了！！！\n\n更大的底模、上下文拉到50万Token，重点猛练Coding、Agent，以及动辄跑上几个小时的复杂任务。\n\n软件工程、电气工程、长时办公、终端 和 法律任务 全面开花了。\n\n官方评测表中，电气工程基准测试以64%拿下第一，终端操作基准测试更从20.3%跃升到38%～\n\n当然了，价格也很感人，输入2美元/百万Token，输出6美元/百万Token，纯·",
+      "priority_score": 122,
+      "matched_keywords": [
+        "Grok"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta patches Muse exploit that let attackers control the AI agent",
+      "url": "https://www.theverge.com/tech/998679/meta-muse-patch-zero-day-exploit-ai-agent",
+      "published_at": "2026-09-22T11:53:58.000Z",
+      "summary": "The zero-day exploit required local access to the user’s device, but gave potential attackers access to Muse accounts. | Image: The Verge\nMeta has issued a patch for its Muse macOS app following the discovery of a zero-day vulnerability that could allow someone to take control of the AI agent. The b",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Five AI safety sessions every founder should have on their TechCrunch Disrupt 2026 agenda",
+      "url": "https://techcrunch.com/2026/09/22/five-ai-safety-sessions-every-founder-should-have-on-their-techcrunch-disrupt-2026-agenda/",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "At TechCrunch Disrupt 2026, five sessions across the AI Stage and Real World AI Stage cover AI safety, featuring leaders from Anthropic, Nvidia, AWS, Waabi, and more. Register before September 25 to save up to $200.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nscale’s IPO will test Wall Street’s appetite for concentrated AI bets once again",
+      "url": "https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/",
+      "published_at": "2026-09-22T12:23:05.000Z",
+      "summary": "The British AI data center developer depends on tech giants Microsoft and Anthropic for most of its revenue.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Qualcomm launches two new smartphone chips with emphasis on AI",
+      "url": "https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-chips-with-emphasis-on-ai/",
+      "published_at": "2026-09-22T20:00:00.000Z",
+      "summary": "Qualcomm said that its new top chip can run 30B mixture-of-expert model locally.",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "一图看懂 ADrive 跨产品协作实践：文件通了，Agent 就通了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247522794&idx=2&sn=50a39d3e2016757e656d911c1b6fffff",
+      "published_at": "2026-09-22T11:11:00.000Z",
+      "summary": "火山引擎存储 2026-09-22 19:11 北京\n\n本文基于 ve-adrive-cli v1.0.2 。文中的品牌、项目和文件名均为演示示例。\n\n**GitHub Release：** [https://github.com/volcengine/ve-storage-uni-cli/releases/tag/v1.0.2](https://github.com/volcengine/ve-storage-uni-cli/releases/tag/v1.0.2) **立即开始下载 ADrive CLI：**\n\n[https://github.com/volcengine/ve-stora",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "Agent版Hugging Face来了，openJiuwen发布首个开源智能体资产平台",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651059152&idx=2&sn=749ad51193995789f64cdff1b4bbcd98",
+      "published_at": "2026-09-22T04:30:00.000Z",
+      "summary": "机器之心 2026-09-22 12:30 北京\n\nAgent能力正在变成可流通的资源\n\n机器之心发布\n\n过去一年，Agent 的讨论大多围绕模型本身展开：推理能力更强、上下文更长、工具调用更稳定。但进入真实工作流后，另一个问题开始变得更关键：Agent 的能力从哪里来，又如何被持续复用。\n\n今天，很多 Agent 产品仍然把能力做成封闭内置功能。用户可以临时写 Prompt、临时接 MCP、临时调用工具，也可以在一次任务里拉起多个 Agent 协作。但这些能力往往停留在当前会话和当前项目里，任务完成后很难沉淀为下一次还能使用的资产。\n\n这也是 Agent 走向生产环境时必须解决的问题。企业和",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Andreessen Horowitz is launching an ‘academy’ with no homework and partnerships with Palantir, Google, and Meta",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/998813/andreessen-horowitz-ai-academy",
+      "published_at": "2026-09-22T16:34:08.000Z",
+      "summary": "Venture capital firm Andreessen Horowitz (a16z) is creating[an \"academy\" positioned](https://www.a16z.news/p/introducing-the-horowitz-andreessen)as a pipeline for young people to build or join a Silicon Valley startup. The \"Horowitz Andreessen Academy\" will launch with 10 partners, including Anduril",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "阿里技术",
+      "title": "云栖首发｜Logics-Parsing-V3 重磅升级：贯通全文，长文无界",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247511554&idx=2&sn=bb63ca216e344e7ab783a06ef3dacd39",
+      "published_at": "2026-09-22T04:30:00.000Z",
+      "summary": "阿里数据 2026-09-22 12:30 浙江\n\n以下文章来源于：阿里数据\n**阿里数据**\n了解阿里数据动态，数据助力商业成长！\n\n阿里巴巴全新推出 Logics-Parsing-V3 开源模型\n\n01\n\n为什么“全局解析”如此重要\n\n举个例子：装修一套房子，各支队伍依次进场，每位师傅都能把手头的活做好，但如果交接时没说清“哪里要留线、哪里不能封、哪里需要避让”，麻烦就会在最后冒出来：预埋的线路没用上，柜子装上挡住了插座、开关与灯对不上号。每支队伍都完成了自己的任务，合在一起却不是原本想要的家。问题就在“局部正确、全局失联”。长文档解析也面临同样的困境。\n\n模型可以识别每一页的文字、表格和",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Snorkel AI triples valuation to $3.5B as demand for AI training data booms",
+      "url": "https://techcrunch.com/2026/09/22/snorkel-ai-triples-valuation-to-3-5b-as-demand-for-ai-training-data-booms/",
+      "published_at": "2026-09-22T21:56:43.000Z",
+      "summary": "The seven-year-old startup has raised a $350 million Series E to fuel its data-as-a-service approach.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AstroForge is putting AI in command of its next spacecraft",
+      "url": "https://techcrunch.com/2026/09/22/astroforge-is-putting-ai-in-command-of-its-next-spacecraft/",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "Autonomy-1 will have a small, transformer-based AI model taking charge of a space probe.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "Agent时代，CPU的价值该重估了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247926174&idx=3&sn=bffcf96b6d407dd048f6205755c163e4",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "原创关注前沿科技 2026-09-22 23:00 北京\n\nCPU与GPU趋近1∶1\n\n##### 金磊 发自 苏州 量子位 | 公众号 QbitAI\n\n**CPU** 的价值，在 **Agent时代** ，真的需要被 **重估** 了。\n\n为什么这么说？\n\n因为Agent正在改变AI计算的配比——\n\n从一颗CPU搭配四颗GPU（1:4），到现在的一颗CPU搭配一颗GPU（1:1）。\n\n这便是芯片巨头 **英特尔** 刚刚在苏州举办的技术创新与产业生态大会（Intel Connection）中给出的判断——\n\n随着AI开始调用工具、执行任务，CPU需要承担更多的调度、数据处理和执行工作，其在整",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "量子位「MEET2027智能未来大会」启动！年度榜单征集进行中",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247926174&idx=5&sn=493da42660d79eb15536593782d433e8",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "关注前沿科技 2026-09-22 23:00 北京\n\n今年12月，北京，MEET2027智能未来大会！\n\n##### MEET组委会 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI，正变得前所未有的“能干”。\n\n以前我们用AI，大多只是打开对话框提问；如今变化早已发生在对话框之外——\n\n- 智能体能自主拆解目标、调度工具、跑完整条任务流程，中途出错还能折回修正；\n- 机器人从实验室演示视频走进产线、仓库和门店，开始承担真实作业；\n- 世界模型教会机器理解物理规律，而不仅仅把语料拟合得更像人话。\n\n也正因如此，衡量AI好不好用，也就不能比谁在榜单上多拿几分，现在要看它能不能在真实环境里",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "从单卡到千卡互联，平头哥真武 V900 背后的 AI 算力变局",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653113988&idx=1&sn=18bc16d0dec8e51d78d66eebf7ab28cc",
+      "published_at": "2026-09-22T13:54:00.000Z",
+      "summary": "原创Cynthia 2026-09-22 21:54 湖北\n\n从真武 V900 到新一代磐久超节点服务器，平头哥八年来陆续布局的 AI 芯片、CPU、scale up 互联、scale out 网络和存储芯片，开始被装进同一套算力系统。\n\n**作者｜Cynthia** **编辑｜郑玄**\n\n9 月 22 日的 2026 杭州云栖大会，平头哥少见地被完整推到了主论坛台前。\n\n当天上午，吴泳铭完成主旨演讲后，千问大模型、多模态模型负责人依次登场，随后就是平头哥副总裁高慧。她的演讲题目是「Agentic 时代卓越算力基石」。\n\n平头哥带来的产品，则从一颗最新得真武 V900 芯片，一直延伸到 ICN",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: why AI’s latest breakthroughs and fears may be more hype than reality",
+      "url": "https://www.technologyreview.com/2026/09/22/1144910/the-download-dont-believe-ai-hype/",
+      "published_at": "2026-09-22T12:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### Don’t be fooled by this",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "Agent 已经进入工作流，文件还要靠人传来传去？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247522794&idx=1&sn=f78bb16a0448933da06fcc4d353de927",
+      "published_at": "2026-09-22T11:11:00.000Z",
+      "summary": "原创火山引擎存储 2026-09-22 19:11 北京\n\n让 Agent 直接使用项目资料，同事接着处理成果。ADrive 智能网盘，连接 AI 任务与团队日常协作。\n\n让 Agent 整理客户反馈、生成分析报告，已成为不少团队尝试 AI 办公的起点。但围绕这份报告，仍有一系列工作需要人完成：把资料上传给 Agent，把结果下载下来，再发给同事审阅；同事补充最新数据后，又要重新交给 Agent。\n\n**报告分析可以交给 AI，文件的交接却仍依赖人工。**\n\n如果 Agent 能直接使用团队的项目文件夹呢？\n\nAgent 从这里读取资料，将报告保存到这里；同事也从这里打开报告并修改。团队沿用熟",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "阿里技术",
+      "title": "当 AI 开始真正“做事”，基础设施准备好了吗？",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247511554&idx=1&sn=709aafe1436bfd58a283b058a8949248",
+      "published_at": "2026-09-22T04:30:00.000Z",
+      "summary": "原创唐婷 2026-09-22 12:30 浙江\n\n这是2026年的第 62 篇文章\n\n（ 本文阅读时间：约 15 分钟 ）\n\nAI 正在进入真实任务现场：它参与强化学习，持续提供推理服务，自动优化底层算子；也执行代码、访问文件、连接网络，甚至代表用户调用真实业务系统。当 AI 开始真正“做事”，支撑这些行动的基础设施准备好了吗？\n\n模型如何持续学习并规模化训练？推理如何稳定承接真实流量？算子优化如何从依赖少数专家经验的反复试错，走向可验证、可复用的工程流程？当 Agent 进入业务系统，它在哪里运行、能访问什么、代表谁行动？它做出的每一次变更，又如何在进入生产之前得到可靠验证？\n\n**202",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "TechCrunch Founder Summit’s agenda revealed: Unlock fundraising, hiring, and AI insights in Boston on November 4",
+      "url": "https://techcrunch.com/2026/09/22/techcrunch-founder-summits-agenda-revealed-unlock-fundraising-hiring-and-ai-insights-in-boston-on-november-4/",
+      "published_at": "2026-09-22T23:21:49.000Z",
+      "summary": "Founders shouldn't have to learn the hardest lessons the hardest way. TechCrunch Founder Summit is designed to make the challenges of starting a company easier and the highs that much greater.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta admits Muse’s likeness to OpenClaw isn’t a coincidence",
+      "url": "https://techcrunch.com/2026/09/22/meta-admits-muses-likeness-to-openclaw-isnt-a-coincidence/",
+      "published_at": "2026-09-22T19:09:11.000Z",
+      "summary": "Meta says Muse was built from scratch, but acknowledges the AI assistant was \"heavily inspired\" by OpenClaw — down to some of its workspace filenames and content.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Trump says the US is officially renaming AI to ‘super intelligence’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/998816/donald-trump-ai-super-intelligence",
+      "published_at": "2026-09-22T16:01:10.000Z",
+      "summary": "In a speech Tuesday morning at the UN General Assembly, Donald Trump railed against Iran, \"globalists,\"[climate change](https://www.theverge.com/2023/9/8/23864365/united-nations-climate-change-report-card-global-stocktake), and transgender people[while also claiming](https://www.youtube.com/live/6iF",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "陆川手搓历史现场，王珞丹熬夜抽卡，阿里全模态开始兜底生产",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247926174&idx=1&sn=60068541ffb8363b483c2b85045ddc40",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "原创关注前沿科技 2026-09-22 23:00 北京\n\n原生全模态来了！\n\n##### 田晏林 发自 凹非寺 量子位 | 公众号 QbitAI\n\n5天。\n\n不用搭景，不用等演员，导演陆川和团队，直接用AI把一场发生在400年前的明代灾难现场，搓出来了！\n\n宫廷、火药库，还有史料中烟云如黑灵芝的大爆炸。按照传统影视工业的做法，这样的场景复原往往需要数月时间和千万级投入。\n\n但这次，他们只用了5 天！\n\n来，话不多说，先看短片。\n\n怎么样？够猛吧？\n\n人物的脸、皮肤、神态已经相当逼真，几个明代人物也不再是过去那种一眼AI的塑料感。\n\n再看爆炸。烟尘、碎片、火光一起往外冲，这种最容易穿帮的复杂场",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247926174&idx=4&sn=667d944cb116e7e123247fdba80e7de4",
+      "published_at": "2026-09-22T15:00:00.000Z",
+      "summary": "关注前沿科技 2026-09-22 23:00 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "TechCrunch Disrupt 2026: Aaron Edsinger brings Hello Robot’s Stretch 4 to life onstage",
+      "url": "https://techcrunch.com/2026/09/22/techcrunch-disrupt-2026-aaron-edsinger-brings-hello-robots-stretch-4-to-life-onstage/",
+      "published_at": "2026-09-22T14:30:00.000Z",
+      "summary": "Hello Robot CEO and co-founder Aaron Edsinger will bring Stretch 4 for a live demo on the Real World AI Stage at TechCrunch Disrupt 2026. Register before September 25 to save up to $200, plus get a second pass at 50% off.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Exhibit tables added: One last chance to showcase your startup at TechCrunch Disrupt 2026",
+      "url": "https://techcrunch.com/2026/09/22/exhibitor-program-reopened-book-by-sept-30/",
+      "published_at": "2026-09-22T14:15:00.000Z",
+      "summary": "We have reopened our exhibitor program for 1 more week. Book your exhibit table by September 30 at 11:59 p.m. PT and showcase your startup in front of 10,000+ founders, investors, and tech leaders at SF's Moscone West from October 13-15.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "4 days to save up to $200: Reason 2 of 5 to be at TechCrunch Disrupt 2026",
+      "url": "https://techcrunch.com/2026/09/22/4-days-to-save-up-to-200-reason-2-of-5-to-be-at-techcrunch-disrupt-2026/",
+      "published_at": "2026-09-22T14:00:00.000Z",
+      "summary": "Save up to $200 on your TechCrunch Disrupt 2026 pass, plus 50% off a second pass before prices increase on September 25 at 11:59 p.m. PT. Register today.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Roundtables: The Deadly Failures of The Virtual Border Wall",
+      "url": "https://www.technologyreview.com/2026/09/22/1144890/roundtables-the-deadly-failures-of-the-virtual-border-wall/",
+      "published_at": "2026-09-22T13:42:05.000Z",
+      "summary": "The US has spent billions building a “virtual wall” of surveillance towers along its southern border over the past 25 years, promising they will help detect and apprehend border crossers and save lives. But a**[groundbreaking investigation by, MIT Technology Review](https://www.technologyreview.com/",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Everyone can find a reason to dislike data center construction",
+      "url": "https://techcrunch.com/2026/09/22/everyone-can-find-a-reason-to-dislike-data-center-construction/",
+      "published_at": "2026-09-22T13:00:00.000Z",
+      "summary": "Inside two years of fraught AI data center debates in Pennsylvania.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "拆解下阿里的 AI 经济学，与它的下注",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653113986&idx=1&sn=bbecbba705777781805c71f340f32dab",
+      "published_at": "2026-09-22T11:59:00.000Z",
+      "summary": "原创张鹏 2026-09-22 19:59 北京\n\n​「思考力商品化」的新经济。\n\n「思考力商品化」的新经济。\n\n**作者｜张鹏** **编辑｜ **苏子华****\n\n9 月 22 日，杭州云栖大会。阿里巴巴集团 CEO 吴泳铭和往年一样，做了开场的主旨演讲。\n\n过去几年云栖大会的主旨演讲，可以当作「技术风向标」来听，会抛出很多重磅的技术判断，比如，「大模型是下一代操作系统」、「超级 AI 云是下一代计算机」。\n\n但这一次，我听完的感受很不一样。吴泳铭花了很多时间讲工业革命、讲电、讲经济学。他的重心不在 AI 会变成什么样了，他讲的是，AI 会让世界变成什么样。\n\n比如他给出的一个核心观点，「",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "腾讯15年资深后台工程师，转战大模型推理的抉择",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804238&idx=1&sn=5071d1c07d4c99fac83cbfe0a3860344",
+      "published_at": "2026-09-22T10:55:00.000Z",
+      "summary": "腾讯程序员 2026-09-22 18:55 广东\n\nAI 时代 Infra 工程师的进化之路\n\n作者： 吴银光\n**导语：** 本文讲述腾讯15年资深后台工程师，在 AI 时代如何入门大模型推理工程。全文围绕三条主线展开：从资深后台工程师到推理工程新人的抉择、推理工程的入门路径与自检方法、AI Infra 与通用 Infra 的同源与分野。\n### 1. 前言\n\n我工作了 15 年，2016 年加入腾讯，2022 年凭借搜索中台的工作晋升 T12，是一名资深搜索后台工程师。2025 年初，我切换到大模型推理工程团队，放下过往的资历与经验积累，以归零心态从头开始。本文既是我的自省回顾，也希望能",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

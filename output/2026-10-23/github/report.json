@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-10-23",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今天榜单的热度几乎全部集中在让 AI Agent 更聪明、更安全地工作的技能与工具链上，从代码库知识图谱到安全审计技能都成为焦点。",
+  "items": [
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "面向知识工作者的开源插件仓库，主要供他们在 Claude Cowork 中使用。",
+      "language": "Python",
+      "stars_today": 303,
+      "stars_total": 31570
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI agent 像房间里最懒的资深开发一样思考——最好的代码就是你从未写下的代码。",
+      "language": "JavaScript",
+      "stars_today": 1948,
+      "stars_total": 173427
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "一个编码 agent 技能，用于分阶段开展安全审计，并给出经过独立验证、机器可读的发现结果。",
+      "language": "JavaScript",
+      "stars_today": 2979,
+      "stars_total": 39517
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "把任意代码库连同其文档、SQL schema、配置和 PDF 转成可查询的知识图谱；这是面向 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能，采用本地确定性 AST 解析，每条边都有解释，且不需要向量存储。",
+      "language": "Python",
+      "stars_today": 1408,
+      "stars_total": 132921
+    },
+    {
+      "repo": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "description": "Postgres 开发平台，为你提供专属 Postgres 数据库，用来构建 Web、移动端和 AI 应用。",
+      "language": "TypeScript",
+      "stars_today": 693,
+      "stars_total": 113472
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "description": "FastAPI 框架，高性能、易学习、编码快、可直接用于生产。",
+      "language": "Python",
+      "stars_today": 101,
+      "stars_total": 103727
+    },
+    {
+      "repo": "luongnv89/claude-howto",
+      "url": "https://github.com/luongnv89/claude-howto",
+      "description": "一份可视化、以示例驱动的 Claude Code 指南，从基础概念讲到进阶 agent，并附上能立即见效的复制即用模板。",
+      "language": "Python",
+      "stars_today": 177,
+      "stars_total": 43173
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "report_date": "2026-10-21",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今天上榜的项目几乎全部围绕 AI 编码智能体与智能体编排工具展开，从求职、安全审计到代码知识图谱都在为 agent 工作流补位。",
+  "items": [
+    {
+      "repo": "MadsLorentzen/ai-job-search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "description": "跑在你自己机器上的求职流程——基于 Claude Code 的 AI 求职框架：评估职位、定制简历、撰写求职信、准备面试，Fork 下来就完全归你。",
+      "language": "Python",
+      "stars_today": 3861,
+      "stars_total": 60498
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "让编码智能体执行多阶段安全审计的技能，审计发现可独立验证且机器可读。",
+      "language": "JavaScript",
+      "stars_today": 1712,
+      "stars_total": 34138
+    },
+    {
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca 是操控一整队智能体（如 Grok Bot、Claude Code）的地方，用你自己的订阅运行任意编码智能体，桌面端、移动端和远程运行时都可用。",
+      "language": "TypeScript",
+      "stars_today": 1565,
+      "stars_total": 99705
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI 智能体像房间里最懒的资深开发者那样思考：最好的代码，就是你从没写过的代码。",
+      "language": "JavaScript",
+      "stars_today": 1208,
+      "stars_total": 169603
+    },
+    {
+      "repo": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "最强大、最模块化的扩散模型 GUI、API 与后端，采用图/节点式界面，也是世界上最快的本地推理引擎。",
+      "language": "Python",
+      "stars_today": 1206,
+      "stars_total": 140732
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "最初的智能体 harness：部署智能的多主体 swarm、协调自主工作流、构建对话式 AI 系统，具备自适应记忆、自学习智能、联邦与向量 RAG 集成，并原生支持 Claude Code、Codex、Hermes 等。",
+      "language": "TypeScript",
+      "stars_today": 684,
+      "stars_total": 77827
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "把任意代码库连同其文档、SQL schema、配置和 PDF 变成可查询的知识图谱，作为 /graphify 技能供 Claude Code、Cursor、Codex 和 Gemini CLI 使用：本地确定性 AST 解析，每条边都有解释，无需向量库。",
+      "language": "Python",
+      "stars_today": 802,
+      "stars_total": 130209
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "开源编码智能体。",
+      "language": "TypeScript",
+      "stars_today": 1240,
+      "stars_total": 218889
+    },
+    {
+      "repo": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "触手可及的完整 AI 代理机构——从前端巫师到 Reddit 社区忍者，从趣味注入师到现实检查员，每个智能体都是有性格、有流程、有可靠交付物的专项专家。",
+      "language": "Shell",
+      "stars_today": 562,
+      "stars_total": 162325
+    },
+    {
+      "repo": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "description": "在工具输出、日志、文件和 RAG 片段抵达 LLM 之前先做压缩：编码智能体少用 20% token，JSON 少用 60–95% token，答案保持不变，提供库、代理与 MCP 服务器三种形态。",
+      "language": "Python",
+      "stars_today": 549,
+      "stars_total": 76740
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "开源插件仓库，主要供知识工作者在 Claude Cowork 中使用。",
+      "language": "Python",
+      "stars_today": 267,
+      "stars_total": 30781
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos：理解金融市场语言的基础模型。",
+      "language": "Python",
+      "stars_today": 733,
+      "stars_total": 42343
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "高吞吐、内存高效的大语言模型推理与服务引擎。",
+      "language": "Python",
+      "stars_today": 128,
+      "stars_total": 94426
+    }
+  ]
+}

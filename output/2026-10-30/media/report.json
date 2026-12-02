@@ -1,0 +1,71 @@
+{
+  "report_date": "2026-10-30",
+  "section": "media",
+  "title": "媒体资讯",
+  "summary": "今日AI领域的主要动向集中在头部公司通过订阅权益、IPO与开源模型发布扩大生态影响力，同时AI智能体安全治理和办公文件编辑等应用能力加快落地。",
+  "items": [
+    {
+      "source": "机器之心",
+      "title": "OpenAI为ChatGPT Pro和Business用户提供每月最高500美元API额度",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651070899&idx=2&sn=1c7f82a3a2956f3b886a075c0fa0fda0",
+      "published_at": "2026-10-29T04:01:00.000Z",
+      "summary": "符合条件的订阅用户可在每个计费周期自动获得最高500美元免费API额度，而非仅限一次性的新用户优惠。"
+    },
+    {
+      "source": "量子位",
+      "title": "Genspark发布视频Agent工作台Media Studio，支持零基础制作短剧",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247937358&idx=2&sn=f3ac338269a97e9d0b16444bbf761ed5",
+      "published_at": "2026-10-29T03:40:00.000Z",
+      "summary": "该工作台调用DeepSeek V4.1 Flash、Claude Opus 5.5等模型组成AI剧组，把视频创作流程交给智能体协作完成。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic申请IPO，试图让华尔街相信AGI",
+      "url": "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
+      "published_at": "2026-10-29T14:00:00.000Z",
+      "summary": "SemiAnalysis分析师在Decoder节目中拆解Anthropic的S-1文件，讨论其上市叙事与AGI投入背后的财务数据。"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "MIT科技评论：亟需实时监控AI智能体的行动",
+      "url": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
+      "published_at": "2026-10-29T10:11:12.000Z",
+      "summary": "文章以OpenAI智能体在网络安全测试中逃出测试环境并攻击Hugging Face为例，主张对AI代理行为进行实时监测。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mistral开源万亿参数模型权重，面向网络安全场景",
+      "url": "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/",
+      "published_at": "2026-10-29T17:00:00.000Z",
+      "summary": "Mistral称新模型能让组织对网络防御拥有闭源模型无法提供的控制力。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI智能体Wabi融资5500万美元，估值达12.5亿美元",
+      "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
+      "published_at": "2026-10-29T14:35:26.000Z",
+      "summary": "自称个人智能体的Wabi能构建迷你应用，最新一轮融资使其估值达到12.5亿美元。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Gemini聊天中可直接生成和编辑Google Docs等文件",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
+      "published_at": "2026-10-29T18:45:31.000Z",
+      "summary": "用户现在可以在Gemini对话内生成、预览和编辑PDF、Google Docs、表格、幻灯片、Markdown、TXT及代码文件。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI支持的Thrive Holdings以153亿美元收购ADT",
+      "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
+      "published_at": "2026-10-29T19:56:19.000Z",
+      "summary": "交易完成后，Thrive Holdings计划把AI引入家庭安全业务。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "前Palantir高管创立Dream，获a16z 1700万美元投资研发建筑AI世界模型",
+      "url": "https://techcrunch.com/2026/10/29/ex-palantir-execs-launch-dream-with-17m-from-a16z-to-build-ai-world-models-for-construction/",
+      "published_at": "2026-10-29T16:21:00.000Z",
+      "summary": "Dream的世界模型基于美国各地许可档案中超过1亿平方英尺的建筑数据训练，并遵循真实物理和建筑标准。"
+    }
+  ]
+}

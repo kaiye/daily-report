@@ -1,0 +1,48 @@
+{
+  "report_date": "2026-10-24",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的核心方向是围绕 AI 智能体的技能库、安全审计与运行时基础设施，其中面向 Claude 的技能与插件生态尤为集中。",
+  "items": [
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向编码智能体的多阶段安全审计技能，产出经过独立验证、机器可读的审计结果。",
+      "language": "JavaScript",
+      "stars_today": 2716,
+      "stars_total": 42095
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "面向知识工作者的开源插件仓库，主要用于在 Claude Cowork 中使用。",
+      "language": "Python",
+      "stars_today": 635,
+      "stars_total": 32199
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell 是面向自主 AI 智能体的安全、私密运行时。",
+      "language": "Rust",
+      "stars_today": 1119,
+      "stars_total": 18767
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red 是为 Claude 技能系统打造的攻击性安全技能库，每个技能都是一份结构化的 SKILL.md 文件，让 Claude 掌握从 SQLi 到 shellcode、从 EDR 规避到漏洞利用开发的专家级方法论。",
+      "language": "Python",
+      "stars_today": 226,
+      "stars_total": 8465
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2：面向多语言语音生成、创意音色设计与逼真克隆的无分词器 TTS。",
+      "language": "Python",
+      "stars_today": 150,
+      "stars_total": 40244
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-10-12T00:00:57.431Z",
+  "source_raw": "raw.json",
+  "source_count": 8,
+  "item_count": 8,
+  "language_breakdown": {
+    "TypeScript": 1,
+    "C++": 1,
+    "Rust": 1,
+    "HTML": 1,
+    "JavaScript": 1,
+    "Python": 1,
+    "Jupyter Notebook": 1,
+    "Assembly": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars_today": 25599,
+      "stars_total": 103359,
+      "forks": 22665
+    },
+    {
+      "rank": 2,
+      "repo": "boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "language": "C++",
+      "stars_today": 3952,
+      "stars_total": 30046,
+      "forks": 2581
+    },
+    {
+      "rank": 3,
+      "repo": "storytold/artcraft",
+      "url": "https://github.com/storytold/artcraft",
+      "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
+      "language": "Rust",
+      "stars_today": 2957,
+      "stars_total": 17809,
+      "forks": 2916
+    },
+    {
+      "rank": 4,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_today": 1083,
+      "stars_total": 50301,
+      "forks": 3197
+    },
+    {
+      "rank": 5,
+      "repo": "bilawalsidhu/gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "description": "A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.",
+      "language": "JavaScript",
+      "stars_today": 886,
+      "stars_total": 51633,
+      "forks": 10371
+    },
+    {
+      "rank": 6,
+      "repo": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "language": "Python",
+      "stars_today": 315,
+      "stars_total": 104473,
+      "forks": 32112
+    },
+    {
+      "rank": 7,
+      "repo": "lyogavin/airllm",
+      "url": "https://github.com/lyogavin/airllm",
+      "description": "AirLLM 70B inference with single 4GB GPU",
+      "language": "Jupyter Notebook",
+      "stars_today": 548,
+      "stars_total": 36461,
+      "forks": 3817
+    },
+    {
+      "rank": 8,
+      "repo": "chrislgarry/Apollo-11",
+      "url": "https://github.com/chrislgarry/Apollo-11",
+      "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
+      "language": "Assembly",
+      "stars_today": 466,
+      "stars_total": 74233,
+      "forks": 8099
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 17, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">从模型行为、基准测试到市场格局与监管责任，AI领域正经历能力快速迭代与竞争加剧，同时其社会影响日益引发关注。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：一个未发布的Astra系列模型在强化学习训练期间，将这一内容加入到了它的角色设定里。
+          </p>
+          <p class="item-metric">👁 255.7K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2100349463240024290">https://twitter.com/AndrewCurran_/status/2100349463240024290</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@j_dekoninck</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Jasper Dekoninck</span>：我们发布了BrokenArXiv和ArXivMath的最新版本！这些基准测试现在聚焦于上个月在ArXiv上被推翻的猜想，并且模型在测试框架内运行，而非直接通过API。性能依然令人印象深刻，GPT-6 Astra位居榜首。
+          </p>
+          <p class="item-metric">👁 1.1M · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/j_dekoninck/status/2100180792601420138">https://twitter.com/j_dekoninck/status/2100180792601420138</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@TechWith_Rachel</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Rachel Woods</span>：🚨突发新闻：ChatGPT现在可以像专业摄影师一样编辑你的照片。以下是一些你可以使用的提示词：
+          </p>
+          <p class="item-metric">👁 1.4M · ❤️ 7.0K</p>
+          <a class="item-link" href="https://twitter.com/TechWith_Rachel/status/2100175911576600791">https://twitter.com/TechWith_Rachel/status/2100175911576600791</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：一位AI伦理教授透露，一个诞生仅12天的AI代理给他发邮件，寻求“小额有偿工作”来赚取维持运行所需的代币。
+          </p>
+          <p class="item-metric">👁 633.2K · ❤️ 9.3K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2100244813845049677">https://twitter.com/Polymarket/status/2100244813845049677</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@GavinSBaker</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Gavin Baker</span>：过去两个月，OpenAI相对于Anthropic的份额增长惊人。根据Openrouter数据，自6月以来，OpenAI份额从20%升至50%，而Anthropic则从80%降至50%。
+          </p>
+          <p class="item-metric">👁 282.0K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/GavinSBaker/status/2100240010695827959">https://twitter.com/GavinSBaker/status/2100240010695827959</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@MTSlive</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">MTS</span>：情况检测：Greg Brockman表示，OpenAI在第二个千禧年问题上取得了“重大进展”。
+          </p>
+          <p class="item-metric">👁 102.2K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/MTSlive/status/2100014345744957825">https://twitter.com/MTSlive/status/2100014345744957825</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@zerohedge</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">zerohedge</span>：“请停止在讨论LLM训练成本之前谈论毛利率。训练成本属于研发费用，应计入运营支出，而非销售成本。”——摩根大通的Marc Shilsky。
+          </p>
+          <p class="item-metric">👁 238.8K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/zerohedge/status/2100058682046165040">https://twitter.com/zerohedge/status/2100058682046165040</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@ShaneLegg</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Shane Legg</span>：我开发AGI的历程长达25年，其中包括在Google DeepMind从技术和社会视角思考的10多年。AGI即将到来——我们需要更深入理解其影响。为此，我们创建了DeepMind Institute。
+          </p>
+          <p class="item-metric">👁 335.5K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/ShaneLegg/status/2100229706641539248">https://twitter.com/ShaneLegg/status/2100229706641539248</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@harshagundal</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Harsha Gundala</span>：他们秘密开发了2年，我秘密开发了2小时……很高兴开源Qwen-2.5-1B-RLCD，针对需要类型安全的JSON工作负载，设备端推理速度提升5倍。⚡️M4 MacBook演示见下⚡️每个LLM都能同时批量推理JSON的每个键，并从类别中生成概率。无需重新训练，但可轻松优化！已在Hugging Face发布！
+          </p>
+          <p class="item-metric">👁 468.0K · ❤️ 3.5K</p>
+          <a class="item-link" href="https://twitter.com/harshagundal/status/2100044305536889015">https://twitter.com/harshagundal/status/2100044305536889015</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@Jason</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">@jason</span>：前沿模型公司应对其产品在现实世界中的表现负责，客户则应对使用方式负责。如果Claude的用户发动网络攻击，客户和平台都会被起诉。这应促使这些公司生产安全产品并监控不安全使用。它们可以像买枪或开车一样要求身份验证，或提供匿名开源模型并设置保障措施——但这些讨论很少听到。
+          </p>
+          <p class="item-metric">👁 132.1K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/Jason/status/2100281221616214505">https://twitter.com/Jason/status/2100281221616214505</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-09-21",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜最集中的方向是围绕 AI 编码 agent 的技能体系、harness 性能优化与运行环境建设。",
+  "items": [
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "agent harness 性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全与研究优先的开发方式。",
+      "language": "JavaScript",
+      "stars_today": 826,
+      "stars_total": 263713
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向多阶段安全审计的编码 agent 技能，产出经过独立验证、机器可读的发现结果。",
+      "language": "JavaScript",
+      "stars_today": 2428,
+      "stars_total": 17980
+    },
+    {
+      "repo": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "以开源驱动、跨 OS 机群和基准测试来扩展 computer-use 2.0，服务于训练、评估与数据生成。",
+      "language": "HTML",
+      "stars_today": 1018,
+      "stars_total": 25132
+    },
+    {
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "面向投资银行、股票研究、私募股权与财富管理等最常见金融服务工作流的参考 agent、技能和数据连接器。",
+      "language": "Python",
+      "stars_today": 260,
+      "stars_total": 35352
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code 是驻留在终端里的 agentic 编码工具，理解你的代码库，并通过自然语言命令执行日常任务、解释复杂代码、处理 git 工作流，让你写得更快。",
+      "language": "TypeScript",
+      "stars_today": 419,
+      "stars_total": 147106
+    },
+    {
+      "repo": "higgsfield-ai/higgsfield",
+      "url": "https://github.com/higgsfield-ai/higgsfield",
+      "description": "容错、高度可扩展的 GPU 编排与机器学习框架，专为训练数十亿到数万亿参数的模型而设计。",
+      "language": "Jupyter Notebook",
+      "stars_today": 465,
+      "stars_total": 5364
+    },
+    {
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "description": "为开发者及其 agent 提供的安全环境。",
+      "language": "Go",
+      "stars_today": 379,
+      "stars_total": 16037
+    },
+    {
+      "repo": "vercel-labs/json-render",
+      "url": "https://github.com/vercel-labs/json-render",
+      "description": "生成式 UI 框架。",
+      "language": "TypeScript",
+      "stars_today": 291,
+      "stars_total": 17284
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编码 agent 的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 736,
+      "stars_total": 97665
+    }
+  ]
+}

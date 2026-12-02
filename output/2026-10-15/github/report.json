@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-10-15",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热趋势是 AI 智能体加速渗透到编程、科研、安全和语音等实际场景，并围绕上下文优化、技能库与独立审计构建基础设施。",
+  "items": [
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "用智能体逆向工程任何东西，从应用行为一直到原生二进制文件。",
+      "language": "TypeScript",
+      "stars_today": 41034,
+      "stars_total": 241112
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地化的 ElevenLabs 替代品——支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录与有声书创作。",
+      "language": "Python",
+      "stars_today": 3538,
+      "stars_total": 66274
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "面向 AI 编码代理的上下文窗口优化：通过 MCP + hooks 将工具输出沙盒化（减少 98%）、持久化会话记忆，并在 17 个平台上强制执行路由。",
+      "language": "TypeScript",
+      "stars_today": 947,
+      "stars_total": 29096
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "把任何 AI 智能体变成 AI 科学家：面向科学的头号 Agent Skills 库，被全球 25 万+ 科学家使用，提供 177 个即用型已验证技能以及 100+ 覆盖生物学、化学、医学和药物发现的科学数据库，兼容 Cursor、Claude Code、Codex、Pi、Antigravity 和开放的 Agent Skills 标准。",
+      "language": "Python",
+      "stars_today": 163,
+      "stars_total": 49308
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "“CLI-Anything：让所有软件都成为智能体原生” —— CLI-Hub：https://clianything.cc/",
+      "language": "Python",
+      "stars_today": 103,
+      "stars_total": 52471
+    },
+    {
+      "repo": "ifixai-ai/iFixAi",
+      "url": "https://github.com/ifixai-ai/iFixAi",
+      "description": "iFixAi 对 AI 智能体进行独立审计，由人或智能体自身运行，在不到 120 秒内回答 AI 智能体经济中最关键的问题——智能体是否在做它该做的事。",
+      "language": "Python",
+      "stars_today": 2109,
+      "stars_total": 27361
+    },
+    {
+      "repo": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "能够执行复杂渗透测试任务的全自主 AI 智能体系统。",
+      "language": "Go",
+      "stars_today": 1025,
+      "stars_total": 29410
+    }
+  ]
+}

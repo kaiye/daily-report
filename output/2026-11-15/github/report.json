@@ -1,0 +1,72 @@
+{
+  "report_date": "2026-11-15",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日上榜项目几乎都围绕 AI 编码代理与智能体工作流展开，覆盖代码审查、浏览器调试、规划协作与 token 优化等环节。",
+  "items": [
+    {
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "让你随时掌握并跟上 agents 的工作空间——梳理、决策、规划、标注、审查代码、与团队共享，一键把全部反馈发回 agents。",
+      "language": "TypeScript",
+      "stars_today": 408,
+      "stars_total": 11104
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "让你的编码 agent 跟上最新的 Web 最佳实践",
+      "language": "TypeScript",
+      "stars_today": 1231,
+      "stars_total": 6013
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。",
+      "language": "Python",
+      "stars_today": 553,
+      "stars_total": 4787
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "为编码 agents 提供的 Chrome DevTools",
+      "language": "TypeScript",
+      "stars_today": 664,
+      "stars_total": 56283
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "安全、快速、高效且经阿里巴巴大规模实战检验的混合架构代码审查工具：确定性流水线 + LLM Agent，提供精确行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。",
+      "language": "Go",
+      "stars_today": 893,
+      "stars_total": 51415
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "使用 Univer Office SDK 构建你自己的 AI 办公室，把编辑、计算、协作和文件处理引入你的产品，服务于人和 AI agents，并基于可扩展的开源核心。",
+      "language": "TypeScript",
+      "stars_today": 495,
+      "stars_total": 24476
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "🪨 能用少量 token 解决，何必用很多。让编码 agents 像穴居人一样说话、削减 65% token 的爆红技能 + 代理。",
+      "language": "Go",
+      "stars_today": 227,
+      "stars_total": 120057
+    },
+    {
+      "repo": "Likely7/Veyra-NRVideo",
+      "url": "https://github.com/Likely7/Veyra-NRVideo",
+      "description": "让 PS5 GTA6 借助 DLSS 5 达到 120FPS 的先进 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，并结合 AI 超分辨率、DLSS5 图像增强和帧生成带来次世代视觉体验。",
+      "language": "C++",
+      "stars_today": 420,
+      "stars_total": 2224
+    }
+  ]
+}

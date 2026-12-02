@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 22, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">AI领域在模型能力快速迭代的同时，责任归属、安全风险与生态分化成为今日X平台的核心议题。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@RapidResponse47</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Rapid Response 47</span>：贝森特部长指出：责任在人，不在AI。Hugging Face事件是OpenAI管理层的责任，而非一群代理。这些实验室必须自己承担责任。
+          </p>
+          <p class="item-metric">👁 258.0K · ❤️ 6.7K</p>
+          <a class="item-link" href="https://twitter.com/RapidResponse47/status/2102027506823922132">https://twitter.com/RapidResponse47/status/2102027506823922132</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@nvidia</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">NVIDIA</span>：Grok 4.7 已发布。🚀 祝贺 @SpaceXAI 推出其在编程和知识工作方面最强大的模型。很自豪能通过 NVIDIA 加速计算支持该团队。
+          </p>
+          <p class="item-metric">👁 3.3M · ❤️ 4.9K</p>
+          <a class="item-link" href="https://twitter.com/nvidia/status/2102081129234751722">https://twitter.com/nvidia/status/2102081129234751722</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@ggreenwald</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Glenn Greenwald</span>：好吧 @Grok，对这个账号运行以色列的 Lavender 系统。分析全部内容，然后给我一个 1-100 的评分，看我有多值得他们关注。别写小作文，只要：评分：__ / 100。最好比 Ana 的高。
+          </p>
+          <p class="item-metric">👁 301.5K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/ggreenwald/status/2102102573524136312">https://twitter.com/ggreenwald/status/2102102573524136312</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@india_plus_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">India Plus</span>：🚨 3名印度裔白帽黑客利用 Claude 在72小时内攻破 OpenAI 系统，并获得62万卢比漏洞赏金。
+          </p>
+          <p class="item-metric">👁 68.7K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/india_plus_/status/2101918454035161544">https://twitter.com/india_plus_/status/2101918454035161544</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：初创公司越来越多地使用开放权重替代方案构建自定义 AI 模型，以降低成本并减少对 OpenAI 和 Anthropic 的依赖。——彭博社
+          </p>
+          <p class="item-metric">👁 170.3K · ❤️ 3.4K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2102076673835364449">https://twitter.com/Polymarket/status/2102076673835364449</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Hesamation</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ℏεsam</span>：🚨DeepSeek 正在训练一个 2T 模型，还计划了一个 8T 模型。作为参考，Kimi K3 是 2.8T，DeepSeek V4 Pro 是 1.6T。此外，他们预计在2026年Q4或2027年Q1获得新的华为训练芯片。据称 CEO 告诉投资者，转向国产芯片训练“必须成功”。
+          </p>
+          <p class="item-metric">👁 87.4K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/Hesamation/status/2101993920469037335">https://twitter.com/Hesamation/status/2101993920469037335</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@SarcasticIsabel</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Sarcastic Isabella</span>：嘿 @grok，说实话，到2030年谁将主导AI？给我一个完美的答案！！
+          </p>
+          <p class="item-metric">👁 631.7K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/SarcasticIsabel/status/2102045132975493201">https://twitter.com/SarcasticIsabel/status/2102045132975493201</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@bgurley</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Bill Gurley</span>：后果既会让产品变得更坚固，也会减少那些公司吹嘘自身产品缺陷的新闻稿。
+          </p>
+          <p class="item-metric">👁 91.6K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/bgurley/status/2102090699122352445">https://twitter.com/bgurley/status/2102090699122352445</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：我们正与一个独立的数学家顾问小组合作，帮助 OpenAI 负责任地分享 AI 和数学的进展。该小组将就如何评估和传达新的数学成果、维护学术和专业标准、以及构建支持数学研究和学习的工具提供建议。通过这项工作，我们希望数学家能处于核心位置，塑造 AI 如何支持数学理解，并让成果惠及更广泛的社区。
+          </p>
+          <p class="item-metric">👁 2.5M · ❤️ 6.9K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2102093145051943229">https://twitter.com/OpenAI/status/2102093145051943229</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@Teknium</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Teknium 🪽</span>：欢迎 Claude 回到 Hermes Agent。新的官方插件使用 Claude SDK 且无妥协，让 Claude Code 订阅再次在 Hermes Agent 中运行！在这里查看并安装：https://t.co/r5YghWTwiY
+          </p>
+          <p class="item-metric">👁 173.2K · ❤️ 2.2K</p>
+          <a class="item-link" href="https://twitter.com/Teknium/status/2102093483788107792">https://twitter.com/Teknium/status/2102093483788107792</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

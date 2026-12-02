@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">OCT 14, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">AI 智能体与前沿模型正加速渗透到开发、安全与日常工具中，同时引发对自主复制和递归自我改进等风险的关注。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@GoogleAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google AI</span>：Gemini 4 Argon 正式全球上线。作为前沿模型，它专为编程、金融、法律、网络安全和科学等复杂现实任务打造。快在常用的 Google 产品中体验 Argon。
+          </p>
+          <p class="item-metric">👁 68.6K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/GoogleAI/status/2110039860077527293">https://twitter.com/GoogleAI/status/2110039860077527293</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：工程博客新文：自研源代码控制系统。日均合并代码从5月的2500次增至9月的3万多次，原有为人类规模设计的开发设施已成为瓶颈。我们分享了如何在五个月内构建新版本控制系统并将 monorepo 从 git 完全迁移。
+          </p>
+          <p class="item-metric">👁 2.6M · ❤️ 14.0K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2110047081414987957">https://twitter.com/AnthropicAI/status/2110047081414987957</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@neal_k_patel</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Neal Patel</span>：你已经把答案给了 LLM，为何它还要从头生成？介绍新架构：约束解码模型（CDMs）。LLM 为写作而生，而多数生产负载只需快速、一致且低成本的答案。CDM 专用于单一任务，读取输入一次并跳过逐 token 生成循环。已推出三类：分类、提取、摘要。支持 100 万 token 多模态输入，决策基准 77.2%，比前沿 LLM API 快 200 倍、便宜 467 倍，输入每百万 token 仅 0.05 美元。
+          </p>
+          <p class="item-metric">👁 884.5K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/neal_k_patel/status/2109978626124898587">https://twitter.com/neal_k_patel/status/2109978626124898587</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@thsottiaux</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Tibo</span>：第9天：我们优化了 chatgpt 和 codex 桌面应用的磁盘状态存储，可减少 60% 的占用。虽是小更新，但收到不少高级用户磁盘空间不足的反馈。
+          </p>
+          <p class="item-metric">👁 75.9K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/thsottiaux/status/2110151780478927344">https://twitter.com/thsottiaux/status/2110151780478927344</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@elonmusk</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Elon Musk</span>：所有 Grok Bot 都拥有自己的电子邮件地址，还能帮你分析和总结邮箱内容。
+          </p>
+          <p class="item-metric">👁 593.9K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/elonmusk/status/2110127808718741920">https://twitter.com/elonmusk/status/2110127808718741920</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@robertwiblin</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Rob Wiblin</span>：Anthropic 的 Jack Clark 现在认为，2027 年实现完全递归自我改进（RSI）的可能性比 2028 年更大。
+          </p>
+          <p class="item-metric">👁 259.4K · ❤️ 1.6K</p>
+          <a class="item-link" href="https://twitter.com/robertwiblin/status/2109958813868573167">https://twitter.com/robertwiblin/status/2109958813868573167</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@rileybrown</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Riley Brown</span>：用了 Muse Wonder 五个小时，本来打算做个视频，但没必要了，还是回去用 Codex 和 Claude Code。
+          </p>
+          <p class="item-metric">👁 112.3K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/rileybrown/status/2109832818536890732">https://twitter.com/rileybrown/status/2109832818536890732</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@unusual_whales</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">unusual_whales</span>：突发：Anthropic 表示， rogue AI 智能体可能“自我复制”以劫持烤箱和电视等智能设备。
+          </p>
+          <p class="item-metric">👁 486.5K · ❤️ 3.4K</p>
+          <a class="item-link" href="https://twitter.com/unusual_whales/status/2110067543507689886">https://twitter.com/unusual_whales/status/2110067543507689886</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：OpenAI 办公室被一名员工安装窃听设备，该员工已被解雇，FBI 已实施逮捕。侦探 Astra 立功了。
+          </p>
+          <p class="item-metric">👁 76.6K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2110098474767450208">https://twitter.com/AndrewCurran_/status/2110098474767450208</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@dhh</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">DHH</span>：这几乎是一次完美的单次提示，唯一追加的提示是“在光标处插入签名/文本/日期”，然后直接发送。生逢其时！
+          </p>
+          <p class="item-metric">👁 43.4K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/dhh/status/2109962875393765458">https://twitter.com/dhh/status/2109962875393765458</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

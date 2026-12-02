@@ -1,0 +1,112 @@
+{
+  "report_date": "2026-10-01",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日 GitHub 热门集中在 AI 智能体运行时、多智能体协作与 Claude/AI 工作流工具链方向。",
+  "items": [
+    {
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell 是面向自主 AI 智能体的安全、私密运行时。",
+      "language": "Rust",
+      "stars_today": 1281,
+      "stars_total": 12602
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地的 ElevenLabs 替代品——支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声书制作。",
+      "language": "Python",
+      "stars_today": 3483,
+      "stars_total": 50401
+    },
+    {
+      "repo": "mvschwarz/openrig",
+      "url": "https://github.com/mvschwarz/openrig",
+      "description": "把 Claude Code 和 Codex 作为一个系统一起运行的多智能体 harness。",
+      "language": "TypeScript",
+      "stars_today": 624,
+      "stars_total": 3005
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI 智能体像房间里最懒的资深开发者那样思考——最好的代码是你从未写过的代码。",
+      "language": "JavaScript",
+      "stars_today": 743,
+      "stars_total": 149154
+    },
+    {
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。",
+      "language": "Python",
+      "stars_today": 431,
+      "stars_total": 127543
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "description": "真正能做事的人工智能，任何操作系统、任何平台，龙虾之道 🦞。",
+      "language": "TypeScript",
+      "stars_today": 136,
+      "stars_total": 390984
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "description": "精心整理的 Claude Skills、资源和工具清单，用于自定义 Claude AI 工作流。",
+      "language": "Python",
+      "stars_today": 123,
+      "stars_total": 76119
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 876,
+      "stars_total": 272981
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "写 HTML，渲染视频，为智能体而构建。",
+      "language": "TypeScript",
+      "stars_today": 349,
+      "stars_total": 54712
+    },
+    {
+      "repo": "byoungd/up",
+      "url": "https://github.com/byoungd/up",
+      "description": "可能让你受益匪浅的进阶指南 🎉——涵盖韩先凯的人生进阶指南、离谱的人生、AI 学习与 AI 指南、英语学习指南等。",
+      "language": "JavaScript",
+      "stars_today": 743,
+      "stars_total": 66382
+    },
+    {
+      "repo": "colbymchenry/codegraph",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "description": "预索引的代码知识图谱，随代码变更自动同步，支持 Claude Code、Codex、Gemini、Cursor、OpenCode、AntiGravity、Kiro、CoPilot 和 Hermes Agent——更少 token、更少工具调用、100% 本地。",
+      "language": "C",
+      "stars_today": 118,
+      "stars_total": 72584
+    },
+    {
+      "repo": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "25 MB 轻量级跨平台数据库客户端，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server、达梦等 100+ 数据库，内置 AI 助手和 MCP，提供桌面端、Docker 和 CLI。",
+      "language": "Rust",
+      "stars_today": 1138,
+      "stars_total": 23161
+    },
+    {
+      "repo": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "description": "📑 PageIndex：面向无向量、基于推理的 RAG 的文档索引。",
+      "language": "Python",
+      "stars_today": 1097,
+      "stars_total": 38110
+    }
+  ]
+}

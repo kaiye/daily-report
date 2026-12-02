@@ -1,0 +1,99 @@
+{
+  "source": "github_trending",
+  "collected_at": "2026-10-23T00:01:19.294Z",
+  "since": "daily",
+  "lang_filter": "all",
+  "count": 9,
+  "items": [
+    {
+      "rank": 1,
+      "repo": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars_total": 41140,
+      "forks": 8305,
+      "stars_today": 287
+    },
+    {
+      "rank": 2,
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "language": "Python",
+      "stars_total": 31570,
+      "forks": 3530,
+      "stars_today": 303
+    },
+    {
+      "rank": 3,
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars_total": 173427,
+      "forks": 9436,
+      "stars_today": 1948
+    },
+    {
+      "rank": 4,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_total": 39517,
+      "forks": 2459,
+      "stars_today": 2979
+    },
+    {
+      "rank": 5,
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "language": "Python",
+      "stars_total": 132921,
+      "forks": 12720,
+      "stars_today": 1408
+    },
+    {
+      "rank": 6,
+      "repo": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "language": "TypeScript",
+      "stars_total": 113472,
+      "forks": 16999,
+      "stars_today": 693
+    },
+    {
+      "rank": 7,
+      "repo": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "language": "Python",
+      "stars_total": 103727,
+      "forks": 10086,
+      "stars_today": 101
+    },
+    {
+      "rank": 8,
+      "repo": "luongnv89/claude-howto",
+      "url": "https://github.com/luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "language": "Python",
+      "stars_total": 43173,
+      "forks": 5386,
+      "stars_today": 177
+    },
+    {
+      "rank": 9,
+      "repo": "Meloong-Git/PCL",
+      "url": "https://github.com/Meloong-Git/PCL",
+      "description": "Minecraft 启动器 Plain Craft Launcher（PCL）。",
+      "language": "Visual Basic .NET",
+      "stars_total": 8682,
+      "forks": 1198,
+      "stars_today": 119
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "report_date": "2026-10-27",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今天的榜单几乎被 AI agent 周边生态占据，重点集中在 Claude Code、Codex 等编码 agent 的技能包、性能优化与安全扫描上。",
+  "items": [
+    {
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "面向 Claude Code、Cursor 和 Codex 的反 AI 味设计技能。",
+      "language": "CSS",
+      "stars_today": 2244,
+      "stars_total": 36256
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents：多智能体 LLM 金融交易框架。",
+      "language": "Python",
+      "stars_today": 1395,
+      "stars_total": 116064
+    },
+    {
+      "repo": "JetBrains/thinkrail",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "description": "在轻量级真实 IDE 中用 pi 进行 vibe coding，IDE 会围绕你的工作方式自我定制——The Vibe You Need。",
+      "language": "TypeScript",
+      "stars_today": 1173,
+      "stars_total": 2872
+    },
+    {
+      "repo": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "想到，就能做到。开源、开箱即用的 AI Agent。",
+      "language": "TypeScript",
+      "stars_today": 1296,
+      "stars_total": 6437
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "Agent harness 性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全与研究优先的开发能力。",
+      "language": "JavaScript",
+      "stars_today": 896,
+      "stars_total": 289819
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "让 AI harness 在设计上表现更好的设计语言。",
+      "language": "Rust",
+      "stars_today": 1506,
+      "stars_total": 89159
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "description": "AI agent 技能的安全扫描器，在安装前检出 Claude Code、Codex 和 MCP 技能中的漏洞、恶意模式、安全风险、提示注入、数据外泄与供应链风险。",
+      "language": "Python",
+      "stars_today": 214,
+      "stars_total": 22164
+    },
+    {
+      "repo": "nightly-labs/openbot",
+      "url": "https://github.com/nightly-labs/openbot",
+      "description": "本地优先的桌面工作区，用于常驻 AI 队友，可运行 Codex、Claude 和 Grok，并提供专属工作区、任务队列、文件共享、浏览器控制与 agent 间协作。",
+      "language": "TypeScript",
+      "stars_today": 176,
+      "stars_total": 1457
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "给你的 AI agent 一双看遍整个互联网的眼睛：一套 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，零 API 费用。",
+      "language": "Python",
+      "stars_today": 746,
+      "stars_total": 103546
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地的 ElevenLabs 替代方案，支持 646 种语言的语音克隆、音色设计、视频配音、听写、转录与有声书创作。",
+      "language": "Python",
+      "stars_today": 2297,
+      "stars_total": 89176
+    },
+    {
+      "repo": "gitroomhq/postiz-app",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "description": "📨 终极 agentic 社交媒体排程工具 🤖",
+      "language": "TypeScript",
+      "stars_today": 188,
+      "stars_total": 38428
+    },
+    {
+      "repo": "alchaincyf/huashu-design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "description": "Huashu Design 3.0：在 agent 里打一句话，拿回能交付的设计——网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图，适用于 Claude Code、Codex、Cursor 及任意 agent 的 HTML-native design skill。",
+      "language": "HTML",
+      "stars_today": 251,
+      "stars_total": 26723
+    },
+    {
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "一个 CLAUDE.md 文件，源自 Andrej Karpathy 对 LLM 编码陷阱的观察，用来改善 Claude Code 的行为。",
+      "language": "Unknown",
+      "stars_today": 638,
+      "stars_total": 224629
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-11-06",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热度集中在 AI agent 的技能与工具链上，涵盖 Claude Code 配置、agent 桌面与浏览器操作、以及各类 Skills 合集。",
+  "items": [
+    {
+      "repo": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology 是一个 Python 框架，用于在数据之上构建语义化、基于图的推理层，实现确定性查询生成、更好的上下文检索，让 LLM 与 agent 工作流更具可解释性。",
+      "language": "Python",
+      "stars_today": 2679,
+      "stars_total": 7266
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "为真正的工程师准备的 Skills，直接取自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 2071,
+      "stars_total": 315176
+    },
+    {
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "使用 Garry Tan 原版的 Claude Code 配置：23 个有主见的工具，分别担任 CEO、设计师、工程经理、发布经理、文档工程师和 QA。",
+      "language": "TypeScript",
+      "stars_today": 612,
+      "stars_total": 139927
+    },
+    {
+      "repo": "Usagi-org/ai-goofish-monitor",
+      "url": "https://github.com/Usagi-org/ai-goofish-monitor",
+      "description": "基于 Playwright 和 AI 实现的闲鱼多任务实时/定时监控与智能分析系统，配备功能完善的后台管理 UI，帮助用户从闲鱼海量商品中找到心仪产品。",
+      "language": "Python",
+      "stars_today": 240,
+      "stars_total": 17508
+    },
+    {
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "面向 AI agent 的 computer use CLI。",
+      "language": "Rust",
+      "stars_today": 2173,
+      "stars_total": 16800
+    },
+    {
+      "repo": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk 是 Git worktree 管理 CLI，专为并行 AI agent 工作流设计。",
+      "language": "Rust",
+      "stars_today": 546,
+      "stars_total": 11501
+    },
+    {
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "面向 Google 产品与技术的 Agent Skills。",
+      "language": "Python",
+      "stars_today": 211,
+      "stars_total": 22356
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "面向 AI agent 的浏览器自动化 CLI。",
+      "language": "Rust",
+      "stars_today": 150,
+      "stars_total": 45862
+    },
+    {
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "让任何 AI agent 都能产出可直接使用的图片、视频、音频和 3D：这些 skills 会挑选合适的模型、在消费前先报价，并通过 Scenario MCP 保持角色与品牌的一致性，还配有驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
+      "language": "Python",
+      "stars_today": 667,
+      "stars_total": 3040
+    },
+    {
+      "repo": "ConardLi/garden-skills",
+      "url": "https://github.com/ConardLi/garden-skills",
+      "description": "ConardLi 的开源 Skills 合集，涵盖网页设计、知识检索、图像生成等。",
+      "language": "JavaScript",
+      "stars_today": 175,
+      "stars_total": 14114
+    },
+    {
+      "repo": "microsoft/VibeVoice",
+      "url": "https://github.com/microsoft/VibeVoice",
+      "description": "开源前沿语音 AI。",
+      "language": "Python",
+      "stars_today": 223,
+      "stars_total": 55891
+    }
+  ]
+}

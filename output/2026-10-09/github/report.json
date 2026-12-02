@@ -1,0 +1,48 @@
+{
+  "report_date": "2026-10-09",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热点集中在面向 Claude Code 等智能体的开发工具与上下文管理，围绕代理技能和跨会话记忆展开。",
+  "items": [
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Factory Droid 和 Pi 的编辑级图表设计，包含 42 种图表类型，自包含 HTML + SVG，没有阴影，也没有 Mermaid 的粗糙感。",
+      "language": "HTML",
+      "stars_today": 1160,
+      "stars_total": 46293
+    },
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "用智能体反向工程一切，从应用行为一直到底层原生二进制文件。",
+      "language": "TypeScript",
+      "stars_today": 7738,
+      "stars_total": 25870
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1774,
+      "stars_total": 281042
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为各类智能体提供跨会话的持久上下文：捕获会话中的全部行为，用 AI 压缩，并把相关上下文注入未来会话，支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 670,
+      "stars_total": 98446
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "主要供知识工作者在 Claude Cowork 中使用的开源插件仓库。",
+      "language": "Python",
+      "stars_today": 392,
+      "stars_total": 27521
+    }
+  ]
+}

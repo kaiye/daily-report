@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-11-06T00:00:50.069Z",
+  "source_raw": "raw.json",
+  "source_count": 15,
+  "item_count": 14,
+  "language_breakdown": {
+    "Python": 6,
+    "Shell": 1,
+    "TypeScript": 1,
+    "Rust": 3,
+    "JavaScript": 1,
+    "Java": 1,
+    "C#": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "stars_today": 2679,
+      "stars_total": 7266,
+      "forks": 574
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 2071,
+      "stars_total": 315176,
+      "forks": 26392
+    },
+    {
+      "rank": 3,
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "language": "TypeScript",
+      "stars_today": 612,
+      "stars_total": 139927,
+      "forks": 20693
+    },
+    {
+      "rank": 4,
+      "repo": "Usagi-org/ai-goofish-monitor",
+      "url": "https://github.com/Usagi-org/ai-goofish-monitor",
+      "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
+      "language": "Python",
+      "stars_today": 240,
+      "stars_total": 17508,
+      "forks": 2941
+    },
+    {
+      "rank": 5,
+      "repo": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "language": "Python",
+      "stars_today": 1655,
+      "stars_total": 97937,
+      "forks": 10254
+    },
+    {
+      "rank": 6,
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "Computer use CLI for AI agents",
+      "language": "Rust",
+      "stars_today": 2173,
+      "stars_total": 16800,
+      "forks": 1184
+    },
+    {
+      "rank": 7,
+      "repo": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "language": "Rust",
+      "stars_today": 546,
+      "stars_total": 11501,
+      "forks": 437
+    },
+    {
+      "rank": 9,
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars_today": 211,
+      "stars_total": 22356,
+      "forks": 1891
+    },
+    {
+      "rank": 10,
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars_today": 150,
+      "stars_total": 45862,
+      "forks": 3147
+    },
+    {
+      "rank": 11,
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "stars_today": 667,
+      "stars_total": 3040,
+      "forks": 266
+    },
+    {
+      "rank": 12,
+      "repo": "ConardLi/garden-skills",
+      "url": "https://github.com/ConardLi/garden-skills",
+      "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+      "language": "JavaScript",
+      "stars_today": 175,
+      "stars_total": 14114,
+      "forks": 1647
+    },
+    {
+      "rank": 13,
+      "repo": "microsoft/VibeVoice",
+      "url": "https://github.com/microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "language": "Python",
+      "stars_today": 223,
+      "stars_total": 55891,
+      "forks": 6286
+    },
+    {
+      "rank": 14,
+      "repo": "floci-io/floci",
+      "url": "https://github.com/floci-io/floci",
+      "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+      "language": "Java",
+      "stars_today": 779,
+      "stars_total": 30383,
+      "forks": 3330
+    },
+    {
+      "rank": 15,
+      "repo": "JiaFeiMiao-K-Cat/DiscImageStudio",
+      "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
+      "description": "简体中文 | 繁體中文 | English | 日本語 | Türkçe | Español | Čeština\n\nDisc Image Studio 是一个多平台的光盘盘面图像生成与刻录工具，帮助您使用任何刻录光驱在任何 DVD / CD / 单层蓝光 光盘上刻蚀出肉眼可见的图像。",
+      "language": "C#",
+      "stars_today": 984,
+      "stars_total": 7252,
+      "forks": 260
+    }
+  ]
+}

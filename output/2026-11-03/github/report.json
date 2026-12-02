@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-11-03",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日上榜项目几乎都围绕 AI 智能体的编排、上下文记忆与模型本地部署展开。",
+  "items": [
+    {
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "面向 AI 智能体的 computer use CLI。",
+      "language": "Rust",
+      "stars_today": 2275,
+      "stars_total": 9569
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为每个智能体提供跨会话的持久上下文——记录智能体在会话中的一切，用 AI 压缩，再把相关上下文注入后续会话，兼容 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 1803,
+      "stars_total": 110722
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "description": "把 Claude Code 变成完整的游戏开发工作室——49 个 AI 智能体、72 项工作流技能，以及一套对应真实工作室层级的完整协作系统。",
+      "language": "Shell",
+      "stars_today": 1379,
+      "stars_total": 33524
+    },
+    {
+      "repo": "FlashML-org/FreeToken",
+      "url": "https://github.com/FlashML-org/FreeToken",
+      "description": "FreeToken 把数据中心级别的模型服务带到你的桌面，在本地快速、高效地运行超大模型。",
+      "language": "Python",
+      "stars_today": 653,
+      "stars_total": 16035
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "T3 Code 是一个“智能体控制台”，让你通过一流的移动端（iOS、Android）、Web 和 Electron 桌面应用来操控机器上的智能体，兼容 Claude Code、Codex、Cursor、Grok Build、OpenCode、Google Antigravity 等订阅服务。",
+      "language": "TypeScript",
+      "stars_today": 3229,
+      "stars_total": 41830
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos：理解金融市场语言的基础模型。",
+      "language": "Python",
+      "stars_today": 857,
+      "stars_total": 46005
+    },
+    {
+      "repo": "kornia/kornia",
+      "url": "https://github.com/kornia/kornia",
+      "description": "🐍 面向空间 AI 的几何计算机视觉库。",
+      "language": "Python",
+      "stars_today": 412,
+      "stars_total": 12122
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "在你已有的硬件上运行前沿 MoE 模型——纯 C、零依赖，专家权重从磁盘流式读取，引擎很小，模型很大。🐦",
+      "language": "C",
+      "stars_today": 675,
+      "stars_total": 46515
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 858,
+      "stars_total": 310206
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "大家都在用的开源应用，用来管理工作中的智能体。",
+      "language": "TypeScript",
+      "stars_today": 412,
+      "stars_total": 110377
+    },
+    {
+      "repo": "karpathy/nanochat",
+      "url": "https://github.com/karpathy/nanochat",
+      "description": "100 美元能买到的最好的 ChatGPT。",
+      "language": "Python",
+      "stars_today": 321,
+      "stars_total": 59874
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "免训练的语言模型修改：移除审查、抑制废话、减少谄媚等等。",
+      "language": "Python",
+      "stars_today": 420,
+      "stars_total": 38082
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-09-17",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日上榜项目集中反映 AI 智能体与 LLM 工具在编码、安全审计、语音、计算机视觉和知识管理等场景的加速落地。",
+  "items": [
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "快速、高效、经过阿里规模实战检验的混合架构代码审查工具：确定性流水线 + LLM Agent，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。",
+      "language": "Go",
+      "stars_today": 3231,
+      "stars_total": 31745
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "编码智能体技能，支持多阶段安全审计，并给出可独立验证的机器可读发现。",
+      "language": "JavaScript",
+      "stars_today": 927,
+      "stars_total": 7135
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "在你已有的硬件上运行前沿 MoE 模型——纯 C、零依赖，专家从磁盘流式加载；引擎极小，模型巨大。🐦",
+      "language": "C",
+      "stars_today": 1546,
+      "stars_total": 35014
+    },
+    {
+      "repo": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "description": "开源 AI 语音工作室：克隆、听写、创作。",
+      "language": "TypeScript",
+      "stars_today": 417,
+      "stars_total": 54363
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "面向知识工作者在 Claude Cowork 中使用的开源插件仓库。",
+      "language": "Python",
+      "stars_today": 110,
+      "stars_total": 24275
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code 是一款驻留在终端中的智能体编程工具，能理解你的代码库，并通过自然语言命令执行常规任务、解释复杂代码和处理 git 工作流，帮助你更快编码。",
+      "language": "TypeScript",
+      "stars_today": 165,
+      "stars_total": 145484
+    },
+    {
+      "repo": "roboflow/supervision",
+      "url": "https://github.com/roboflow/supervision",
+      "description": "我们为你编写可复用的计算机视觉工具。💜",
+      "language": "Python",
+      "stars_today": 260,
+      "stars_total": 50585
+    },
+    {
+      "repo": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "把你的编码智能体变成研究智能体。",
+      "language": "Rust",
+      "stars_today": 1017,
+      "stars_total": 4386
+    },
+    {
+      "repo": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "description": "Postgres 开发平台，为你提供专用 Postgres 数据库以构建 Web、移动和 AI 应用。",
+      "language": "TypeScript",
+      "stars_today": 120,
+      "stars_total": 109701
+    },
+    {
+      "repo": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "开源 LLM 知识平台：把原始文档变成可查询的 RAG、自主推理智能体和自维护 Wiki。",
+      "language": "Go",
+      "stars_today": 1197,
+      "stars_total": 25257
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red 是面向 Claude 技能系统策划的攻防安全技能库，每个技能都是结构化 SKILL.md 文件，为 Claude 注入针对特定攻击面的专家级方法论——从 SQLi 到 shellcode，从 EDR 规避到漏洞利用开发。",
+      "language": "Python",
+      "stars_today": 367,
+      "stars_total": 5758
+    }
+  ]
+}

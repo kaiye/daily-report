@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-10-25T00:00:55.428Z",
+  "source_raw": "raw.json",
+  "source_count": 10,
+  "item_count": 8,
+  "language_breakdown": {
+    "JavaScript": 1,
+    "Rust": 3,
+    "CSS": 1,
+    "Python": 2,
+    "TypeScript": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_today": 2264,
+      "stars_total": 44509,
+      "forks": 2767
+    },
+    {
+      "rank": 2,
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
+      "language": "Rust",
+      "stars_today": 896,
+      "stars_total": 19467,
+      "forks": 1930
+    },
+    {
+      "rank": 4,
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "stars_today": 455,
+      "stars_total": 32122,
+      "forks": 1647
+    },
+    {
+      "rank": 5,
+      "repo": "luongnv89/claude-howto",
+      "url": "https://github.com/luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "language": "Python",
+      "stars_today": 392,
+      "stars_total": 44547,
+      "forks": 5490
+    },
+    {
+      "rank": 6,
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design language that makes your AI harness better at design.",
+      "language": "Rust",
+      "stars_today": 619,
+      "stars_total": 86387,
+      "forks": 5153
+    },
+    {
+      "rank": 7,
+      "repo": "pollen-robotics/microduck",
+      "url": "https://github.com/pollen-robotics/microduck",
+      "description": "A Tiny biped duck robot 🦆",
+      "language": "Rust",
+      "stars_today": 319,
+      "stars_total": 10973,
+      "forks": 1405
+    },
+    {
+      "rank": 9,
+      "repo": "jbiaojerry/ebook-treasure-chest",
+      "url": "https://github.com/jbiaojerry/ebook-treasure-chest",
+      "description": "欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的需求。 该库涵盖了帆书app(原樊登读书)、微信读书、京东读书、喜马拉雅等读书app的大部分电子书。",
+      "language": "Python",
+      "stars_today": 227,
+      "stars_total": 22592,
+      "forks": 3189
+    },
+    {
+      "rank": 10,
+      "repo": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+      "language": "TypeScript",
+      "stars_today": 477,
+      "stars_total": 4085,
+      "forks": 584
+    }
+  ]
+}

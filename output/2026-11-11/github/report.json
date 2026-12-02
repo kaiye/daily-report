@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-11-11",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的核心方向是 AI 智能体，围绕 Agent Skills 的公开技能库、工程化技能集与上下文压缩方案集中上榜。",
+  "items": [
+    {
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "完全可定制、为智能体就绪而设计的开源设计系统。",
+      "language": "TypeScript",
+      "stars_today": 3108,
+      "stars_total": 22730
+    },
+    {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Agent Skills 的公开仓库。",
+      "language": "Python",
+      "stars_today": 1679,
+      "stars_total": 192284
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编程智能体的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 465,
+      "stars_total": 115135
+    },
+    {
+      "repo": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "description": "一组帮助开发者快速上手、基于 Claude API 构建可部署应用的项目。",
+      "language": "Python",
+      "stars_today": 531,
+      "stars_total": 20477
+    },
+    {
+      "repo": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "description": "Multi-Joint dynamics with Contact，通用物理仿真器。",
+      "language": "C++",
+      "stars_today": 456,
+      "stars_total": 17338
+    },
+    {
+      "repo": "homeassistant-ai/ha-mcp",
+      "url": "https://github.com/homeassistant-ai/ha-mcp",
+      "description": "借助 Claude、ChatGPT 及其他 AI 助手配置和自动化 Home Assistant。",
+      "language": "Python",
+      "stars_today": 790,
+      "stars_total": 6626
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "面向 AI 智能体的浏览器自动化 CLI。",
+      "language": "Rust",
+      "stars_today": 780,
+      "stars_total": 49185
+    },
+    {
+      "repo": "ranxianglei/billion-context",
+      "url": "https://github.com/ranxianglei/billion-context",
+      "description": "上下文压缩插件，兼顾月级长会话（数十亿 token）、小上下文窗口（100K 上下文足矣）与省 token（省 5 倍）。",
+      "language": "TypeScript",
+      "stars_today": 375,
+      "stars_total": 6294
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "写给真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1225,
+      "stars_total": 320880
+    }
+  ]
+}

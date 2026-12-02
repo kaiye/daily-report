@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-10-13",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期 GitHub 趋势集中在 AI 编程智能体与 LLM 工具链，涵盖上下文优化、AI 界面、图表生成与低显存推理等方向。",
+  "items": [
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "用智能体逆向工程任何东西，从应用行为一直深入到原生二进制文件。",
+      "language": "TypeScript",
+      "stars_today": 45327,
+      "stars_total": 155676
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "面向 AI 编程智能体的上下文窗口优化：沙箱化工具输出（减少 98%）、持久化会话记忆，并通过 MCP + hooks 在 17 个平台上执行路由。",
+      "language": "TypeScript",
+      "stars_today": 246,
+      "stars_total": 27269
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "用户友好的 AI 界面（支持 Ollama、OpenAI API 等）。",
+      "language": "Python",
+      "stars_today": 157,
+      "stars_total": 154967
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid 和 Pi 的编辑级图表设计，44 种图表类型，自包含 HTML + SVG，没有阴影，也没有 Mermaid 式的敷衍感。",
+      "language": "HTML",
+      "stars_today": 2081,
+      "stars_total": 52555
+    },
+    {
+      "repo": "lyogavin/airllm",
+      "url": "https://github.com/lyogavin/airllm",
+      "description": "AirLLM 以单块 4GB GPU 进行 2.8T LLM 推理。",
+      "language": "Jupyter Notebook",
+      "stars_today": 879,
+      "stars_total": 37503
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "在终端、应用、IDE 或手机上免费使用 Claude Code、Codex、VSCode、Pi 和 OpenCode（以及另外 6 种 harness）（13 亿+ 免费 token），现在还支持浏览器原生会话（多 harness + 多模型），类似 OpenClaw（支持语音且对 ToS 友好）。",
+      "language": "Python",
+      "stars_today": 626,
+      "stars_total": 59083
+    }
+  ]
+}

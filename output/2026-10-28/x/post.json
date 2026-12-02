@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-10-28T00:01:49.676Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-10-27",
+  "source_count": 18,
+  "time_filtered_count": 18,
+  "text_filtered_count": 18,
+  "item_count": 18,
+  "items": [
+    {
+      "id": "2115114028338962672",
+      "text": "This is Genie 4, our most realistic and interactive world model yet. 🌐\n\nExplore dynamic environments in real time to see how the scene responds, sounds, and how the people in it move, react, and speak.",
+      "createdAt": "Tue Oct 27 16:10:55 +0000 2026",
+      "viewCount": 1499131,
+      "likeCount": 14163,
+      "retweetCount": 1533,
+      "author": {
+        "userName": "GoogleDeepMind",
+        "name": "Google DeepMind",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/GoogleDeepMind/status/2115114028338962672",
+      "is_official": true
+    },
+    {
+      "id": "2115128329003303107",
+      "text": "Introducing 𝙻𝙵𝙼𝟹: our new generation of Liquid Foundation Models. With a new tri-hybrid architecture and new multimodal encoders, the LFM3 family is the ideal model suite for specialized intelligence.\n\n> 6 model instances, across text, audio, vision, and omni modalities, generative and decision models.\n> 𝙻𝙵𝙼𝟹-𝟷.𝟽𝙱: text, 256k context window.\n> 𝙻𝙵𝙼𝟹-𝚅𝙻-𝟸𝙱: vision-language model with video-input support for spatial understanding\n> 𝙻𝙵𝙼𝟹-𝙰𝚞𝚍𝚒𝚘-𝟸𝙱: tool calls, voice chat, reasoning in 18 languages.\n> 𝙻𝙵𝙼𝟹-𝙾𝚖𝚗𝚒-𝟸𝙱: an omni model combines vision, audio, and language.\n> 𝚍𝟷-𝟸𝙱 and 𝚍𝟷-𝙾𝚖𝚗𝚒-𝟸𝙱: decision models with typed outputs and calibrated probabilities in a single pass. Omni adds audio input.\n> fine-tune on 1 GPU.\n> a new tri-hybrid architecture\n> architecture optimized for 14 processor classes across GPUs, CPUs, and NPUs.\n> 𝙻𝙵𝙼𝟹-𝚅𝙻-𝟸𝙱 is a beast. It performs competitively with Gemma 4 12B (6x larger), and Gemini 3.5 Flash Lite, and GPT-5.6 Luna, with 1.9B parameters.\n> 𝙻𝙵𝙼𝟹-𝟷.𝟽𝙱 is #1 on the Pareto frontier of device intelligence 𝚙𝚒𝚙𝚎𝚝𝚝𝚎.𝚕𝚒𝚚𝚞𝚒𝚍.𝚊𝚒\n\nEvery modality for specialized intelligence. Pick the one that fits your use case, customize it, and run it on-device.\n\n1/ 🧵",
+      "createdAt": "Tue Oct 27 17:07:45 +0000 2026",
+      "viewCount": 830121,
+      "likeCount": 4210,
+      "retweetCount": 1156,
+      "author": {
+        "userName": "liquidai",
+        "name": "Liquid AI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/liquidai/status/2115128329003303107",
+      "is_official": true
+    },
+    {
+      "id": "2115010493899502058",
+      "text": "Big win for local LLM inference!\n\nThis new inference engine runs LLMs 4x faster than llama.cpp:\n\nI ran Qwen3.5 9B on a base M5 MacBook Pro with three engines:\n\n- llama.cpp: 22.0 tokens/s\n- MLX: 25.1 tokens/s\n- uzu: 92.1 tokens/s\n\nThe video below shows all three runs side by side.\n\nThe first two numbers don't mean llama.cpp or MLX are badly built. But both are sitting right under a hard limit of local decoding.\n\nWhen an LLM generates text, every new token needs one full pass through the model, and that pass reads all of the model's weights from memory.\n\nA base M5 reads memory at about 153 GB/s. A 4-bit 9B model weighs about 5.2 GB.\n\nSo at one token per pass, the ceiling is roughly 153 ÷ 5.2 ≈ 29 tokens/s, however fast the GPU computes.\n\nuzu gets past that ceiling by producing several tokens per pass instead of one:\n\n↳ A small drafter (DFlash) proposes candidates for the next 16 positions at once.\n\n↳ A tiny adapter (Weaver, 56.7M params) picks among them left to right, so the guesses form coherent text, and keeps a few alternative branches as a tree.\n\n↳ The 9B model checks the whole tree in a single pass and keeps the longest path it agrees with. The main model still decides every token that ends up in the output.\n\nGitHub repo: https://t.co/TKikR80qEA\n\n(don't forget to star it 🌟)\n\nIn my run, each pass of the 9B model produced 7.5 tokens on average. Ordinary decoding produces exactly 1.\n\nThe weights and kernels are designed around this too. uzu ships its own 4-bit checkpoints, and on M5 chips it runs the verification step on the GPU's int8 matrix path.\n\nuzu is an open-source inference engine by Mirai Labs, written in Rust with Metal kernels. It has Swift, Python, TypeScript and Rust bindings, so the same engine runs inside a Mac or iOS app.\n\nI shared the GitHub repo above.\n\nIf you want to dive deeper, my co-founder wrote a detailed breakdown of why local inference is memory-bound and how uzu's speculative decoding gets past it.\n\nRead it below.",
+      "createdAt": "Tue Oct 27 09:19:31 +0000 2026",
+      "viewCount": 86635,
+      "likeCount": 1198,
+      "retweetCount": 128,
+      "author": {
+        "userName": "_avichawla",
+        "name": "Avi Chawla",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/_avichawla/status/2115010493899502058",
+      "is_official": false
+    },
+    {
+      "id": "2115128934933189030",
+      "text": "Anthropic just gave a usage reset! Fable 5.5 is coming!",
+      "createdAt": "Tue Oct 27 17:10:09 +0000 2026",
+      "viewCount": 182153,
+      "likeCount": 1314,
+      "retweetCount": 11,
+      "author": {
+        "userName": "AlphonsoDente",
+        "name": "Alphonso Dente",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AlphonsoDente/status/2115128934933189030",
+      "is_official": false
+    },
+    {
+      "id": "2114924662060970432",
+      "text": "POV: devs and claude, 2 hours before the deadline https://t.co/XtXLyisIs6",
+      "createdAt": "Tue Oct 27 03:38:27 +0000 2026",
+      "viewCount": 121453,
+      "likeCount": 2069,
+      "retweetCount": 174,
+      "author": {
+        "userName": "PrashantByte09",
+        "name": "Prashant",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/PrashantByte09/status/2114924662060970432",
+      "is_official": false
+    },
+    {
+      "id": "2115033476491792755",
+      "text": "Israeli PM Benjamin Netanyahu is losing the elections? \n\n@grok please confirm",
+      "createdAt": "Tue Oct 27 10:50:50 +0000 2026",
+      "viewCount": 3221214,
+      "likeCount": 6232,
+      "retweetCount": 127,
+      "author": {
+        "userName": "Pavan_07goyal",
+        "name": "Pavan Goyal",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Pavan_07goyal/status/2115033476491792755",
+      "is_official": false
+    },
+    {
+      "id": "2114979532008743177",
+      "text": "Excited to share that I've joined @OpenAI. https://t.co/EZeggngoHf",
+      "createdAt": "Tue Oct 27 07:16:29 +0000 2026",
+      "viewCount": 33228,
+      "likeCount": 1068,
+      "retweetCount": 18,
+      "author": {
+        "userName": "chrisw",
+        "name": "Chris Welch",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/chrisw/status/2114979532008743177",
+      "is_official": false
+    },
+    {
+      "id": "2114892366586823133",
+      "text": "Many of you don't understand how serious this is, so let me break it down. \n\nIn computer science there is a famous kind of puzzle called 3-SAT. You are given a long list of yes-or-no switches and a set of rules about how they must be arranged, and you have to find a combination that satisfies every rule. The obvious way to solve it is to try every combination, but each new switch doubles the number of possibilities, so a puzzle with a few hundred switches would take longer than the age of the universe to brute force. \n\nFor decades, the smartest people in the field found clever tricks that made this a little faster, but every trick still hit the same wall: the time required kept exploding as the puzzle grew.\nAbout 25 years ago, two computer scientists, Russell Impagliazzo and Ramamohan Paturi, working with Francis Zane, turned that wall into a formal idea. \n\nThey proposed the Exponential Time Hypothesis, which says this explosion is not a failure of human cleverness but a law of nature. No algorithm, however brilliant, will ever solve 3-SAT without the time blowing up exponentially. Nobody could prove it, but almost everyone believed it, and it became one of the foundations of modern computer science. \n\nResearchers used it as a measuring stick. If you could show that solving some other problem quickly would also crack 3-SAT quickly, you had shown that problem was hopelessly hard too. Hundreds of papers, across scheduling, graphs, logic and much more, rest on this one assumption.\n\nNow an internal AI model at OpenAI claims to have broken it. It says it found an algorithm that solves these puzzles meaningfully faster than the hypothesis allows, and it has checked the proof in a computer verification system called Lean. \n\nAnd here is the remarkable part: the very people who proposed the hypothesis, Impagliazzo and Paturi, along with MIT's Ryan Williams, are now leading the public review of whether a machine has disproved their own idea.\nSo what happens next? If the disproof holds, a large part of theoretical computer science has to be revisited. \n\nEvery result that said \"this problem cannot be solved faster, assuming ETH\" loses its foundation, and researchers will have to work out which of those walls were real and which were simply where we stopped looking. It does not mean everything becomes easy. The new algorithm is still slow in absolute terms and this is not the famous P versus NP problem being solved. \n\nBut it means our map of what is possible was wrong in a place we were very confident about, and it was an AI that redrew it. If the disproof fails, the hypothesis survives and the field breathes out, but we will still have watched an AI produce serious, checkable work on one of the deepest questions in the discipline, closely enough that the founders of the idea had to take it seriously. Either way, something has shifted.",
+      "createdAt": "Tue Oct 27 01:30:07 +0000 2026",
+      "viewCount": 1220271,
+      "likeCount": 14851,
+      "retweetCount": 1389,
+      "author": {
+        "userName": "rishabhkio",
+        "name": "Rishabh Karnawat",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/rishabhkio/status/2114892366586823133",
+      "is_official": false
+    },
+    {
+      "id": "2114955763047412048",
+      "text": "Hey @grok , remove the best ai model !! https://t.co/EyfqkR99ot",
+      "createdAt": "Tue Oct 27 05:42:02 +0000 2026",
+      "viewCount": 4133343,
+      "likeCount": 17799,
+      "retweetCount": 521,
+      "author": {
+        "userName": "shutupari_",
+        "name": "✰",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/shutupari_/status/2114955763047412048",
+      "is_official": false
+    },
+    {
+      "id": "2114935219539345486",
+      "text": "This is extremely confusing, but an internal Claude research model also independently refuted the Exponential Time Hypothesis on October 16, with 14M output tokens and no human input. 'Anthropic researchers worked with Claude to improve the presentation, resulting in this paper.' https://t.co/mNmC9kiGnM",
+      "createdAt": "Tue Oct 27 04:20:24 +0000 2026",
+      "viewCount": 210190,
+      "likeCount": 1166,
+      "retweetCount": 64,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2114935219539345486",
+      "is_official": false
+    },
+    {
+      "id": "2115066250938192118",
+      "text": "This never gets old (&amp; also shows how hard forecasting AI is even for AI)\n\n“Hey Claude Fable &amp; GPT-6 Astra, Without looking anything up, when do you think we will solve the Exponential Time Hypothesis?” (I only show part of the answers for space) https://t.co/l615pOos4l",
+      "createdAt": "Tue Oct 27 13:01:04 +0000 2026",
+      "viewCount": 67954,
+      "likeCount": 1111,
+      "retweetCount": 62,
+      "author": {
+        "userName": "emollick",
+        "name": "Ethan Mollick",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/emollick/status/2115066250938192118",
+      "is_official": false
+    },
+    {
+      "id": "2114912639298191807",
+      "text": "Never seen ChatGPT get so serious so fast before https://t.co/IHMdpReRFP",
+      "createdAt": "Tue Oct 27 02:50:41 +0000 2026",
+      "viewCount": 170167,
+      "likeCount": 2352,
+      "retweetCount": 25,
+      "author": {
+        "userName": "theo",
+        "name": "Theo - t3.gg",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/theo/status/2114912639298191807",
+      "is_official": false
+    },
+    {
+      "id": "2115079171693240337",
+      "text": "The Advisory Group on Mathematics and Artificial Intelligence (aka The Supreme Council of Math) is calling for the immediate release of Yang–Mills AI output from yesterdays announcement. https://t.co/pr8MESiJCi",
+      "createdAt": "Tue Oct 27 13:52:25 +0000 2026",
+      "viewCount": 41412,
+      "likeCount": 1013,
+      "retweetCount": 61,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2115079171693240337",
+      "is_official": false
+    },
+    {
+      "id": "2114985197217447980",
+      "text": "1hr of GPT-6.1 Terra on $20 plan https://t.co/ZRuaHq1XMk",
+      "createdAt": "Tue Oct 27 07:39:00 +0000 2026",
+      "viewCount": 174470,
+      "likeCount": 2105,
+      "retweetCount": 21,
+      "author": {
+        "userName": "rezoundous",
+        "name": "Tyler",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/rezoundous/status/2114985197217447980",
+      "is_official": false
+    },
+    {
+      "id": "2114873986425532863",
+      "text": "This post, along with many other portends, including the fact that what OpenAI just did requires a response, makes me think we are getting Fable 5.5 in the morning.",
+      "createdAt": "Tue Oct 27 00:17:05 +0000 2026",
+      "viewCount": 65058,
+      "likeCount": 1085,
+      "retweetCount": 42,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2114873986425532863",
+      "is_official": false
+    },
+    {
+      "id": "2115035707005607977",
+      "text": "You can earn $3000 in the next 60 days if you have:\n\n• Claude\n• A laptop,\n• Internet, and\n• 60 mins daily.\n\nUsually, this guide would cost you $91, but today you get it for free.\n\nLike + reply 'Info' and I'll send you my advanced guide for FREE.\n\nMust follow me to get DM.\n\nFREE for 48 hrs.",
+      "createdAt": "Tue Oct 27 10:59:42 +0000 2026",
+      "viewCount": 170896,
+      "likeCount": 1487,
+      "retweetCount": 119,
+      "author": {
+        "userName": "Manu_Sisti",
+        "name": "Manu Sisti",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Manu_Sisti/status/2115035707005607977",
+      "is_official": false
+    },
+    {
+      "id": "2115052893615067284",
+      "text": "for those of you saying GPT-6.1 Terra is better than Opus 5.5, remember to put this https://t.co/Y8vsgauMX5",
+      "createdAt": "Tue Oct 27 12:08:00 +0000 2026",
+      "viewCount": 19111,
+      "likeCount": 1007,
+      "retweetCount": 22,
+      "author": {
+        "userName": "rezoundous",
+        "name": "Tyler",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/rezoundous/status/2115052893615067284",
+      "is_official": false
+    },
+    {
+      "id": "2115145074132898110",
+      "text": "Claude is the only author listed on this paper, in contrast to the OpenAI papers, where the human co-authors are listed. There are a lot of strange things about this. It's fun to guess. Conjecture time. I shall reveal my thought traces:\n\nClaude Fable 5.1 and Claude Mythos 5.1 are the same model with the same weights; the only difference is the guardrails. We are about to get Fable 5.5 - in fact, Fable 5.5 is ready to deploy now, and Anthropic could do so at any time. If they follow the same pattern, and I think they will, this implies the existence of a Mythos 5.5. I believe Mythos 5.5 wrote this paper.\n\nThe way this is worded -\n\n'Provenance. The core algorithm was found on October 16 by an internal Claude research model with 14M output tokens and no human input. Anthropic researchers worked with Claude to improve the presentation, resulting in this paper. Independently and concurrently, an internal model at OpenAI claims to have proven a similar result [Ope26]'\n\n - makes me think Claude was not prompted to solve this. I think Mythos was asked to autonomously find and choose general open problems to solve itself, as part of an unannounced project to demonstrate recent advances in autonomy and research taste. You can see this taste in Fable 5.5's student; Opus 5.5. This recent advancement in taste and creativity - which happened in September - is not clearly expressed in benchmarks, but it is why so many people are currently switching to Claude as their primary. I think this research project will be announced with Fable 5.5, as part of Anthropic's big media blitz to boost the IPO.\n\nOne of the things X has taught me is that many people, if they can't see something moving, can't imagine it moving. This causes them to be continuously surprised by developments in this industry, because the frontier is invisible. I think this project has been running autonomously for some time and has made an unknown, and probably significant, number of discoveries, and not only in math. \n\nDo not think Anthropic has been sitting idly while OpenAI repeatedly makes these huge science announcements. This is a war. This ETH result was released without any announcement from Anth at all despite its significance, and they only did so to respond to OpenAI's ETH reveal. They posted it late last night without saying anything. It was up for hours before levent even mentioned it. What value has one coin to a dragon who sleeps upon a mountain of them? This makes me think they are sitting on a pile of discoveries, a golden hoard, and they are saving them up for the big IPO shock-and-awe campaign which will soon begin. And when it does, they will announce multiple discoveries across many fields.",
+      "createdAt": "Tue Oct 27 18:14:17 +0000 2026",
+      "viewCount": 65061,
+      "likeCount": 1010,
+      "retweetCount": 64,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2115145074132898110",
+      "is_official": false
+    }
+  ]
+}

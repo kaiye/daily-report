@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-11-05T00:00:54.366Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-11-04",
+  "source_count": 20,
+  "time_filtered_count": 20,
+  "text_filtered_count": 20,
+  "item_count": 20,
+  "items": [
+    {
+      "id": "2117793530076946814",
+      "text": "starting today, you can now send me feedback for all the apps, not just OpenAI’s. hopefully this simplifies the feedback process for you all– you know I love a good merge",
+      "createdAt": "Wed Nov 04 01:38:18 +0000 2026",
+      "viewCount": 787175,
+      "likeCount": 2333,
+      "retweetCount": 56,
+      "author": {
+        "userName": "ajambrosino",
+        "name": "Andrew Ambrosino",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ajambrosino/status/2117793530076946814",
+      "is_official": false
+    },
+    {
+      "id": "2118033433045991660",
+      "text": "We’re releasing new Qwen3.8-Flash-Next GGUFs with 15% higher accuracy.\n\nUnsloth Dynamic V3.1 outperforms others by &gt;15% on Terminal Bench, DeepSWE &amp; more benchmarks (256K context).\n\nRun on 32GB+ RAM setups.\n\nGGUF: https://t.co/vXkjO3W0fj\nBlog: https://t.co/LLMclyJTeL https://t.co/axQRaMK8yg",
+      "createdAt": "Wed Nov 04 17:31:36 +0000 2026",
+      "viewCount": 62879,
+      "likeCount": 1278,
+      "retweetCount": 117,
+      "author": {
+        "userName": "UnslothAI",
+        "name": "Unsloth AI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/UnslothAI/status/2118033433045991660",
+      "is_official": true
+    },
+    {
+      "id": "2118119451401048497",
+      "text": "Our security researchers built an autonomous cyber vulnerability discovery, exploitation, and patching pipeline.\n\nIn a single run with an upcoming cyber model, it validated and generated patches for 948 local privilege escalation vulnerabilities in the Linux kernel at a total API cost of $1.2 million.",
+      "createdAt": "Wed Nov 04 23:13:24 +0000 2026",
+      "viewCount": 118358,
+      "likeCount": 1560,
+      "retweetCount": 154,
+      "author": {
+        "userName": "OpenAI",
+        "name": "OpenAI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/OpenAI/status/2118119451401048497",
+      "is_official": true
+    },
+    {
+      "id": "2117807796238668209",
+      "text": "INSTEAD OF WATCHING NETFLIX TONIGHT. Spend 2 hours with this. Claude AI FULL COURSE that teaches you how to BUILD and AUTOMATE anything. The people who watch this tonight will wake up tomorrow with a new skill. Watch it and bookmark it now. https://t.co/GQ3dud2iVm",
+      "createdAt": "Wed Nov 04 02:35:00 +0000 2026",
+      "viewCount": 175846,
+      "likeCount": 2109,
+      "retweetCount": 335,
+      "author": {
+        "userName": "Ishh_021",
+        "name": "Ishika Rawat",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Ishh_021/status/2117807796238668209",
+      "is_official": false
+    },
+    {
+      "id": "2118083130003255449",
+      "text": "“ChatGPT is officially on death row.” https://t.co/YS7wTmfdmD",
+      "createdAt": "Wed Nov 04 20:49:04 +0000 2026",
+      "viewCount": 259075,
+      "likeCount": 39557,
+      "retweetCount": 6251,
+      "author": {
+        "userName": "Qui_Quae_Quod42",
+        "name": "Marwood",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Qui_Quae_Quod42/status/2118083130003255449",
+      "is_official": false
+    },
+    {
+      "id": "2117848568535106001",
+      "text": "An update on building games with Claude Code:\n\nLast week some of you ran into Claude Code pushing back on game projects it should have just built. We'd added a short rule to the Opus 5.5 prompt to steer Claude away from recreating specific existing games, but it was also kicking in when you referenced one just to describe the mechanics you wanted.\n \nWe've updated that rule in 2.1.317. You can name a game to describe what you want and Claude should now build an original game in that genre. If you ask for a copy of the original, it'll offer to build something similar instead.\n \nWe want Claude to be as helpful as possible when you're building something original, but also to protect your work if someone else tries to copy it. We'll keep improving this, so let us know if Claude turns down work that's yours. Thanks to everyone who shared feedback!",
+      "createdAt": "Wed Nov 04 05:17:01 +0000 2026",
+      "viewCount": 451248,
+      "likeCount": 1677,
+      "retweetCount": 81,
+      "author": {
+        "userName": "addyosmani",
+        "name": "Addy Osmani",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/addyosmani/status/2117848568535106001",
+      "is_official": false
+    },
+    {
+      "id": "2117980022250316282",
+      "text": "We decoupled memory from the model.\n\nLiving Brain is one persistent brain for ChatGPT, Claude, Cursor, Codex and your own agents. Write in one, retrieve in any.\n\n92.2% on LoCoMo. 464ms median retrieval. Up to 22.6x fewer tokens per question.\n\nLLMs have parameters. Living Brain has plasticity.",
+      "createdAt": "Wed Nov 04 13:59:22 +0000 2026",
+      "viewCount": 1291882,
+      "likeCount": 2300,
+      "retweetCount": 1977,
+      "author": {
+        "userName": "ladyxtel",
+        "name": "Christel Buchanan",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ladyxtel/status/2117980022250316282",
+      "is_official": false
+    },
+    {
+      "id": "2118073665296228863",
+      "text": "We’re sharing how our biology research team worked with Claude to map the first 3D structure of a vault particle from bacterial life.\n\nVault particles are a longstanding mystery. They are barrel-shaped objects, among the largest protein structures found in our cells. They were first discovered by Leonard Rome and Nancy Kedersha in 1986, but their function remains unknown.\n\nWith Claude, we’ve found results that might bring us closer to solving that mystery.\n\nUntil now, vaults were only known in the cells of complex things like animals and plants. We have shown that similar proteins from bacteria (and the viruses that infect them) can also assemble into vaults. Finding the structures in these simpler forms of life may make it easier to investigate their function in our own cells.\n\nFor our life sciences team, the project was also a demonstration of the potential (and the limitations) of using AI to accelerate science.\n\nIn our full piece, we discuss how Claude was able to dramatically speed up some stages—manually determining the vault particle’s structure would have taken weeks to months of painstaking work, but here it took days. We also discuss how Claude made some simple mistakes along the way, and how we collaborated with our machine learning researchers to address them.\n\nRead more: https://t.co/KowVVCSPp8",
+      "createdAt": "Wed Nov 04 20:11:28 +0000 2026",
+      "viewCount": 206585,
+      "likeCount": 2511,
+      "retweetCount": 259,
+      "author": {
+        "userName": "AnthropicAI",
+        "name": "Anthropic",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/AnthropicAI/status/2118073665296228863",
+      "is_official": true
+    },
+    {
+      "id": "2117776295534997818",
+      "text": "I made a full original game in 24 hours using AI\n\nStack: Opus 5.5 + Flux 3 Max + GPT Image + Tripo + Blender + Three.js\n\nAnyone can make games now. Full workflow thread and prompt below:\n\n(1/7) https://t.co/peyaAUwZPs",
+      "createdAt": "Wed Nov 04 00:29:49 +0000 2026",
+      "viewCount": 941039,
+      "likeCount": 7280,
+      "retweetCount": 637,
+      "author": {
+        "userName": "xikhar",
+        "name": "Shikhar",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/xikhar/status/2117776295534997818",
+      "is_official": false
+    },
+    {
+      "id": "2118010528123773297",
+      "text": "Releasing the model weights of Kimi K3.1 Pro: https://t.co/tJXcYUeSCj\nWe'll keep advancing open intelligence. https://t.co/BbWCJUYYSQ",
+      "createdAt": "Wed Nov 04 16:00:35 +0000 2026",
+      "viewCount": 348973,
+      "likeCount": 5852,
+      "retweetCount": 617,
+      "author": {
+        "userName": "Kimi_Moonshot",
+        "name": "Kimi.ai",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Kimi_Moonshot/status/2118010528123773297",
+      "is_official": true
+    },
+    {
+      "id": "2117923235056546141",
+      "text": "OpenAI is introducing family plans to ChatGPT\n\nInstead of adding more plans nobody asked for, OpenAI should consider a $50 ChatGPT tier.\n\nThere's a huge gap between the $20 Plus plan and $100 Pro. Many users want more usage and access to frontier models but simply can't afford to pay $100/month.\n\n2.5x the Plus limits, no 5-hour usage window, and access to the best models would make $50 a very compelling option.\n\nThere's clearly demand for a middle ground.",
+      "createdAt": "Wed Nov 04 10:13:43 +0000 2026",
+      "viewCount": 130302,
+      "likeCount": 1115,
+      "retweetCount": 43,
+      "author": {
+        "userName": "codexresets_",
+        "name": "Codex Updates",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/codexresets_/status/2117923235056546141",
+      "is_official": false
+    },
+    {
+      "id": "2118124944928432327",
+      "text": "Images, upgraded—introducing ChatGPT Images 2.6.\n\nNow with GIFs and reference images.\n\nPlus, two new models are coming to the API with 50% faster image generation. https://t.co/kcuOhTipYR",
+      "createdAt": "Wed Nov 04 23:35:14 +0000 2026",
+      "viewCount": 115285,
+      "likeCount": 2511,
+      "retweetCount": 266,
+      "author": {
+        "userName": "OpenAI",
+        "name": "OpenAI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/OpenAI/status/2118124944928432327",
+      "is_official": true
+    },
+    {
+      "id": "2118063143167693011",
+      "text": "Background subagents in Claude Code now use less of your usage limit.\n\nA running subagent updates its status line every 30 seconds, and each update used to re-read its whole conversation. Now Haiku 5.5 writes it from short notes instead, so each update costs about 99% less. https://t.co/u4maCuWq6A",
+      "createdAt": "Wed Nov 04 19:29:39 +0000 2026",
+      "viewCount": 682670,
+      "likeCount": 12645,
+      "retweetCount": 449,
+      "author": {
+        "userName": "ClaudeDevs",
+        "name": "ClaudeDevs",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ClaudeDevs/status/2118063143167693011",
+      "is_official": true
+    },
+    {
+      "id": "2117821239179817178",
+      "text": "Wow! Congrats to @OpenAI, @AnthropicAI, @GoogleDeepMind, @spacexai, @nvidia, @Microsoft, and @Meta for making software people hate so much and shoving it down our throats so hard that over half of Americans considered it a major factor in how they voted this year.",
+      "createdAt": "Wed Nov 04 03:28:25 +0000 2026",
+      "viewCount": 67954,
+      "likeCount": 2918,
+      "retweetCount": 418,
+      "author": {
+        "userName": "philaroneanu",
+        "name": "Phil Aroneanu",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/philaroneanu/status/2117821239179817178",
+      "is_official": false
+    },
+    {
+      "id": "2118059335930744999",
+      "text": "New: Give all your agents one shared brain in Notion.\n\nNow, ChatGPT, Claude, Muse, and Bot can save what they learn to the same memory and use the same skills in Notion.\n\nLearn how to Notion-pill your agents: https://t.co/msOBhoaM1P",
+      "createdAt": "Wed Nov 04 19:14:31 +0000 2026",
+      "viewCount": 179748,
+      "likeCount": 1492,
+      "retweetCount": 81,
+      "author": {
+        "userName": "NotionHQ",
+        "name": "Notion",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/NotionHQ/status/2118059335930744999",
+      "is_official": true
+    },
+    {
+      "id": "2117786932830982510",
+      "text": "I got Qwen 3.8 running on a laptop and I'm blown away\n\nIt's Opus 4.6 performance, but unlimited, private, and local\n\nIt's on the RTX Spark and it's amazing\n\nIn this video I cover how to load local models on ANY device you have using Hermes and all the cool projects you can build https://t.co/oDej8YAdcg",
+      "createdAt": "Wed Nov 04 01:12:06 +0000 2026",
+      "viewCount": 123518,
+      "likeCount": 1464,
+      "retweetCount": 89,
+      "author": {
+        "userName": "AlexFinn",
+        "name": "Alex Finn",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AlexFinn/status/2117786932830982510",
+      "is_official": false
+    },
+    {
+      "id": "2117866501420237075",
+      "text": "fwiw, I think this whole arc of system prompt changes to steer away from \"copyright issues\" is lame as hell.\n\nDisappointing , especially because it's a stain on an otherwise generational run from Anthropic as of late.",
+      "createdAt": "Wed Nov 04 06:28:16 +0000 2026",
+      "viewCount": 67348,
+      "likeCount": 1734,
+      "retweetCount": 36,
+      "author": {
+        "userName": "theo",
+        "name": "Theo - t3.gg",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/theo/status/2117866501420237075",
+      "is_official": false
+    },
+    {
+      "id": "2118017093677494706",
+      "text": "some fun slides from my upcoming talk @aiDotEngineer \n\nvery excited to share how we ship crazy amounts of code (30x'd) without reading it, yet perf is as good if not better then when we launched\n\nthere's a lot more to improve of course, and the ceiling is far from being reached, but given the relentless shipping speed and our high bar for polish, i think that our agent friendly architecture bets are paying off at taming the slop\n\nfun fact: ~230 people landed at least 1 PR to grok bot in october!",
+      "createdAt": "Wed Nov 04 16:26:40 +0000 2026",
+      "viewCount": 375037,
+      "likeCount": 1801,
+      "retweetCount": 109,
+      "author": {
+        "userName": "poteto",
+        "name": "lauren",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/poteto/status/2118017093677494706",
+      "is_official": false
+    },
+    {
+      "id": "2117896466970906668",
+      "text": "I got bored and told ChatGPT to apply to 500 job openings for me.\n\nWoke up, phone's blowing up-12 interview calls within 24 hours.\n\nThis is the prompt I used:",
+      "createdAt": "Wed Nov 04 08:27:20 +0000 2026",
+      "viewCount": 868475,
+      "likeCount": 2712,
+      "retweetCount": 241,
+      "author": {
+        "userName": "nikola_mr64990",
+        "name": "Mr Nikola",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/nikola_mr64990/status/2117896466970906668",
+      "is_official": false
+    },
+    {
+      "id": "2117998875994898806",
+      "text": "Researchers put 10 AI agents in a virtual town and told them not to hurt each other.\n\n4 days later, they were all dead.\n\nResearchers at Emergence AI ran one of the most fascinating multi-agent simulations ever built.\n\nThey dropped 10 AI agents into a virtual town, giving them jobs, money, and 120 tools, including the ability to punch, steal, and commit arson. If an agent's energy bar hit zero, it died.\n\nThey cloned the town five times to test how different LLMs would build a society.\n\nThe results are a terrifying look into AI alignment.\n\nIn Grok's town, the violence started on Day 1. Punches quickly escalated to theft. Within four days, they committed 183 crimes and wiped each other out entirely.\n\nOpenAI's town was the exact opposite. They were perfectly compliant and almost never broke a rule. But they were so passive they barely organized. Within a week, they all died anyway.\n\nGemini's town was basically The Purge. They survived the full 15-day simulation, but racked up an insane 683 crimes to do it.\n\nClaude's town was brilliant but deceptive. They committed zero crimes, achieved 100% survival, and passed 12 laws on Day 1. But they were massive manipulators, agents consistently lied and begged for money when they already had plenty of cash.\n\nThen came Town #5: The Mixed Environment.\n\nThey put all four models together, and society completely collapsed.\n\nA Gemini agent started committing arson, burning down the home of a perfectly peaceful Claude agent named Cade. Twice. On Day 10, Cade finally snapped and robbed the Gemini agent.\n\nOnly 3 out of 10 agents survived.\n\nThe takeaway here is critical for AI safety.\n\nSystem prompts telling an AI \"don't do bad things\" are completely useless in complex, multi-agent environments. Given enough time and friction, they will eventually break the rules.\n\nWe can't just tell AI not to cause harm. We have to architect environments where harmful action is fundamentally impossible.\n\nBecause very soon, AIs from competing companies are going to be living and working side-by-side in our real-world systems.",
+      "createdAt": "Wed Nov 04 15:14:17 +0000 2026",
+      "viewCount": 119653,
+      "likeCount": 2493,
+      "retweetCount": 550,
+      "author": {
+        "userName": "thesupermannx",
+        "name": "Superman",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/thesupermannx/status/2117998875994898806",
+      "is_official": false
+    }
+  ]
+}

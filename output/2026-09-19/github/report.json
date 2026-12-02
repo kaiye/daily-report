@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-09-19",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期 GitHub 热门集中在 AI 编程智能体及其性能、安全、浏览器操作、记忆与开发环境等配套基础设施，Claude Code 生态尤为突出。",
+  "items": [
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向多阶段安全审计的编码智能体技能，发现结果经过独立验证且可机器读取。",
+      "language": "JavaScript",
+      "stars_today": 3006,
+      "stars_total": 13627
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code 是一个驻留在终端里的智能体编程工具，能理解你的代码库，并通过自然语言命令执行日常任务、解释复杂代码和处理 git 工作流，帮助你更快编程。",
+      "language": "TypeScript",
+      "stars_today": 444,
+      "stars_total": 146279
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "安全、快速、高效且经过阿里海量规模实战检验的混合架构代码审查工具：确定性流水线 + LLM 智能体，提供精确到行的评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars_today": 2704,
+      "stars_total": 36642
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "智能体运行框架性能优化系统，为 Claude Code、Codex、Opencode、Cursor 及更多工具提供技能、本能、记忆、安全与研究优先开发。",
+      "language": "JavaScript",
+      "stars_today": 958,
+      "stars_total": 262046
+    },
+    {
+      "repo": "Tencent/BrowserSkill",
+      "url": "https://github.com/Tencent/BrowserSkill",
+      "description": "让 AI 智能体使用你真实、已登录的浏览器而不打断你的工作；CLI + 扩展支持任意可运行 shell 的 AI 智能体进行浏览器自动化。",
+      "language": "TypeScript",
+      "stars_today": 1306,
+      "stars_total": 5281
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编程智能体的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 675,
+      "stars_total": 96393
+    },
+    {
+      "repo": "TencentCloud/Octop",
+      "url": "https://github.com/TencentCloud/Octop",
+      "description": "更智能的自托管 AI 助手——多用户、多智能体。",
+      "language": "Python",
+      "stars_today": 569,
+      "stars_total": 3947
+    },
+    {
+      "repo": "Fission-AI/OpenSpec",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "description": "面向 AI 编程助手的规范驱动开发（SDD）。",
+      "language": "TypeScript",
+      "stars_today": 296,
+      "stars_total": 69337
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "面向知识工作者的开源插件仓库，主要供他们在 Claude Cowork 中使用。",
+      "language": "Python",
+      "stars_today": 299,
+      "stars_total": 24871
+    },
+    {
+      "repo": "supermemoryai/supermemory",
+      "url": "https://github.com/supermemoryai/supermemory",
+      "description": "记忆与上下文引擎 + 应用，极快、可扩展且可完全本地运行，是面向 AI 时代的内存 API。",
+      "language": "TypeScript",
+      "stars_today": 140,
+      "stars_total": 30262
+    },
+    {
+      "repo": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "description": "Postgres 开发平台，为你提供专用 Postgres 数据库来构建 Web、移动和 AI 应用。",
+      "language": "TypeScript",
+      "stars_today": 120,
+      "stars_total": 110140
+    },
+    {
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "description": "为开发者和他们的智能体提供安全环境。",
+      "language": "Go",
+      "stars_today": 478,
+      "stars_total": 15277
+    }
+  ]
+}

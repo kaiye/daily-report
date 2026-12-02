@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-10-10",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热门集中在 AI 编码代理与智能体工作流，围绕代码审查、技能插件和图表生成等开发场景展开。",
+  "items": [
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "借助智能体逆向分析任何东西，从应用行为一直到原生二进制文件。",
+      "language": "TypeScript",
+      "stars_today": 14927,
+      "stars_total": 45375
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接取自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1687,
+      "stars_total": 282647
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Factory Droid 和 Pi 的编辑级图表设计，包含 42 种图表类型，自包含 HTML + SVG，没有阴影，也没有 Mermaid 的粗制滥造。",
+      "language": "HTML",
+      "stars_today": 1739,
+      "stars_total": 47837
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "安全、快速、高效，并经过阿里巴巴规模实战检验的混合架构代码审查工具：确定性流水线 + LLM Agent，支持精确到行的评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。",
+      "language": "Go",
+      "stars_today": 326,
+      "stars_total": 45183
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "开源插件仓库，主要面向知识工作者在 Claude Cowork 中使用。",
+      "language": "Python",
+      "stars_today": 709,
+      "stars_total": 28238
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编码代理的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 436,
+      "stars_total": 103971
+    },
+    {
+      "repo": "Robbyant/lingbot-map",
+      "url": "https://github.com/Robbyant/lingbot-map",
+      "description": "[ECCV 2026 最佳论文奖候选] LingBot-Map：用于流式 3D 重建的几何上下文 Transformer。",
+      "language": "Python",
+      "stars_today": 110,
+      "stars_total": 17688
+    }
+  ]
+}

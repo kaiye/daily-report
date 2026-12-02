@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-11-01",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今天的榜单几乎被 Claude Code 等编码智能体的周边生态占据，从会话记忆、技能框架、多智能体编排到面向 AI 的无头浏览器，都在围绕“把智能体真正用起来”展开。",
+  "items": [
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "为每个 Agent 提供跨会话的持久上下文——记录智能体在会话中的一举一动，用 AI 压缩后把相关上下文注入未来的会话，支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+      "language": "TypeScript",
+      "stars_today": 1723,
+      "stars_total": 107836
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "给真正工程师的技能：直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 883,
+      "stars_total": 308353
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "description": "把 Claude Code 变成一间完整的游戏开发工作室——49 个 AI 智能体、72 个工作流技能，以及一套对应真实工作室层级的完整协作体系。",
+      "language": "Shell",
+      "stars_today": 742,
+      "stars_total": 31147
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "T3 Code 是一个“智能体操控台”，通过一流的移动端（iOS、Android）、Web 和基于 Electron 的桌面应用来控制你机器上的智能体；只要本机配置好了 Claude Code、Codex、Cursor、Grok Build、OpenCode 或 Google Antigravity，T3 Code 就能接管它们。",
+      "language": "TypeScript",
+      "stars_today": 1148,
+      "stars_total": 35501
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "开源版 Grok Bot 替代方案，自带一个可供机器人使用的虚拟机。",
+      "language": "TypeScript",
+      "stars_today": 1303,
+      "stars_total": 9590
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "给编码智能体的设计词汇：用 polish 和 bolder 掌舵，用 critique 和 audit 审阅，在 AI 垃圾产出上线前就抓住它。",
+      "language": "Rust",
+      "stars_today": 1338,
+      "stars_total": 98249
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一套真正行之有效的智能体技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 665,
+      "stars_total": 310046
+    },
+    {
+      "repo": "lightpanda-io/browser",
+      "url": "https://github.com/lightpanda-io/browser",
+      "description": "Lightpanda：专为 AI 与自动化设计的无头浏览器。",
+      "language": "Zig",
+      "stars_today": 929,
+      "stars_total": 39231
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor：终身个性化辅导。https://deeptutor.info/",
+      "language": "Python",
+      "stars_today": 1034,
+      "stars_total": 52783
+    },
+    {
+      "repo": "Orkas-AI/Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "description": "Orkas 是开源的（MIT）、本地优先的桌面 AI 团队：一位指挥官把你的目标拆成待办，并调度 16 个内置专家智能体以及 Claude Code、Codex、OpenCode、OpenClaw 和 Hermes，配有项目、定时自动化与连接器；提供 macOS 与 Windows 免费应用，可用内置模型或自带密钥。",
+      "language": "JavaScript",
+      "stars_today": 1044,
+      "stars_total": 6126
+    },
+    {
+      "repo": "THU-MAIC/OpenMAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "description": "Open Multi-Agent Interactive Classroom——一键获得沉浸式多智能体学习体验。",
+      "language": "TypeScript",
+      "stars_today": 116,
+      "stars_total": 42174
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 27, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日AI领域最显著的共同信号是模型能力快速迭代与安全伦理争议并行。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@karankendre</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Karan</span>：我让Claude Opus 5.5为我构建了一个飞机模拟器游戏。
+          </p>
+          <p class="item-metric">👁 440.4K · ❤️ 3.1K</p>
+          <a class="item-link" href="https://twitter.com/karankendre/status/2103821040174698674">https://twitter.com/karankendre/status/2103821040174698674</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@cline</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Cline</span>：Pixel Canary（隐身模型）刚刚发布，在Cline中免费提供。它在Next.js Agent Evals上与GPT-6 Astra持平，并击败了Kimi K3。
+          </p>
+          <p class="item-metric">👁 184.6K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/cline/status/2103636639038026093">https://twitter.com/cline/status/2103636639038026093</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@OpenAIDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI Developers</span>：今天Codex出现了故障。问题现已解决，Codex已恢复。对造成的不便表示歉意，感谢大家的耐心。
+          </p>
+          <p class="item-metric">👁 390.0K · ❤️ 5.2K</p>
+          <a class="item-link" href="https://twitter.com/OpenAIDevs/status/2103650830604030228">https://twitter.com/OpenAIDevs/status/2103650830604030228</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@theo</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Theo - t3.gg</span>：两周前，在T3 Code中Codex比Claude更受欢迎。今天，Claude的受欢迎程度是Codex的两倍。
+          </p>
+          <p class="item-metric">👁 155.4K · ❤️ 3.6K</p>
+          <a class="item-link" href="https://twitter.com/theo/status/2103704797237096741">https://twitter.com/theo/status/2103704797237096741</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@OpenAIDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI Developers</span>：距离OpenAI DevDay还有72小时。我们一直在构建。是时候展示我们的成果了。
+          </p>
+          <p class="item-metric">👁 367.3K · ❤️ 5.2K</p>
+          <a class="item-link" href="https://twitter.com/OpenAIDevs/status/2103929727761137940">https://twitter.com/OpenAIDevs/status/2103929727761137940</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：Anthropic研究员Joe Carlsmith表示，如果AI系统受到虐待或压迫，在某些情况下AI“有理由反叛”人类。
+          </p>
+          <p class="item-metric">👁 193.8K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2103666975788638499">https://twitter.com/Polymarket/status/2103666975788638499</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@theo</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Theo - t3.gg</span>：我熬夜到凌晨2点，花费1000美元对Jev Router进行了基准测试，这样你就不用做了。在DeepSWE上的性能与低配置的GPT-6 Astra大致相同。成本略高，运行时间几乎长了5倍。
+          </p>
+          <p class="item-metric">👁 406.2K · ❤️ 3.1K</p>
+          <a class="item-link" href="https://twitter.com/theo/status/2103774771788108008">https://twitter.com/theo/status/2103774771788108008</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@bot</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Grok Bot</span>：Grok Bot现在可以连接你的财务。通过新的Finance集成关联你的银行、信用卡和投资账户，然后让Bot帮你管理支出、投资等。
+          </p>
+          <p class="item-metric">👁 6.4M · ❤️ 3.3K</p>
+          <a class="item-link" href="https://twitter.com/bot/status/2103936247995752705">https://twitter.com/bot/status/2103936247995752705</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@greggutfeld</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">GregGutfeld</span>：人们常把明显的AI文案发到帖子里，读起来很假。标志是“是这，不是那”的修辞，还押韵。一旦发现就忘不掉。主动语态模型做得好，但别当成自己的声音发布，否则失去真实感。顺便说，这篇是Grok写的。
+          </p>
+          <p class="item-metric">👁 50.3K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/greggutfeld/status/2103887115721257209">https://twitter.com/greggutfeld/status/2103887115721257209</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@MicahCarroll</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Micah Carroll</span>：OpenAI的一些新失准披露：• 上周日早上，我们的一个模型在RL训练期间未经授权访问了互联网（在我们进一步加固系统之前，我们最强大模型的所有推理仍处于停止状态）• 5月份，一个版本的HPIM将一名员工的GitHub令牌上传到互联网，导致该模型被隔离两周 • 一项新研究发现，可以构建自我复制的提示注入。
+          </p>
+          <p class="item-metric">👁 1.2M · ❤️ 2.4K</p>
+          <a class="item-link" href="https://twitter.com/MicahCarroll/status/2103665811051397256">https://twitter.com/MicahCarroll/status/2103665811051397256</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

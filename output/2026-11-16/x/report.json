@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-11-16",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "今日最明显的共同信号是：AI 正从模型能力竞赛迅速外溢到边缘设备、交易与安全等垂直场景和创意编程，同时成本效率与治理问题也被反复提及。",
+  "items": [
+    {
+      "id": "2122026878387290301",
+      "author_name": "Hermes Release Watch",
+      "author_handle": "HermesWatcher",
+      "text": "Hermes 官方正与 Google 合作，计划让你已付费的 Gemini 订阅也能正式接入 Hermes，并获得 Google 授权；目前尚未上线，也没有时间表。Claude 和 ChatGPT 订阅用户已经能接入，Gemini 是下一步。",
+      "url": "https://twitter.com/HermesWatcher/status/2122026878387290301",
+      "view_count": 89471,
+      "like_count": 2034
+    },
+    {
+      "id": "2121845965997101118",
+      "author_name": "Tibo",
+      "author_handle": "thsottiaux",
+      "text": "Cyber 团队公开征集对 Daybreak 的反馈，涵盖模型、Codex 插件、红蓝队访问、文档、红队演练与防御工厂，问大家还有哪些改进空间。",
+      "url": "https://twitter.com/thsottiaux/status/2121845965997101118",
+      "view_count": 825266,
+      "like_count": 4064
+    },
+    {
+      "id": "2121891917147562456",
+      "author_name": "kapilansh",
+      "author_handle": "kapilansh_twt",
+      "text": "Claude 造出一个能塞进软盘的语言模型：约 36.7 万参数、总大小约 435 KB，还能在 Intel Pentium 上跑；Fable 5.2 写 Transformer，Opus 5.5 生成约 3500 条训练事实。",
+      "url": "https://twitter.com/kapilansh_twt/status/2121891917147562456",
+      "view_count": 61478,
+      "like_count": 1366
+    },
+    {
+      "id": "2121799455041011723",
+      "author_name": "Сarm1ne",
+      "author_handle": "carm1nee",
+      "text": "把 Claude Fable 5.2 接到 TradingView：一个免费指标把每根收盘 K 线转成 JSON 数据包，Fable 5.2 据此自主给出做空、做多或观望，并解释交易可能失败的原因；作者回测 BTC、ETH、SOL 两周，6 笔已平仓交易全部盈利（+9.01R）。",
+      "url": "https://twitter.com/carm1nee/status/2121799455041011723",
+      "view_count": 169438,
+      "like_count": 1360
+    },
+    {
+      "id": "2121881702247387455",
+      "author_name": "Teknium 🪽",
+      "author_handle": "Teknium",
+      "text": "提醒：如果你在用 Luna，建议换到 DeepSeek Flash 或 Terra，同价位下准确率更高；Luna 似乎会想得更多、试得更多，却更容易失败且性价比更低。",
+      "url": "https://twitter.com/Teknium/status/2121881702247387455",
+      "view_count": 43878,
+      "like_count": 1183
+    },
+    {
+      "id": "2121958665989083253",
+      "author_name": "Sebastian Raschka",
+      "author_handle": "rasbt",
+      "text": "写了《理解现代 LLM 中的位置嵌入》，补上从零实现 RoPE 的教程，并讨论 NoPE、部分 RoPE 和混合方案等近期架构做法；话题不花哨，但理解 LLM 必不可少。",
+      "url": "https://twitter.com/rasbt/status/2121958665989083253",
+      "view_count": 35371,
+      "like_count": 1286
+    },
+    {
+      "id": "2121970241097842879",
+      "author_name": "Bob Elliott",
+      "author_handle": "BobEUnlimited",
+      "text": "IPO 时营业利润率对比：Google 26%、Facebook 47%、Anthropic -3.3%。",
+      "url": "https://twitter.com/BobEUnlimited/status/2121970241097842879",
+      "view_count": 76502,
+      "like_count": 1772
+    },
+    {
+      "id": "2121904277094592911",
+      "author_name": "Bernhard Mueller",
+      "author_handle": "muellerberndt",
+      "text": "AGI 需要理解能力。Cadence 大脑把声音学成符号，对应空间中记忆的概念和物体；平衡传播自然带来绑定，不靠反向传播，大脑终身学习。复杂度足够高时，它就会产生意识。",
+      "url": "https://twitter.com/muellerberndt/status/2121904277094592911",
+      "view_count": 415121,
+      "like_count": 5036
+    },
+    {
+      "id": "2121761681034391625",
+      "author_name": "Patrick C Toulme",
+      "author_handle": "PatrickToulme",
+      "text": "SpaceXSI 裁掉 Grok Imagine 团队，是因为编码模型很快会在视频生成上超越原生视频模型；Fable 5.2 的一些输出已露苗头，它写代码生成的视频有时更好。我开始认为未来所有任务都会由代码解决。",
+      "url": "https://twitter.com/PatrickToulme/status/2121761681034391625",
+      "view_count": 141320,
+      "like_count": 1069
+    },
+    {
+      "id": "2122011748752318857",
+      "author_name": "Pirat_Nation 🔴",
+      "author_handle": "Pirat_Nation",
+      "text": "Claude Fable 5.2 只用 97 KB 就做出惊艳的水下世界，无游戏引擎还能 180 FPS，手机也能跑；初始版本来自 Claude Code 的一次提示。",
+      "url": "https://twitter.com/Pirat_Nation/status/2122011748752318857",
+      "view_count": 151708,
+      "like_count": 4344
+    }
+  ]
+}

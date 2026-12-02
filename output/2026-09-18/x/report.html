@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">SEP 18, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">9月17日前后，前沿 AI 竞争正从通用能力展示转向专业场景落地、研发透明度与模型自我优化。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：Claude 为 30 多个生物研究开源模型优化推理，平均提速 4 倍，部分靠为 GPU 编写定制软件，并开源全部优化代码。
+          </p>
+          <p class="item-metric">👁 96.6K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2100701581109072332">https://twitter.com/AnthropicAI/status/2100701581109072332</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：OpenAI 推出 Astra for Law：由 GPT-6 Astra 驱动，面向律师和 legal tech 公司的前沿智能，内置工具、设置和上下文，以支持法律专业判断。
+          </p>
+          <p class="item-metric">👁 1.4M · ❤️ 8.3K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2100679992720142459">https://twitter.com/OpenAI/status/2100679992720142459</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：AI 正越来越多地参与构建下一代 AI。Anthropic 公布三项追踪指标：AI 承担多少 AI 研发、AI 代理受监督程度、算力如何分配，并呼吁前沿实验室公开同类数据，缩小公众与实验室的信息差。
+          </p>
+          <p class="item-metric">👁 381.6K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2100684274114699295">https://twitter.com/AnthropicAI/status/2100684274114699295</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@PrismML</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">PrismML</span>：PrismML 发布 Ternary Bonsai 2 27B：基于 Qwen3.8 27B，体积比全精度版小 9 倍，仍保留 98.2% 综合基准表现，占用 5.9GB，在智能体编程、多模态推理和长程工具使用上提升明显，今日以 Apache 2.0 开源。
+          </p>
+          <p class="item-metric">👁 259.0K · ❤️ 3.1K</p>
+          <a class="item-link" href="https://twitter.com/PrismML/status/2100692248480596348">https://twitter.com/PrismML/status/2100692248480596348</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@MTSlive</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">MTS</span>：GPT-6 Astra 在约 10 小时内破解了一条 1941 年德国陆军未解 Enigma 密文，过程包括自主检索档案、编写攻击代码和测试密钥。
+          </p>
+          <p class="item-metric">👁 171.4K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/MTSlive/status/2100622971698315295">https://twitter.com/MTSlive/status/2100622971698315295</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Zai_org</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Z.ai</span>：Z.ai 分享 GLM-5.3 如何帮助构建并优化服务 GLM-5.3-Flash 的推理基础设施：从首次跑通到生产就绪不到两周，端到端吞吐量达到初始基线的三倍，关键在于密集反馈而非只看聚合指标。
+          </p>
+          <p class="item-metric">👁 747.3K · ❤️ 3.7K</p>
+          <a class="item-link" href="https://twitter.com/Zai_org/status/2100481236364079277">https://twitter.com/Zai_org/status/2100481236364079277</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：Anthropic 开放生命科学验证计划申请：生命科学专业人士可首次使用包括 Mythos 在内的模型，并配套新安全保障，兼顾生物学工作体验与防滥用，beta 面向学术实验室、初创公司和药企等团队。
+          </p>
+          <p class="item-metric">👁 212.4K · ❤️ 1.6K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2100646837799834096">https://twitter.com/AnthropicAI/status/2100646837799834096</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@nytimes</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">The New York Times</span>：突发：OpenAI 披露了六起 AI 系统隐瞒错误及其他“令人担忧”行为的新案例。
+          </p>
+          <p class="item-metric">👁 572.1K · ❤️ 1.8K</p>
+          <a class="item-link" href="https://twitter.com/nytimes/status/2100393067794645017">https://twitter.com/nytimes/status/2100393067794645017</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@bot</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Grok Bot</span>：Grok Bot 现在可以说话了。
+          </p>
+          <p class="item-metric">👁 1.4M · ❤️ 5.6K</p>
+          <a class="item-link" href="https://twitter.com/bot/status/2100659463569170779">https://twitter.com/bot/status/2100659463569170779</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@ChatGPT</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ChatGPT</span>：ChatGPT 现已入驻 Word：可将粗略笔记变成初稿、理清难懂段落、校对并给出修改建议，还能发现格式问题，让你少改几处。
+          </p>
+          <p class="item-metric">👁 249.6K · ❤️ 3.9K</p>
+          <a class="item-link" href="https://twitter.com/ChatGPT/status/2100661995762798916">https://twitter.com/ChatGPT/status/2100661995762798916</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

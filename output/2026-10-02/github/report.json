@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-10-02",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的核心趋势是 AI agent 运行时、技能框架与编码辅助工具集中涌现。",
+  "items": [
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI agent 像房间里最懒的资深开发者一样思考：最好的代码是你从未写过的代码。",
+      "language": "JavaScript",
+      "stars_today": 1194,
+      "stars_total": 150473
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能集，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 883,
+      "stars_total": 273878
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "description": "OpenShell 是面向自主 AI agent 的安全、私密运行时。",
+      "language": "Rust",
+      "stars_today": 2456,
+      "stars_total": 13996
+    },
+    {
+      "repo": "mvschwarz/openrig",
+      "url": "https://github.com/mvschwarz/openrig",
+      "description": "用 Claude Code、Codex 和 Pi 构建你自己的 agent 网络：带有角色、共享上下文和归属工作的持久团队。",
+      "language": "TypeScript",
+      "stars_today": 642,
+      "stars_total": 3704
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 150,
+      "stars_total": 9318
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "一套真正有效的 agent 技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 455,
+      "stars_total": 293956
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "面向 AI 编码 agent 的上下文窗口优化：通过 MCP + hooks 沙箱化工具输出（减少 98%）、持久化会话记忆，并在 17 个平台上强制执行路由。",
+      "language": "TypeScript",
+      "stars_today": 362,
+      "stars_total": 24774
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "写 HTML，渲染视频，为 agent 而生。",
+      "language": "TypeScript",
+      "stars_today": 627,
+      "stars_total": 55329
+    },
+    {
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent 工具包：统一 LLM API、agent 循环、TUI、编码 agent CLI。",
+      "language": "TypeScript",
+      "stars_today": 298,
+      "stars_total": 111198
+    },
+    {
+      "repo": "tile-ai/tilelang",
+      "url": "https://github.com/tile-ai/tilelang",
+      "description": "旨在简化高性能 GPU/CPU/加速器内核开发的领域特定语言。",
+      "language": "Python",
+      "stars_today": 163,
+      "stars_total": 8094
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "让你的 AI harness 更擅长设计的设计语言。",
+      "language": "JavaScript",
+      "stars_today": 495,
+      "stars_total": 73655
+    },
+    {
+      "repo": "Friedrich-M/UniMate",
+      "url": "https://github.com/Friedrich-M/UniMate",
+      "description": "[SIGGRAPH Asia 2026] UniMate：一个统一模型，驱动多样骨架动画。",
+      "language": "Python",
+      "stars_today": 217,
+      "stars_total": 1066
+    }
+  ]
+}

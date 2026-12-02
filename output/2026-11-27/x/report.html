@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 27, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">AI 竞争正从单一模型能力转向“前沿模型能力加更低成本、更开放的推理与部署基础设施”的组合落地。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：OpenAI 研究员 Ven Chandrasekaran 提出一套新的量子引力理论，称其由 GPT-6 Astra 协助开发。
+          </p>
+          <p class="item-metric">👁 276.5K · ❤️ 3.8K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2125987271950151765">https://twitter.com/Polymarket/status/2125987271950151765</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@gdb</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Greg Brockman</span>：Greg Brockman 表示，私有推理进入测试阶段：在模型处理提示和响应时，采用机密计算并施加严格控制。
+          </p>
+          <p class="item-metric">👁 157.6K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/gdb/status/2125824585027272727">https://twitter.com/gdb/status/2125824585027272727</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：OpenAI 承认 GPT-6.2 发布时出现“计费错误”，修正后用户达到用量上限的速度最多会快 40%。
+          </p>
+          <p class="item-metric">👁 80.0K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2125953429789127156">https://twitter.com/Polymarket/status/2125953429789127156</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@TencentAI_News</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Tencent AI</span>：腾讯 AI 开源稀疏模型投机解码器 DFly2，称在 64K 上下文下可将 DeepSeek-V4.1-Flash 吞吐提升最高 81%、Hy4 flash 代理任务最高快 4.2 倍，且不增加额外 KV 内存。
+          </p>
+          <p class="item-metric">👁 89.3K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/TencentAI_News/status/2125968859450802415">https://twitter.com/TencentAI_News/status/2125968859450802415</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Alibaba_Qwen</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Qwen</span>：Qwen-Audio-3.1 上线多语言增强，重点覆盖中文方言：ASR 支持 59 种语言和 8 种方言，TTS 支持 65 种语言和 6 种方言，实时能力支持 53 种语言和 6 种方言。
+          </p>
+          <p class="item-metric">👁 121.1K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/Alibaba_Qwen/status/2125798914490249411">https://twitter.com/Alibaba_Qwen/status/2125798914490249411</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@aravind</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Aravind</span>：Aravind 介绍 Perplexity 团队推出 Time Machine API：可设定搜索结果的硬性截止日期，避免模型利用“后见之明”进行预测，并称这解释了此前模型预测可能存在的作弊问题。
+          </p>
+          <p class="item-metric">👁 74.5K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/aravind/status/2125988764212445389">https://twitter.com/aravind/status/2125988764212445389</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@openscale_so</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenScale</span>：OpenScale 称 DeepSeek V4.1 Flash 是当前最便宜的选择：每百万 token 输入 0.06 美元、输出 0.24 美元、缓存命中 0.003 美元。
+          </p>
+          <p class="item-metric">👁 6.4K · ❤️ 4</p>
+          <a class="item-link" href="https://twitter.com/openscale_so/status/2125963598128361550">https://twitter.com/openscale_so/status/2125963598128361550</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@AISafetyMemes</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">AI Notkilleveryoneism Memes ⏸️</span>：AISafetyMemes 分享 Claude 生成的“AI 未来与智能爆炸”演示，称只给了一个鼓励放开想象的提示词，成品却异常精美，并附上视频版。
+          </p>
+          <p class="item-metric">👁 100.0K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/AISafetyMemes/status/2125841838636687433">https://twitter.com/AISafetyMemes/status/2125841838636687433</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@dylan522p</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Dylan Patel</span>：Dylan Patel 认为 Astra 6.2 在材料科学、硬件设计、RSI、芯片设计、金融和法律等领域强得惊人，但相对领先模型在软件工程上明显偏弱，这也解释了推特上为何对它评价不佳。
+          </p>
+          <p class="item-metric">👁 73.9K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/dylan522p/status/2125791910543360088">https://twitter.com/dylan522p/status/2125791910543360088</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@superalesha</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Alexey Fateev</span>：Alexey Fateev 指出，付费 Gemini/Google AI 订阅的用户可在 Colab 用上 96GB RTX PRO 6000 Blackwell；他用一个脚本约 10 分钟启动 GLM-5.3-Flash Uncensored（321B），提供本地 API，并给出不同量化档的吞吐与成本测算。
+          </p>
+          <p class="item-metric">👁 132.6K · ❤️ 2.4K</p>
+          <a class="item-link" href="https://twitter.com/superalesha/status/2126011712692224264">https://twitter.com/superalesha/status/2126011712692224264</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

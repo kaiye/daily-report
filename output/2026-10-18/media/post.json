@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-10-18T00:01:03.443Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 18,
+  "items": [
+    {
+      "source": "机器之心",
+      "title": "Tibo的Codex翻盘记：接手不到一年就吞掉了ChatGPT",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651063453&idx=2&sn=47364ac1026540b67b675fa686d100a0",
+      "published_at": "2026-10-17T04:41:00.000Z",
+      "summary": "原创关注AI的 2026-10-17 12:41 北京\n\n从一次失败的发布到「吞掉」ChatGPT：Codex 是怎么炼成的\n\n编辑｜Panda\n\n前两天，科技媒体 Every 的联合创始人兼 CEO Dan Shipper 发布了一篇长篇深度报道《 How Co dex Ha ppened 》，完整还原了 OpenAI 编程智能体 Codex 在过去一年多里从低谷走向翻盘的全过程。\n\n上下滑动查看\n\n为了这篇稿件，Shipper 用数月时间采访了六位 Codex 核心参与者：\n\n- OpenAI 总裁兼联合创始人 Greg Brockman\n- Codex 负责人 Thibault Sott",
+      "priority_score": 328,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Replit makes OpenAI its default over Anthropic, CEO says",
+      "url": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
+      "published_at": "2026-10-17T18:48:08.000Z",
+      "summary": "Over the weekend, Masad clarified that OpenAI would replace Anthropic as its default model provider. Claude will still be available to customers on the platform.",
+      "priority_score": 322,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Websites are closing their doors to AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+      "published_at": "2026-10-17T13:00:00.000Z",
+      "summary": "Autonomous agents are the hottest thing in AI. OpenAI, Meta, Google, Instinct, and others promise their agents can scour the internet on your behalf, doing anything from booking a dinner reservation and cleaning out your inbox to buying new shoes. But what happens when the rest of the internet won't",
+      "priority_score": 222,
+      "matched_keywords": [
+        "OpenAI",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "给多模态大模型选「眼睛」，两个简单改进让评测相关性接近翻倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651063453&idx=3&sn=6a2fa8d5b0af63412b2da5c4e4c222be",
+      "published_at": "2026-10-17T04:41:00.000Z",
+      "summary": "机器之心 2026-10-17 12:41 北京\n\n如何在完整训练 MLLM 之前，为目标 LLM 选择合适的视觉编码器？\n\n视觉编码器是多模态大模型（MLLM）的核心组件之一。即使使用相同的大语言模型（LLM），不同的视觉编码器也可能带来显著不同的下游表现。要找到最合适的视觉编码器，最直接的方法是将候选编码器逐一接入 LLM，完成跨模态对齐训练后进行评测，但这一过程需要大量计算资源。因此，如何在完整训练之前准确预测视觉编码器的下游表现，成为一个重要的研究问题。\n\n现有评测方法主要分为两类：单模态方法主要关注视觉编码器自身的能力，例如图像分类表现；跨模态方法则进一步考虑目标 LLM，通过衡量视",
+      "priority_score": 128,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic says its workforce has become less junior and is spending more time in meetings",
+      "url": "https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings/",
+      "published_at": "2026-10-17T20:21:19.000Z",
+      "summary": "The composition of Anthropic’s workforce and the type of work getting done have changed significantly in the past year.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "刚刚，4个Gemini死了605次，竟自己组队打穿《我的世界》！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652735434&idx=2&sn=55dfa1099296f2cdfaffc3f7975a33bf",
+      "published_at": "2026-10-17T04:22:00.000Z",
+      "summary": "ASI启示录 2026-10-17 12:22 北京\n\nAI自己组队打游戏，这回真的打通关了！\n\n### **新智元报道**\n\nAI自己组队打游戏，这回真的打通关了！\n\n就在刚刚，Google DeepMind正式官宣：4个Gemini 4 Argon智能体被扔进一个全新的沙盒《我的世界》生存世界，从零开局、地图全随机， **27小时干掉了末影龙** 。\n\n最让人感到震惊的，不是通关本身，而是 全程没有任何人给它们分过工！\n\n谁砍树、谁挖矿、谁去下界找烈焰棒、谁负责定位末地传送门，全都没人安排。4个AI在游戏聊天框里自己商量，自己记笔记，自己拆活，自己调Bug。\n\n连手柄都没碰过，靠的是一行行",
+      "priority_score": 100,
+      "matched_keywords": [
+        "DeepMind"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "谢赛宁昔日实习生创业，接手复活Sora，进军好莱坞",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247934160&idx=2&sn=907f7864e3e151d1d0d7b19cac800c76",
+      "published_at": "2026-10-17T04:00:00.000Z",
+      "summary": "关注前沿科技 2026-10-17 12:00 北京\n\nSora死不了了？\n\n##### henry 发自 凹非寺 量子位 | 公众号 QbitAI\n\nSora，可能要回来了。\n\nThe Information报道称，OpenAI正在与一家新公司谈判，商讨让后者深度使用已经停用的Sora。\n\n而参与这场谈判的人中，正有Sora前研究负责人、DiT（Diffusion Transformer）论文第一作者 **Bill Peebles** 。\n\n（DiT为Sora背后的核心技术，Bill Peebles在FAIR实习期间与谢赛宁共同完成）\n\n据悉，Bill Peebles此次携新公司，希望从Op",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta removes language that raised scraping and AI training concerns",
+      "url": "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
+      "published_at": "2026-10-17T21:31:32.000Z",
+      "summary": "A Meta spokesperson insisted that the updated terms did not reflect a change in the way Meta crawls the web.",
+      "priority_score": 52,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "新基准开测「AI第六感」！人类一眼秒懂，最强模型只拿53.6分",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652735434&idx=3&sn=140353f5aa81e8e8595cea5b5264e4d8",
+      "published_at": "2026-10-17T04:22:00.000Z",
+      "summary": "新智元 2026-10-17 12:22 北京\n\n### **新智元报道**\n\nAI能读图表、做竞赛题、识别密密麻麻的文字，甚至用上万枚推理Token，把一道视觉题分析得头头是道。\n\n但它可能看不出：追公交的女人为什么突然慢了下来；两辆车之间还能不能再塞进一辆；会议室里谁最心不在焉；一排烧杯里，最后那个看不清的标签到底是多少。\n\n这些问题，人类往往瞄一眼就有答案。\n\n刚刚，Scale AI联合Elorian发布了一个专门测试这种能力的新Benchmark – **Humanity’s Sixth Sense（HSS，人类第六感）** 。结果相当扎眼：20名人类参与者拿到 **93.1%** ，",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "李飞飞看了要点赞：15分钟，一台相机，把真实世界搬进了AI",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651063453&idx=1&sn=6cfe0625d6f43a0a07e6aaa09172f42c",
+      "published_at": "2026-10-17T04:41:00.000Z",
+      "summary": "原创关注空间智能的 2026-10-17 12:41 北京\n\n高德、皮克斯都在用的3D世界，来自这台国产AI空间相机。\n\n编辑｜Clio\n\n把一家冰淇淋店交给机器人，需要准备多少东西？\n\n机械臂、灵巧手、摄像头，以及负责感知和决策的模型，构成了看得见的系统。但在禾赛联合创始人兼 CEO 李一帆看来，要让机器人真正上岗，还要解决一系列与「空间」有关的问题。\n\n在发布会上谈到 Sharpa 与 DQ 的合作时，他列出了团队希望达到的三个目标：尽量不改造原有环境，完成任务的完整闭环，以及承担真正的制作工作。他介绍道，制作冰淇淋包含五十多个步骤，团队希望机器人能够把整套流程接管。\n\n为了让机器人拿下这",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "硅谷爆火的两万块智能床，是智商税吗？我睡了 100 天",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653114942&idx=1&sn=32f71803ef5f17fd47e9204d1af7a652",
+      "published_at": "2026-10-17T04:13:00.000Z",
+      "summary": "徐珊 2026-10-17 12:13 北京\n\n以下文章来源于：Hardwire\n**Hardwire**\n来自极客公园，关注 AI 与硬件行业融合而产生的各种新机会、新想法和新产品。\n\nAI 最好的用法，可能是在你睡着以后。\n\n两万元，一个床套。\n\n这可能是极客公园史上体验过单价最高的消费级产品之一。\n\n我终于也睡上了马斯克、扎克伯格同款的床。Eight Sleep，这个曾被一众硅谷大佬点赞过的品牌，在今年 4 月正式进入中国市场。短短半年时间里，Pod 5 在国内 INNO 100 平台上卖出了 600 万元，随后它又迅速推出新一代产品 Pod 6，参数升级，还补上了单人尺寸。\n\n很多中国",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "iPhone Duo 一秒售罄，发货排到明年；马斯克：考虑自建电商平台；谷歌创始人：AI 正开始自己造自己 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653114930&idx=1&sn=daf3b75be76942ea891dc4a8ef24cc70",
+      "published_at": "2026-10-17T00:24:00.000Z",
+      "summary": "美漪 2026-10-17 08:24 上海\n\nWaymo正式进军加拿大；黄仁勋公开反驳 Altman 观点：对 AI 网络安全必须「零容忍」；微软推出 Copilot for Legal\n\n## 苹果官网 2026 年的 iPhone Duo 已售罄！发货日期排到明年 1 月 22 日\n\n10 月 16 日，苹果首款折叠屏 iPhone Duo 于当晚 8 点开启线上预购，大量用户同时涌入苹果官网、Apple Store App 及天猫、京东等官方直营渠道，购买页面一度无法正常打开。开售一分钟左右，各大电商平台即显示该机型售罄。\n\n目前官网仍可下单，预计发货时间排至 1 月 22 日，202",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta removes language that may have allowed it to scrape news sites",
+      "url": "https://www.theverge.com/tech/1013409/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites",
+      "published_at": "2026-10-17T15:04:36.000Z",
+      "summary": "After backlash, Meta is[updating its terms again](https://www.theverge.com/tech/1012846/meta-business-terms-scrape-news-publishers)to remove language that suggested it could scrape content from sites, including news sites, to train its AI. Specifically, the following language no longer appears on th",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "特斯拉会飞了！马斯克把火箭装进汽车，奥特曼惊呼",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652735434&idx=1&sn=ca935998a4bdff705b46cf785767728f",
+      "published_at": "2026-10-17T04:22:00.000Z",
+      "summary": "原创ASI启示录 2026-10-17 12:22 北京\n\n### **新智元报道**\n\n全球首款飞行汽车，诞生了！\n\n马斯克8年前的诺言，终于兑现了。\n\n在德州的SpaceX火箭测试基地，一辆长得像隐形战机的超跑亮相了。\n\n震惊的一幕来了：随着火箭点火一般的气流喷出，它直接凌空跃起！\n\n随后，它侧身翻滚，精准越过Cybertruck、Semi重卡组成的「特斯拉全家桶」，轰然落地。\n\n全世界沸腾了。\n\n奥特曼惊呼：太酷了。\n\n科技博主直接惊掉下巴：「这4000多磅的家伙能空翻、能跑半倍音速，还要量产？这是恶作剧吗？」\n\n不是恶作剧——特斯拉第二代Roadster，来了。\n\n人类历史上第一次，把",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "科技企业出海，为啥我推荐你去迪拜？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247934160&idx=1&sn=d58f338517dee6a726dacc2eee6cc5a7",
+      "published_at": "2026-10-17T04:00:00.000Z",
+      "summary": "原创关注前沿科技 2026-10-17 12:00 北京\n\n通往全球市场的超级跳板。\n\n##### 林方舟 发自 凹非寺 量子位 | 公众号QbitAI\n\n全体都有！准备出海的科技公司们，向这里看齐！\n\n刚刚，迪拜商业论坛·中国在深圳落下帷幕，AI主题论坛上，那叫一个座无虚席～\n\n情况不难理解：AI现在是全世界的香饽饽，企业一方面得跟上国内市场卷的速度，另一方面全球市场的大蛋糕也得布局呀。\n\n过去，中国的手机、家电席卷海外市场；如今，中国的智能汽车，渐渐成为老外的Dream Car；而未来，中国的AI基建和产品，也将在全球市场拿到大结果。\n\n如今，迪拜张开双臂，热烈欢迎中国AI等科技企业前来，",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "两台宇树G1组队打乒乓：PingpongDuo解锁人形机器人双打协同",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247934160&idx=3&sn=1c58364240422db82626221a4dc123c0",
+      "published_at": "2026-10-17T04:00:00.000Z",
+      "summary": "关注前沿科技 2026-10-17 12:00 北京\n\n人形机器人可以组队双打了\n\n##### PingpongDuo团队 投稿 量子位 | 公众号QbitAI\n\n红衣机器人挥拍把球送过网，随即向旁边撤开；蓝衣队友上前接住下一球，打完，再把位置让出来。\n\n两台宇树G1站在球台同一侧，和对面的人类搭档打起了乒乓双打。\n\n###### **△** 两台G1在球台同一侧轮流击球，打完后为队友让出位置。\n\n对机器人来说，这项“国民运动”是不小的挑战：按照乒乓双打的规则，同一队的两名选手必须交替击球。球就算飞到自己面前，只要还没轮到，也得把这一拍交给队友。\n\n跑动也会影响挥拍。只要身体在横移，球拍碰到球",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247934160&idx=4&sn=9f64482ec84f5943c97c2f89500d6b4c",
+      "published_at": "2026-10-17T04:00:00.000Z",
+      "summary": "关注前沿科技 2026-10-17 12:00 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "1 分钟售罄、发货排到明年，iPhone Duo 卖爆背后的真相",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653114935&idx=1&sn=5362ed733992d5f4edf9ad22b1e66d23",
+      "published_at": "2026-10-17T02:37:00.000Z",
+      "summary": "桦林舞王 2026-10-17 10:37 云南\n\n想买的人是真的多，能买到的货也是真的少。\n\n**作者｜桦林舞王** **编辑｜靖宇**\n\n人们已经很多年没见过，苹果的新品被这样抢了。\n\n10 月 16 日晚 8 点，苹果首款折叠屏 iPhone Duo 开启预购。社交媒体上流传的说法是， **开售 1 分钟，全型号库存就空了，京东、天猫页面相继显示售罄** 。 大约 40 分钟后， **苹果官网的预计送达时间已经跳到了 2027 年 1 月底** 。\n\n几个小时后，大洋彼岸的美国东部时间上午 8 点，同样的剧情再演一遍。分析师 Max Weinbach 在 X 上说，纽约及周边、康涅狄格州",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

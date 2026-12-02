@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-10-22",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "今日各家 AI 公司把竞争焦点从模型能力转向能主动执行任务的智能体落地，从 Claude Duet、Grok Bot 到开源的 Hermes Agent，同时配套云分发、安全与 API 治理加速生产化。",
+  "items": [
+    {
+      "id": "2113011511429902609",
+      "author_name": "Elon Musk",
+      "author_handle": "elonmusk",
+      "text": "Grok @Bot 就像雇了一个既聪明又有趣的员工！",
+      "url": "https://twitter.com/elonmusk/status/2113011511429902609",
+      "view_count": 857586,
+      "like_count": 4454
+    },
+    {
+      "id": "2112974723659247896",
+      "author_name": "Google DeepMind",
+      "author_handle": "GoogleDeepMind",
+      "text": "Gemini 4 Argon 整合三个开源数据集，做出了可交互的人体解剖 3D 可视化：可以切换不同图层、单独查看肌肉，甚至钻进跳动的心脏内部。",
+      "url": "https://twitter.com/GoogleDeepMind/status/2112974723659247896",
+      "view_count": 57462,
+      "like_count": 1331
+    },
+    {
+      "id": "2112984664256241837",
+      "author_name": "Claude",
+      "author_handle": "claudeai",
+      "text": "Claude Duet 开启研究预览：这是一个让 Claude 主动替你工作的新应用，会主动指出需要你关注的事、完成你交代的任务、在你离开后继续推进，并在代替你行动前先向你确认。",
+      "url": "https://twitter.com/claudeai/status/2112984664256241837",
+      "view_count": 3370105,
+      "like_count": 33562
+    },
+    {
+      "id": "2113010017645244623",
+      "author_name": "Nous Research",
+      "author_handle": "NousResearch",
+      "text": "Jensen 在 GTC Berlin 2026 演讲压轴演示 Hermes Agent：一句话安装定制版 Hermes，再由它在 RTX Spark 上搭建仿真训练环境，让数千只虚拟鸭子练出可迁移到真机的策略。Nous 认为开源既是理念，也是实用工具。",
+      "url": "https://twitter.com/NousResearch/status/2113010017645244623",
+      "view_count": 110546,
+      "like_count": 3074
+    },
+    {
+      "id": "2112962248218148878",
+      "author_name": "Claude",
+      "author_handle": "claudeai",
+      "text": "Claude Security 现在能跟上代码变化：只需连接一次仓库，先做一次深度扫描，之后随代码变更自动重扫，让发现的问题始终贴合代码现状。Claude Enterprise 公测中。",
+      "url": "https://twitter.com/claudeai/status/2112962248218148878",
+      "view_count": 390934,
+      "like_count": 6663
+    },
+    {
+      "id": "2113013247209021918",
+      "author_name": "ClaudeDevs",
+      "author_handle": "ClaudeDevs",
+      "text": "Claude API 发布 2026-10-21 版本，这是 2023 年以来首个正式版本号；今后会更频繁地发版，方便大家在新模型强制要求之前先处理破坏性变更。2023-06-01 版本并未废弃。",
+      "url": "https://twitter.com/ClaudeDevs/status/2113013247209021918",
+      "view_count": 130596,
+      "like_count": 2226
+    },
+    {
+      "id": "2112988118471295323",
+      "author_name": "OpenAI",
+      "author_handle": "OpenAI",
+      "text": "OpenAI 的模型要进 Google Cloud 了：前沿模型和 Codex 智能体工作流将上架 Model Garden，让企业能在自己已经使用的平台上直接调用。",
+      "url": "https://twitter.com/OpenAI/status/2112988118471295323",
+      "view_count": 194615,
+      "like_count": 2586
+    },
+    {
+      "id": "2112921529650688312",
+      "author_name": "Greg Brockman",
+      "author_handle": "gdb",
+      "text": "过去两个月我们牵头组建联盟，处置了 php2shell——近年最严重的开源软件漏洞之一，它是在我们的 Patch the Planet 计划中发现的。",
+      "url": "https://twitter.com/gdb/status/2112921529650688312",
+      "view_count": 249893,
+      "like_count": 2606
+    },
+    {
+      "id": "2112870261829603589",
+      "author_name": "Mistral AI",
+      "author_handle": "MistralAI",
+      "text": "我们与 @nvidia 达成新合作，把 AI 带进工业工程：更快的仿真、面向物理 AI 的开放基准与配套数据集，以及针对 CAE 和 EDA 场景的智能体评测。",
+      "url": "https://twitter.com/MistralAI/status/2112870261829603589",
+      "view_count": 72201,
+      "like_count": 1745
+    },
+    {
+      "id": "2112899854569762936",
+      "author_name": "OpenAI",
+      "author_handle": "OpenAI",
+      "text": "GPT-Rosalind 提出一条新药研发线索：恢复胆固醇转运能否保护神经元免于退化？数千个智能体并行协作，仅用 32 分钟就把数百万小鼠脑细胞的基因表达结果与科学文献关联起来，我们正扩大这一合作来寻找新靶点。",
+      "url": "https://twitter.com/OpenAI/status/2112899854569762936",
+      "view_count": 900362,
+      "like_count": 5370
+    }
+  ]
+}

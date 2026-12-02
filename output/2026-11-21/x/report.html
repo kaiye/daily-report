@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 21, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日最共同的信号是 AI 公司动态与模型能力展示集中爆发，围绕 Anthropic IPO 与 Claude 数学宣称、Google Gemini 新功能以及订阅价值的讨论同时升温。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@vikaskansalHQ</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Vikas Kansal</span>：我们从今天起启动黑色星期五优惠，面向现有 AI 和存储订阅用户提前开放：Google AI Plus 与年度 Pro 计划最高五折，活动持续到 11/26，可体验 Gemini 4 Hydrogen 和 4 Neon 等最新模型并获得更多存储；具体优惠取决于当前套餐，条款适用，详情见链接。
+          </p>
+          <p class="item-metric">👁 470.3K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/vikaskansalHQ/status/2123833450297995624">https://twitter.com/vikaskansalHQ/status/2123833450297995624</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@superalesha</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Alexey Fateev</span>：大家以为 Claude 刚证明了 167 年历史的黎曼猜想，打开 PDF 才发现并非如此：在 Anthropic 的 $ANT 较 IPO 后高点跌 27% 后，其数学家 Levent Alpoge 发布 4 页短文称 Claude 破解了它，但脚注承认 Claude 的证明长达 25 万页、被称为“一本书”，定理 1 只是说实数全序下非 1/2 就大于或小于 1/2；他不公开 PDF，称其为“不可读的 slop 灾难”，只放出拆分的 Lean 文件，并称自己也没掌握相关数学。他还向 Dario 澄清公告，并在脚注 1 否认时间点质疑。作者讽刺：25 万页未经验证的 Lean slop 恰好出现在 ANT 跌回 83 美元 IPO 价附近。
+          </p>
+          <p class="item-metric">👁 330.8K · ❤️ 3.8K</p>
+          <a class="item-link" href="https://twitter.com/superalesha/status/2123805863215271975">https://twitter.com/superalesha/status/2123805863215271975</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@daniel__designs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Daniel Destefanis</span>：很高兴分享：Claude 应用的全新移动端体验已开始推送！我们希望设计能更好地支持移动端的代码、项目和 artifacts，也让用户在移动中更轻松地开始和继续会话。此次更新还打磨了许多细节并加入提升体验的功能。这是团队在桌面端出色工作的延续，我们还没做完！感谢 @pranathiperii、@khalilcader、@RobertJBye、Andrew 和 Graham 的付出，详情可看他们的帖子。
+          </p>
+          <p class="item-metric">👁 169.2K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/daniel__designs/status/2123860186951516287">https://twitter.com/daniel__designs/status/2123860186951516287</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@GonZalocla</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Gonzalo Cao-Labora</span>：Tristan Buckmaster 和 Levent Alpoge 发布了一个针对 UNFORCED Navier-Stokes 的爆炸性解决方案；这对应千禧年大奖难题的陈述 A 和 B（OpenAI 九月的工作对应 C 和 D）。
+          </p>
+          <p class="item-metric">👁 92.8K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/GonZalocla/status/2123784523619926527">https://twitter.com/GonZalocla/status/2123784523619926527</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@GoogleDeepMind</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google DeepMind</span>：Gemini 4 Neon 在 @Antigravity 中基于真实勃朗峰地形写出了一个滑雪模拟器；它使用自定义着色器、零预制 3D 模型，实时渲染刻滑雪面和雪崩。现在可试玩。
+          </p>
+          <p class="item-metric">👁 95.5K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/GoogleDeepMind/status/2123826572385833119">https://twitter.com/GoogleDeepMind/status/2123826572385833119</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@PawelHuryn</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Paweł Huryn</span>：我刚测算了订阅能带来多少 AI 使用量：100 美元的 Claude Max 按 API 价格约等于 4,640 美元的 Opus 用量。结果：Claude Max（100 美元）在 Opus 5.5 上为 46.4 倍、Fable 5.2 上为 27.3 倍；Google AI Ultra（99.99 美元）在 Gemini 4 Neon 上为 25.8 倍；X Premium（30 美元）在 Grok 4.7 上为 20.3 倍；ChatGPT Pro（100 美元）为 10.25 倍（10 月测）；Muse Code High Usage（15 美元）为 9.3 倍（10 月）。这对 Bug Hunt Benchmark 有何影响，见线程。
+          </p>
+          <p class="item-metric">👁 186.0K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/PawelHuryn/status/2123650574373605874">https://twitter.com/PawelHuryn/status/2123650574373605874</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@Since_Crypto</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Since Crypto</span>：他以 115.10 美元买入 Anthropic 的 $ANT，想做个短线快进快出。
+          </p>
+          <p class="item-metric">👁 370.0K · ❤️ 3.2K</p>
+          <a class="item-link" href="https://twitter.com/Since_Crypto/status/2123776615817925038">https://twitter.com/Since_Crypto/status/2123776615817925038</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@zazzy_stardust</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Zazzy Stardust</span>：有人竟然用近 1000 部成人视频训练了 MiniMax H3，并压缩到仅 0.62GB：免费、无门槛、极端真实感 LoRA、单个小 safetensors 文件，也支持 turbo。可在这里试用。
+          </p>
+          <p class="item-metric">👁 103.9K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/zazzy_stardust/status/2123759604236693754">https://twitter.com/zazzy_stardust/status/2123759604236693754</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@GeminiApp</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google Gemini</span>：Gemini 迎来 GIF 功能，不用再苦苦寻找完美 GIF。借助最新视频模型 Gemini Omni 1.2 Flash，可从循环照片特效到搞笑梗图，生成你想象中的任何 GIF，运动平滑且每帧质量稳定。
+          </p>
+          <p class="item-metric">👁 233.8K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/GeminiApp/status/2123813017855103449">https://twitter.com/GeminiApp/status/2123813017855103449</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@0xCarnagee</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Carnage</span>：爽！Grok Bot 现在能在你的 PC、Mac 和手机上安装无审查 AI：无过滤、无云端、无月费，完全离线，飞行模式也能跑。1 条提示就能让它读取内存、GPU 和可用磁盘，找到设备能跑的最强无审查模型，在你批准每条命令后安装，测试速度并在太慢时降档，四步装到手机，每周日检查更强模型。聊天永不离开设备。把图片贴给 Grok Bot 并说“给我装好”即可。
+          </p>
+          <p class="item-metric">👁 194.2K · ❤️ 2.2K</p>
+          <a class="item-link" href="https://twitter.com/0xCarnagee/status/2123588185401827454">https://twitter.com/0xCarnagee/status/2123588185401827454</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

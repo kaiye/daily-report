@@ -1,0 +1,112 @@
+{
+  "report_date": "2026-10-18",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热方向是围绕 Claude Code 等编程智能体的技能、记忆、编排与配套工具生态。",
+  "items": [
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Anthropic 官方维护的高质量 Claude Code 插件目录。",
+      "language": "Python",
+      "stars_today": 1397,
+      "stars_total": 41722
+    },
+    {
+      "repo": "MadsLorentzen/ai-job-search",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "description": "在你的机器上运行求职流程的 AI 求职申请框架，基于 Claude Code：评估职位、定制简历、撰写求职信、准备面试，Fork 后即可完全掌控。",
+      "language": "Python",
+      "stars_today": 1365,
+      "stars_total": 50354
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "面向 Claude Code、Codex、Opencode、Cursor 等的智能体运行框架性能优化系统，涵盖技能、本能、记忆、安全与研究优先开发。",
+      "language": "JavaScript",
+      "stars_today": 1145,
+      "stars_total": 282485
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "“CLI-Anything：让所有软件都成为智能体原生应用”——CLI-Hub：https://clianything.cc/",
+      "language": "Python",
+      "stars_today": 574,
+      "stars_total": 54044
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "把任何 AI 智能体变成 AI 科学家；面向科学的头号 Agent Skills 库，全球 25 万+ 科学家在用，提供 177 个即用型经验证技能和 100+ 科学数据库，覆盖生物、化学、医学与药物发现，兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放 Agent Skills 标准。",
+      "language": "Python",
+      "stars_today": 878,
+      "stars_total": 52233
+    },
+    {
+      "repo": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "description": "为智能体编程 CLI 提供长期记忆，并方便在不同智能体供应商之间交接。",
+      "language": "Rust",
+      "stars_today": 178,
+      "stars_total": 9909
+    },
+    {
+      "repo": "android/skills",
+      "url": "https://github.com/android/skills",
+      "description": "Android 官方维护的 AI 优化模块化指令与资源库，帮助智能体更好地理解并执行 Android 开发最佳实践；其中的 skills 遵循开放标准，以 SKILL.md 文件为 LLM 提供任务规范与专业领域工作流信息。",
+      "language": "Kotlin",
+      "stars_today": 355,
+      "stars_total": 8415
+    },
+    {
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca 是使用智能体集群（如 Grok Bot、Claude Code）的工作场所：用你自己的订阅运行任意编程智能体，支持桌面端、移动端和远程运行时。",
+      "language": "TypeScript",
+      "stars_today": 830,
+      "stars_total": 95386
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code 是一款住在终端里的智能体编程工具，能理解你的代码库，并通过自然语言命令执行日常任务、解释复杂代码、处理 Git 工作流，帮你更快写代码。",
+      "language": "TypeScript",
+      "stars_today": 179,
+      "stars_total": 151722
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地的 ElevenLabs 替代品——支持语音克隆、语音设计、视频配音、听写、转写和有声书创作，覆盖 646 种语言。",
+      "language": "Python",
+      "stars_today": 2125,
+      "stars_total": 73303
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "开源编程智能体。",
+      "language": "TypeScript",
+      "stars_today": 438,
+      "stars_total": 215282
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 最初的智能体运行框架：部署智能多玩家集群、协调自主工作流、构建对话式 AI 系统；具备自适应记忆、自学习智能、联邦、向量 RAG 集成，并原生集成 Claude Code / Codex / Hermes 等。",
+      "language": "TypeScript",
+      "stars_today": 420,
+      "stars_total": 76052
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "description": "XERJ 是 AI 搜索数据的新方式：autoindex 能力让智能体无需 grep 和 sed 的 token 浪费就能了解你的数据；一条命令即可索引代码、文档、日志和 PDF，用于搜索、RAG、安全审计与智能体记忆，token 消耗比 grep 少 40 倍；兼容 Elasticsearch，现有客户端可直接使用。",
+      "language": "Rust",
+      "stars_today": 1160,
+      "stars_total": 7779
+    }
+  ]
+}

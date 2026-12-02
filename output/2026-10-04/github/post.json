@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-10-04T00:01:18.146Z",
+  "source_raw": "raw.json",
+  "source_count": 19,
+  "item_count": 15,
+  "language_breakdown": {
+    "JavaScript": 4,
+    "TypeScript": 5,
+    "Go": 1,
+    "Python": 3,
+    "Shell": 2
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars_today": 1281,
+      "stars_total": 153377,
+      "forks": 8225
+    },
+    {
+      "rank": 2,
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design language that makes your AI harness better at design.",
+      "language": "JavaScript",
+      "stars_today": 699,
+      "stars_total": 75286,
+      "forks": 4516
+    },
+    {
+      "rank": 3,
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars_today": 897,
+      "stars_total": 272232,
+      "forks": 40648
+    },
+    {
+      "rank": 4,
+      "repo": "Effect-TS/effect",
+      "url": "https://github.com/Effect-TS/effect",
+      "description": "Build production-ready applications in TypeScript",
+      "language": "TypeScript",
+      "stars_today": 302,
+      "stars_total": 16808,
+      "forks": 813
+    },
+    {
+      "rank": 5,
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "language": "Go",
+      "stars_today": 507,
+      "stars_total": 109524,
+      "forks": 6333
+    },
+    {
+      "rank": 6,
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_today": 1696,
+      "stars_total": 89785,
+      "forks": 7899
+    },
+    {
+      "rank": 7,
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app ( iOS , Android ), web app and Electron-based desktop app .\n\nWorks with your subscriptions on Claude Code, Codex, Cursor, Grok Build, OpenCode, and Google Antigravity. If they're set up on your computer, T3 Code can control them.",
+      "language": "TypeScript",
+      "stars_today": 252,
+      "stars_total": 24679,
+      "forks": 6440
+    },
+    {
+      "rank": 10,
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stars_today": 252,
+      "stars_total": 100830,
+      "forks": 10594
+    },
+    {
+      "rank": 11,
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars_today": 577,
+      "stars_total": 294907,
+      "forks": 26354
+    },
+    {
+      "rank": 12,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 751,
+      "stars_total": 275354,
+      "forks": 23104
+    },
+    {
+      "rank": 13,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "language": "TypeScript",
+      "stars_today": 256,
+      "stars_total": 25245,
+      "forks": 1807
+    },
+    {
+      "rank": 14,
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars_today": 408,
+      "stars_total": 112152,
+      "forks": 14228
+    },
+    {
+      "rank": 15,
+      "repo": "getsentry/sentry",
+      "url": "https://github.com/getsentry/sentry",
+      "description": "Developer-first error tracking and performance monitoring",
+      "language": "Python",
+      "stars_today": 214,
+      "stars_total": 45201,
+      "forks": 4898
+    },
+    {
+      "rank": 16,
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars_today": 128,
+      "stars_total": 149218,
+      "forks": 25359
+    },
+    {
+      "rank": 17,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation\n\nMaster the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation)",
+      "language": "Python",
+      "stars_today": 193,
+      "stars_total": 9398,
+      "forks": 2069
+    }
+  ]
+}

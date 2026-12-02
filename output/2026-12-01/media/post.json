@@ -1,0 +1,535 @@
+{
+  "generated_at": "2026-12-01T02:53:06.459Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 44,
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "published_at": "2026-11-30T15:10:04.000Z",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to[release new frontier models at a steady pace](https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2). In[a lengthy post on Monday](https://dario",
+      "priority_score": 250,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808339&idx=1&sn=2e9c890bc411b1419bc589e93718e241",
+      "published_at": "2026-11-30T10:14:00.000Z",
+      "summary": "腾讯程序员 2026-11-30 18:14 广东\n\n手把手搭一套 AI 研发工作台\n\n导 读\n\n用 AI 写代码已经很快了，但管住交付质量、推着仓库持续演进，依然件件耗人。 **LoopForge** 是我们开源的一套团队 AI 研发工作台：不重造编程工具，而是给 Claude Code、Codex、Cursor 等主流 CLI 装上沙箱、角色分工与标准流程，让 Agent 按规矩干活、人只在关键处拍板。 **如今，LoopForge 自己的开源仓库，正由它自己 24 小时迭代维护。** 本文直接拿这套线上真实环境当样板，手把手带你从零搭起同款工作流。\n\n作者： cocofhu\n\n在真实项目",
+      "priority_score": 250,
+      "matched_keywords": [
+        "Claude",
+        "Cursor"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "MCP大更新！和Skills合体了，能跑Agent自主循环",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247950054&idx=3&sn=b8c5f23c9e3cc3c0bfced6eef606c8e7",
+      "published_at": "2026-11-30T05:10:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-30 13:10 北京\n\n按需加载、同步更新\n\n##### 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI\n\nMCP和Skills，这俩终于可以打包一起装了！\n\n就在MCP诞生两周年之际，Anthropic宣布了一大波新功能。\n\n**MCP服务器现在可以自带Skills，Claude接入之后，需要时就能直接加载使用。**\n\n不用再装完MCP，转头去找配套的Skills了， 而且开发者更新MCP服务器时，Skills也能跟着一起更新。\n\n与此同时，Claude还把连接器和Skills统一到了 插件 入口下。\n\n一个插件可以只包含连接器，也可以只包含Skil",
+      "priority_score": 250,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=3&sn=736dea3b8723e2efcdbf6d87ac3872a3",
+      "published_at": "2026-11-30T04:39:00.000Z",
+      "summary": "新智元 2026-11-30 12:39 北京\n\n### **新智元报道**\n\n1764年，珍妮纺纱机的出现，让一名工人可以同时驱动多个纱锭，完成过去需要多人才能完成的工作。\n\n随着机器不断发展，生产开始从分散的手工作坊走向规模化的工厂，新的分工、协作和生产组织方式逐渐形成。工业革命最终改变的，不是一道工序，而是整个社会创造价值的方式。\n\n2026年11月，Anthropic数学家Levent Alpöge宣布，他与Claude合作提出了困扰数学界160多年的黎曼猜想的证明。据Alpöge自述，他与Claude展开的说明文稿超过25万页，最终公开的Lean形式化证明代码约1700万行。\n\n11",
+      "priority_score": 222,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "published_at": "2026-11-30T21:17:40.000Z",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "priority_score": 200,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "published_at": "2026-11-30T15:15:41.000Z",
+      "summary": "Following companies like[Meta](https://www.theverge.com/news/838927/meta-ai-licensing-deals-cnn-fox-news-usa-today),[Anthropic](https://www.theverge.com/ai-artificial-intelligence/1027173/anthropic-reportedly-made-a-licensing-deal-with-the-associated-press), and[OpenAI](https://www.theverge.com/2024",
+      "priority_score": 200,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247950054&idx=2&sn=076c7072855f830ae64e423c9dcbe6f6",
+      "published_at": "2026-11-30T05:10:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-30 13:10 北京\n\nAnthropic疑似认领RSA密码学突破，引500万人围观\n\n##### henry 发自 凹非寺 量子位 | 公众号 QbitAI\n\n关于最近闹得沸沸扬扬的“前沿AI实验室攻破RSA”传闻，Claude又搁着自抛自扣上了……\n\n就在刚刚，Anthropic工程师Steve Weis突然在推特上甩出一个网站链接。\n\n配文只有干巴巴的一行字：“密码学事件审查组。”\n\n这短短4个字，直接让无数吃瓜群众以为：Claude终于要来认领破解RSA-2048背后的，“某前沿实验室”了。\n\n毕竟，这个发帖的Steve，他在MIT博士导师，正是RS",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "线性注意力大「瘦身」！循环状态无损压到6-bit",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44",
+      "published_at": "2026-11-30T04:05:00.000Z",
+      "summary": "机器之心 2026-11-30 12:05 北京\n\n一个面向Delta规则循环状态的时空联合后训练量化框架\n\n在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。线性注意力（Linear Attention）改写了后者：它把历史信息压缩进一个固定大小的 循环状态（Recurrent State） ，不再随序列变长而膨胀。\n\nQwen3.8、Kimi Linear 等新一代混合架构模型，都已把基于 Delta 规则的线性注意力引入主干。\n\n但「固定大小」并不等于「免费」。\n\n在高并发服务中，每个请求都要独占一份常驻状态，状态池的显存随并发数线性增长，与上下文长短无关。在官方 S",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Qwen",
+        "Kimi"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "published_at": "2026-11-30T13:47:50.000Z",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "priority_score": 150,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "published_at": "2026-11-30T13:00:00.000Z",
+      "summary": "Zurich-based startup Enact Intelligence recently[closed a $30 million pre-seed round](https://siliconangle.com/2026/10/22/robotics-startup-enact-intelligence-nabs-30m-funding-round/)backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is givi",
+      "priority_score": 124,
+      "matched_keywords": [
+        "Mistral"
+      ],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "published_at": "2026-11-30T20:09:28.000Z",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published_at": "2026-11-30T15:59:45.000Z",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "published_at": "2026-11-30T23:06:28.000Z",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis[posted](https://x.com/sweis/status/2126956656768799014)a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones[website](https://cirg.org/). The site listed \"a group of crypt",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "published_at": "2026-11-30T19:14:07.000Z",
+      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\nApple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.[In the countersuit](https:",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published_at": "2026-11-30T15:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247950054&idx=1&sn=7d965bd64384a6388c6efb79a36e83c7",
+      "published_at": "2026-11-30T05:10:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-30 13:10 北京\n\n无须传统仿真器或真机，练好后直接部署\n\n##### 杰西卡 发自 凹非寺 量子位 | 公众号 QbitAI\n\n**不用传统仿真器也不上真机训练** ，AI自己就能在虚拟世界里把抓取、折叠这些复杂技能给自学通了？！\n\n要知道之前聊到世界模型，大家多少有点憋屈。模型大多只能用于策略评估，等机器人学好技能，再拉进来打分。\n\n没人敢真把它当成训练场。\n\n为什么？因为很多模型的物理预测不够准确，推演中经常出现穿模或运动失真。如果在其中直接进行策略迭代，智能体会因为错误的物理反馈而学到无法落地的动作。\n\n今年7月成立的 **TensorWorld",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=1&sn=e0ac6ecfb1a4fae9cd0c88b8ab21065c",
+      "published_at": "2026-11-30T04:05:00.000Z",
+      "summary": "机器之心 2026-11-30 12:05 北京\n\n元模型为世界模型重新设计网络架构，进一步挖掘模型潜力。\n\n机器之心发布\n\nSuperMimic 原本需要训练 3 小时才能达到的水平，现在只需要 26.6 分钟，训练速度提升近 7 倍。\n\n这项突破来自元环智能对网络架构的重新设计，以及进一步的工程优化。\n\n过去几年，更多的数据、更大的参数规模，以及不断改进的训练方法，推动着 AI 模型的能力持续提升。相比之下， 网络架构本身往往被视为一个相对固定的前提，而不是被充分探索的设计空间。 如果不增加数据、不扩大模型规模，仅仅重新设计信息的处理方式，能否进一步释放已有模型的性能潜力？ 这正是元环智能",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117588&idx=1&sn=8ac88119b309f66fd8cc9374a6004520",
+      "published_at": "2026-11-30T04:00:00.000Z",
+      "summary": "原创连冉 2026-11-30 12:00 北京\n\n这下真的有助理了？\n\n这下真的有助理了。\n\n**作者｜连冉** **编辑｜郑玄**\n\n11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。\n\n最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。\n\n两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破 1000 万，成为有史以来达成这一速度最快的 12 款应用之一，Personal Agent 的热度就此被瞬间点燃。\n\n此后两个月，海",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "published_at": "2026-11-30T14:11:43.000Z",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "priority_score": 46,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "published_at": "2026-11-30T13:14:30.000Z",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The[Quick Docs, Quick Sheets, and Quick Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)tools announced by Amazon Web ",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "IF 2027 周末见！希望这次看到你",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117626&idx=1&sn=e91bca0c29101cb2cbc67eea5302df42",
+      "published_at": "2026-11-30T10:00:00.000Z",
+      "summary": "原创极客公园 2026-11-30 18:00 北京\n\n有几张票，留给还在遗憾的你。\n\n**今年的** **IF** **，有点超出我们所有人的预期。**\n\n距离大会开幕已不到一周，所有场次门票均已售罄。\n\n谢谢每一位的热情。这让我们感动，也让我们有压力。原来有这么多人，和我们一样想在「Revaluation 价值，另有答案」的追问里找到自己的答案。IF 2027 正在被越来越多人需要和相信，也有越来越多人愿意亲自走进现场。\n\n按计划售罄，本该是件高兴的事。可这几天，每次看到有人因为错过购票而遗憾，我们就觉得，还应该再做点什么。\n\n会场容量和安全管理有严格要求，我们没办法随意扩容。但这些天，团",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "published_at": "2026-11-30T18:19:07.000Z",
+      "summary": "*This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,* [sign up here](https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/) *.*\n\nAt a conference in the UK’s Houses of Parliament last week, Timothy Gowers, ",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published_at": "2026-11-30T17:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "published_at": "2026-11-30T16:17:39.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "published_at": "2026-11-30T16:15:45.000Z",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published_at": "2026-11-30T22:15:02.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "published_at": "2026-11-30T20:32:52.000Z",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as[reported earlier by NPR](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-acco",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "published_at": "2026-11-30T17:00:00.000Z",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "published_at": "2026-11-30T16:44:41.000Z",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "published_at": "2026-11-30T16:40:30.000Z",
+      "summary": "MIT Technology Review*Explains:* *Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next.* [You can read more from the series here](https://www.technologyreview.com/tag/tech-review-explains) *.*\n\nA frontier lab is rumored to be sitting o",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "published_at": "2026-11-30T15:45:19.000Z",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "published_at": "2026-11-30T15:05:53.000Z",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "published_at": "2026-11-30T15:03:11.000Z",
+      "summary": "Nvidia CEO Jensen Huang has[announced plans for the company](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "published_at": "2026-11-30T14:23:06.000Z",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published_at": "2026-11-30T13:56:10.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "published_at": "2026-11-30T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### **AI learns from us. Ho",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published_at": "2026-11-30T11:16:32.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "阿里技术",
+      "title": "码上 2027，AI Coding 嘉年华核心议程一览",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512972&idx=1&sn=52c12e70c3b6b73c2c3dd4c463c96543",
+      "published_at": "2026-11-30T10:01:00.000Z",
+      "summary": "阿里技术 2026-11-30 18:01 浙江\n\n12 月 2 日至 3 日，上海·西岸艺术中心\n\n12月2日至3日\n\n阿里云 AI Coding 嘉年华\n\n在上海开幕\n\n重磅议程\n\n乐园式 AI Coding 实操\n\n敬请关注\n\n欢迎留言一起参与讨论~\n\n[跳转微信打开](https://wechat2rss.xlab.app/link-proxy/?k=37c4037d&amp;r=1&amp;u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4NTczNzg2OA%3D%3D%26mid%3D2247512972%26idx%3D1%2",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "published_at": "2026-11-30T10:00:00.000Z",
+      "summary": "*“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their* [award-winning book proposal](https://ninedotsprize.org/extract-from-grace-huckins-winning-entry/) *, which explored how AI was fundamentally changing science. The resulting book,* [The Prediction Revo",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247950054&idx=5&sn=672a386680f27cba2e8a1409999fe1f2",
+      "published_at": "2026-11-30T05:10:00.000Z",
+      "summary": "关注前沿科技 2026-11-30 13:10 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "来现场见｜最新嘉宾阵容！MEET2027带你看懂明年AI风向！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247950054&idx=4&sn=30290e9e030247edaa3f424d63756f04",
+      "published_at": "2026-11-30T05:10:00.000Z",
+      "summary": "关注前沿科技 2026-11-30 13:10 北京\n\n12.9 北京，来MEET2027现场\n\n##### MEET组委会 发自 凹非寺 量子位 | 公众号QbitAI\n\n2026年，AI领域最显著的变化发生在交付现场：模型开始接手任务，机器人离开舞台走进产线，智能体被嵌进组织的日常流程。这些事分散在不同行业与场景里，我们却从中看到了同一条线索。\n\n12月9日，量子位主办的 MEET2027智能未来大会 将在北京·金茂万丽酒店举行。 学术、产业、投资 不同方向上的一线实践者，将在这里共同来回答：当AI从模型能力变成可交付的系统产出，是谁在把它送进真实场景，又是谁在底层为它提供支撑？\n\n来ME",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "悬案告破！HungerG真身曝光：阶跃Step 5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=2&sn=1bc55009c5868d106d62df6a709f4f48",
+      "published_at": "2026-11-30T04:39:00.000Z",
+      "summary": "ASI启示录 2026-11-30 12:39 北京\n\n全网猜了一周的「AI 圈最大悬案」，今天，终于破案了。\n\n### **新智元报道**\n\n全网猜了一周的「AI 圈最大悬案」，今天，终于破案了。\n\n11 月 30 日，阶跃星辰官方放出一支 15 秒预热片，配文只有短短一句：\n\nHungerG, step into the light. Step 5 is coming.\n\n一周前，一个叫 HungerG 的神秘模型从天而降。\n\n悄无声息地空降了 Qoder 和 OpenCode 两大 AI 编程平台。\n\n没开直播，没发战报，连爹妈是谁都没写，上来就甩出 **「100 万上下文、原生多模态、",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "打穿谷歌Genie 4！成立4个月的中国黑马亮出「真」物理世界模拟器",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=1&sn=a09a0bef749416bd94dc4f618ff7d4b8",
+      "published_at": "2026-11-30T04:39:00.000Z",
+      "summary": "ASI启示录 2026-11-30 12:39 北京\n\n### **新智元报道**\n\n盯住夹爪之间那个棕色的裤子。\n\nA、B两段里，一段是真机实拍，另一段是模型根据同一张起始画面和同一组机械臂动作推演的。\n\n你猜哪段是真的？\n\n左边的预测里，连布上的褶子都是电脑算出来的。\n\n要是电脑也能算出人形机器人迈一步会不会摔，机器人就能先在电脑里练走路了。\n\n一个月前，UC 伯克利的 SuperMimic 把具身智能圈炸醒了——\n\n仅用一个可微神经模拟器，就把人形机器人全身控制的训练从 128 张 GPU 跑 7 天砍到 1 张 H100 跑 3 小时， **GPU 算力消耗骤降超过 1000 倍。**",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-09-23",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜集中在智能体基础设施与编排运行时，多个项目围绕 AI 代理工具链展开。",
+  "items": [
+    {
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "面向投资银行、股票研究、私募股权和财富管理等最常见金融服务工作流的参考智能体、技能与数据连接器。",
+      "language": "Python",
+      "stars_today": 438,
+      "stars_total": 36309
+    },
+    {
+      "repo": "agent-substrate/substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate：核心系统。",
+      "language": "Go",
+      "stars_today": 245,
+      "stars_total": 2957
+    },
+    {
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "面向 AI 智能体的 Office Harness——把电子表格、文档、幻灯片、画布、关系表和 PDF 整合在同一个运行时里。",
+      "language": "TypeScript",
+      "stars_today": 255,
+      "stars_total": 15376
+    },
+    {
+      "repo": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Google 的开放智能体编排运行时。",
+      "language": "Go",
+      "stars_today": 2305,
+      "stars_total": 7555
+    },
+    {
+      "repo": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "description": "面向智能体工具的 OpenRouter。",
+      "language": "Python",
+      "stars_today": 230,
+      "stars_total": 2203
+    },
+    {
+      "repo": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "description": "用编码智能体编辑视频。",
+      "language": "Python",
+      "stars_today": 191,
+      "stars_total": 25826
+    }
+  ]
+}

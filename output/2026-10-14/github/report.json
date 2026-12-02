@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-10-14",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日上榜项目高度集中在 AI 智能体工具链与本地化大模型推理方向。",
+  "items": [
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "借助智能体对任何东西进行逆向工程，从应用行为一直深入到原生二进制文件。",
+      "language": "TypeScript",
+      "stars_today": 54679,
+      "stars_total": 206339
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio 是开源、完全本地的 ElevenLabs 替代方案——在 646 种语言中实现语音克隆、音色设计、视频配音、听写、转录和有声书创作。",
+      "language": "Python",
+      "stars_today": 1748,
+      "stars_total": 63194
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "面向 AI 编程智能体的上下文窗口优化：沙箱化工具输出（减少 98%）、持久化会话记忆，并通过 MCP + hooks 在 17 个平台上强制执行路由。",
+      "language": "TypeScript",
+      "stars_today": 969,
+      "stars_total": 28212
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid 和 Pi 的编辑级图表设计，44 种图表类型，自包含 HTML + SVG，不要阴影，不要 Mermaid 的敷衍之作。",
+      "language": "HTML",
+      "stars_today": 1815,
+      "stars_total": 54069
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "开放的智能体技能工具——npx skills",
+      "language": "TypeScript",
+      "stars_today": 190,
+      "stars_total": 34479
+    },
+    {
+      "repo": "lyogavin/airllm",
+      "url": "https://github.com/lyogavin/airllm",
+      "description": "AirLLM 用单块 4GB GPU 进行 2.8T 大语言模型推理",
+      "language": "Jupyter Notebook",
+      "stars_today": 1001,
+      "stars_total": 38303
+    }
+  ]
+}

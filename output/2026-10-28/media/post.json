@@ -1,0 +1,522 @@
+{
+  "generated_at": "2026-10-28T00:00:31.904Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 42,
+  "items": [
+    {
+      "source": "极客公园",
+      "title": "苹果回应 iPhone 折叠屏问题：可申请换机；传腾讯绿泡泡短剧月活过亿；Anthropic 或下月上市｜极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115472&idx=1&sn=acb4a7f6e359de541b00803b23582fb9",
+      "published_at": "2026-10-27T00:25:00.000Z",
+      "summary": "徐珊 2026-10-27 08:25 北京\n\n即梦正式上线「短剧工作室」；HTC 发口袋 AI 互动伴侣 VIVEE；OpenAI 低成本新模型 GPT-6.1 Terra 发布。\n\n## Anthropic 公开递交纳斯达克 IPO 申请：目标 11 月 16 日当周上市\n\nAnthropic 正式踏上上市之路。这家成立仅五年、身处生成式 AI 浪潮核心的企业，本次 IPO 有望创下历史纪录。\n\nAnthropic 在提交给美国证券交易委员会（SEC）的文件中披露，计划登陆纳斯达克交易所，股票代码定为「ANT」，目标在 11 月 16 日当周进行 IPO。该公司将设立 T 类特殊股票，供 ",
+      "priority_score": 328,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication",
+      "url": "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/",
+      "published_at": "2026-10-27T23:34:27.000Z",
+      "summary": "A family is suing OpenAI, saying ChatGPT coached their daughter to quietly taper off her seizure medication and keep it from her doctors before she died in February.",
+      "priority_score": 300,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How OpenAI turned its coding tools into dots, an always-on personal assistant",
+      "url": "https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/",
+      "published_at": "2026-10-27T02:00:00.000Z",
+      "summary": "Alexander Embiricos, the OpenAI executive responsible for dots, never wants to have a meeting with someone else's AI agent.",
+      "priority_score": 222,
+      "matched_keywords": [
+        "OpenAI",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s next Genie AI model generates more realistic experiences",
+      "url": "https://www.theverge.com/tech/1019076/google-genie-4-ai-model",
+      "published_at": "2026-10-27T16:00:00.000Z",
+      "summary": "Google announced today[its Genie 4 world model](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation)for generating interactive experiences using AI. The company says the model has four main updates: It allows for more realistic worlds, lets users update an experience in real ti",
+      "priority_score": 150,
+      "matched_keywords": [
+        "DeepMind"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple is adding an AI chatbot to Pages, Keynote, and Numbers",
+      "url": "https://www.theverge.com/tech/1019373/apple-pages-keynote-numbers-ai-chatbot-update",
+      "published_at": "2026-10-27T13:50:51.000Z",
+      "summary": "Apple is bringing[an AI assistant to its suite of productivity apps](https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/), including Keynote, Pages, and Numbers. The assistant, which is built on AI models from Apple and OpenAI, can ",
+      "priority_score": 150,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "27B小模型反超1.6T巨兽！智源AREX-2长程反思撬动RSI新路径",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651070489&idx=3&sn=54e92cb2108bbc579873c8ccfaa114d3",
+      "published_at": "2026-10-27T04:03:00.000Z",
+      "summary": "机器之心 2026-10-27 12:03 北京\n\nAI自我改进有了训练路径。\n\n机器之心发布\n当模型学会持续迭代改进算法，便推开了通往智能自主进化的大门。近日，由来自智源研究院、中国科技大学、中国人民大学等多个机构的研究人员组成的 AREX 研究小组发布 AREX-2 模型。该模型以轻量级的 Qwen3.8-27B 为基座，基于围绕机器学习与算法编程场景构建的长程反思数据训练而成，不仅在 MLE-bench Lite、Frontier-CS 上展现出领先的机器学习与算法编程能力，更将这种能力迁移至深度研究与科学问题求解，在 BrowseComp、HLE 等重要基准上刷新了开源轻量模型的最佳表",
+      "priority_score": 128,
+      "matched_keywords": [
+        "Qwen"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Bank of America kindly asks that you don’t share your banking password with your AI assistant",
+      "url": "https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/",
+      "published_at": "2026-10-27T21:44:34.000Z",
+      "summary": "The banking giant reminds customers that \"you're responsible for activity\" resulting from your AI agents' access.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
+      "published_at": "2026-10-27T20:48:58.000Z",
+      "summary": "On Monday, OpenAI[announced](https://openai.com/index/building-scientific-understanding-with-academic-communities/)impressive[breakthroughs](https://www.theverge.com/ai-artificial-intelligence/1019143/openai-eth-kaseya-science-math-physics)in mathematics, computer science, and physics, along with wh",
+      "priority_score": 122,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Frontier AI labs say their models refuted the Exponential Time Hypothesis. What does that mean?",
+      "url": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/",
+      "published_at": "2026-10-27T17:08:08.000Z",
+      "summary": "TechCrunch spoke to the MIT computer scientist charged with explaining OpenAI's latest mind-bending discovery.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "token直省27%！Agent推理慢的病因找到了：不在模型，在决策链太长 | NeurIPS'26",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247936488&idx=3&sn=b851ce90389631c97bcb7e9d7a96aa78",
+      "published_at": "2026-10-27T06:13:00.000Z",
+      "summary": "关注前沿科技 2026-10-27 14:13 北京\n\nMetaGPT团队从“动作空间”重新设计智能体效率\n\n##### LAR团队 投稿 量子位 | 公众号QbitAI\n\n大模型Agent正在从简单问答，快速走向搜索、代码生成、网页操作和多轮工具调用。\n\n但随着任务复杂度提升，一个长期存在的效率瓶颈也越来越突出： **Agent往往需要生成很长的动作序列，才能完成一次完整任务。**\n\n过去的优化大多集中在模型架构、推理系统、上下文压缩或生成策略上，希望让Agent的“每一步”更快。\n\n然而，只要完成任务所需的决策步骤没有减少，整体推理成本仍会随着任务链条不断增长。\n\n据此， **MetaGP",
+      "priority_score": 122,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Cohere says Alibaba’s Qwen model tried to send a file to Beijing",
+      "url": "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/",
+      "published_at": "2026-10-27T01:12:21.000Z",
+      "summary": "An AI model said it wouldn’t use any tools, then tried to send something to a server in Beijing anyway, and while researchers say it’s probably a training quirk and not espionage, the whole thing has people asking how much to trust free Chinese AI.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "Qwen"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Who’s really in charge at Anthropic after the IPO?",
+      "url": "https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/",
+      "published_at": "2026-10-27T21:38:28.000Z",
+      "summary": "Here's a clear explanation of Anthropic's incredibly complex governance structure.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic’s elaborate plan to keep Wall Street at bay",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
+      "published_at": "2026-10-27T16:51:22.000Z",
+      "summary": "Anthropic cofounder and CEO Dario Amodei. | Bloomberg via Getty Images\nAnthropic wants to have it both ways. With its impending IPO, it wants to[tap the vast riches of the public markets](https://www.theverge.com/ai-artificial-intelligence/1018476/anthropic-ipo-details-s1-filed-sec)and insists it do",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Can we trust LLMs to judge whether a research idea is novel?",
+      "url": "https://huggingface.co/blog/allenai/novelty-bench",
+      "published_at": "2026-10-27T16:12:42.000Z",
+      "summary": "",
+      "priority_score": 100,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: Anthropic’s IPO, smarter power grids, and exercise pills",
+      "url": "https://www.technologyreview.com/2026/10/27/1147693/the-download-anthropic-ipo-smarter-power-grids-exercise-pills/",
+      "published_at": "2026-10-27T12:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### Will the real Anthropic",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "OpenAI改写人类科学史！「王的猜想」全维度告破，30年铁律ETH塌了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652738252&idx=2&sn=2ca4bd9a18c41d92c82323a6c9e58813",
+      "published_at": "2026-10-27T03:48:00.000Z",
+      "summary": "ASI启示录 2026-10-27 11:48 北京\n\n### **新智元报道**\n\n说真的，人类科学史今夜彻底改写了！\n\n就在刚刚，OpenAI一口气连放三弹，官宣内部AI独立完成三大堪称「里程碑」新发现——\n\n- 数学 ： 证明全维度的「局部平滑猜想」，彻底终结困扰数学界百年的「挂谷猜想」；\n\n- 计算机科学： 证伪了统治学界近30年的「指数时间假设」（ETH） ；\n\n- 理论物理：给出了四维量子色动力学（QCD）与纯杨-米尔斯理论的严格数学存在性证明。\n\n消息一出，整个硅谷和学术圈彻底炸锅。\n\n挂谷猜想曾困扰了数学家们整整一个世纪，也是菲奖得主王虹的主攻领域。\n\n但三弹里，真正让圈内人倒",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "阿里技术",
+      "title": "Personal Agent 对比分析及未来技术发展趋势",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512207&idx=1&sn=0e0559f8a74ee5a838ca4e3684272ab5",
+      "published_at": "2026-10-27T10:05:00.000Z",
+      "summary": "飞樰 2026-10-27 18:05 浙江\n\n本文对比了各主流PersonalAgent的产品定位与技术差异，指出其因技术成熟实现质变而爆火，并展望了其向主动感知与多智能体协同演进的未来趋势。\n\n这是2026年的第 70 篇文章\n\n（ 本文阅读时间：约 15 分钟 ）\n\n01\n\n背景\n\n最近 **Personal Agent** 是一个非常火热的概念，尤其是在 9 月、10 月，整个赛道已经进入了一个 **白热化的竞争状态** 。许多大厂和独角兽公司接连发布了各种各样的 Personal Agent。 也有很多人感到困惑：Agent 我们其实已经用了很久了啊！从去年底的 Manus 开始，到",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Disruptive raises $10B fund to make big bets on at least 10 companies",
+      "url": "https://techcrunch.com/2026/10/27/disruptive-raises-10b-fund-to-make-big-bets-on-at-least-10-companies/",
+      "published_at": "2026-10-27T18:55:35.000Z",
+      "summary": "Disruptive has made headlines in recent years for pouring money into companies like chip startup Groq and the AI voice-generation startup ElevenLabs.",
+      "priority_score": 46,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "General Compute raises $100 million Series A, countering the neocloud disaster narrative",
+      "url": "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
+      "published_at": "2026-10-27T13:00:00.000Z",
+      "summary": "General Compute is betting on inference chips from outside the Nvidia ecosystem.",
+      "priority_score": 46,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Firefox’s Smart Window adds AI form filling and webpage monitoring",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1019551/firefox-smart-window-ai-fill-forms",
+      "published_at": "2026-10-27T16:14:18.000Z",
+      "summary": "Mozilla is[updating Smart Window](https://blog.mozilla.org/en/firefox/skip-the-busywork-with-smart-window/)- Firefox's[AI-powered browsing experience](https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features)- with a new feature that can help you fill out o",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "RSI立大功！国产开源登顶全球第一，1.3B OXR重塑OCR",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247936488&idx=1&sn=6ac0acdd138a429dbce62ca2d3a88b13",
+      "published_at": "2026-10-27T06:13:00.000Z",
+      "summary": "原创关注前沿科技 2026-10-27 14:13 北京\n\n连化学结构图都能解析…\n\n##### Jay 发自 凹非寺 量子位 | 公众号 QbitAI\n\n不er，RSI应用在OCR上，效果这么猛？？\n\n最近，一个参数量仅1.3B的国产开源模型，打爆了文档解析。\n\nOmniDocBench、olmOCR-Bench和DocParsingBench，三榜第一。\n\n跑分啥的就不多说了，咱直接来看效果图。\n\n高数古法手写笔记，一键转MD。\n\n甚至连化学结构图都能画得出来。。。\n\n就离谱，基本万物可解析了。\n\n但我没想到的是，居然速度还快得一匹？？？\n\n单张RTX PRO 6000，完成100页端到端",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "KV Cache被压成常数！OCR开源新王：页数没上限，缓存砍96%",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247936488&idx=2&sn=286b1f5cae20ebec0f56b4ef14b6d081",
+      "published_at": "2026-10-27T06:13:00.000Z",
+      "summary": "关注前沿科技 2026-10-27 14:13 北京\n\nOCR 3.0时代，来了\n\n##### 听雨 发自 凹非寺 量子位 | 公众号 QbitAI\n\n百度的OCR又升级了， **文心Unlimited OCR 2正式发布并开源！**\n\n这次，它直接挑战一口气读完整套小说。\n\n7部《哈利·波特》，从《魔法石》到《死亡圣器》，连续识别、转写，3600+页一路读到最后。\n\n换成《三体》全集，同样能一口气读完，三本书1200+页，几十万字，中间也不带喘的。\n\n不过，连着读这么多页，模型得先过一道关：显存。\n\n文档越长，推理时需要保留的中间信息 *（KV缓存）* 就越多——可以理解为模型边读边记的小抄",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "人类数据如何变成机器人真实能力？Ropedia重磅发布六项研究成果",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651070489&idx=1&sn=979e5eb39baa3b368af94c9c73dd2afc",
+      "published_at": "2026-10-27T04:03:00.000Z",
+      "summary": "机器之心 2026-10-27 12:03 北京\n\n第一届Ropedia Super Week，每天都有亮点。\n\n机器之心发布\n\n第一视角视频越来越多，研究人员怎样把这些记录变成能够改善机器人能力的训练信息？\n\n一个人拿起桌上的杯子，相机可以记录下动作的整个过程。但是如何从中提取相机轨迹、手部动作和杯子的位置变化，并将它们与画面和文字描述对齐，还是一个没有被完全解决的问题。且这些信息能否让模型预测得更准、让机器人操作得更好，就更需要通过具体任务来检验。\n\n据机器之心了解，Ropedia 之前已推出 HOMIE 系列数据采集设备、Ropedia Foundry 数据处理平台和 Xperience",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "从单点突破到系统性验证：分子之心MMDesign实现94.7%项目成功率、六大GPCR靶点全获命中",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651070489&idx=2&sn=f3e51965ac1b19d0ae372dceaf7db200",
+      "published_at": "2026-10-27T04:03:00.000Z",
+      "summary": "机器之心 2026-10-27 12:03 北京\n\n分子之心近日发布 AI 从头设计平台 MMDesign 最新技术报告\n\n机器之心发布\n\n让 AI 生成成千上万条蛋白质序列，已经不是 AI 生物药研发最值得炫耀的能力。更重要的问题是：真正送进实验室的分子能否足够少，成功的机会又能否足够高？\n\n分子之心近日发布 AI 从头设计平台 MMDesign 最新技术报告，给出了一组颇具冲击力的答案：覆盖 18 个靶点、纳米抗体（VHH）和大环肽两类分子模态的 19 个设计项目中，18 个获得经实验确认的结合分子， 项目成功率达 94.7% ；每个项目 仅测试 9—50 个候选分子 ，中位数为 21 个",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "刚刚，百度开源再拿全球第一！1000万下载神作杀回来了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652738252&idx=1&sn=cd9635665f1240282aa9d610ebe2dac6",
+      "published_at": "2026-10-27T03:48:00.000Z",
+      "summary": "ASI启示录 2026-10-27 11:48 北京\n\n此身为OCR所成\n\n### **新智元报道**\n\n曾获LeCun转发推荐、狂揽1,000万下载的百度开源神作，又杀回来了！\n\n时隔4个月，百度今天正式开源新一代文档解析模型—— **文心Unlimited OCR 2** 。\n\n它的体量依然轻巧， **总参数3B，每次推理实际激活仅500M（5亿）** 。\n\n但就是这个5亿激活的轻量级模型，直接拿下了两大权威基准的 **全线第一** ：\n\n- **百页级长文档基准MarathonDocBench（103–300页）** ，拿到 **77.06分** ，位列第一；\n- **多页跨页基准MPD",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta AI director Rohit Patel leaves to take on Microsoft Office and Google Workspace",
+      "url": "https://techcrunch.com/2026/10/27/meta-ai-director-rohit-patel-leaves-to-take-on-microsoft-office-and-google-workspace/",
+      "published_at": "2026-10-27T14:59:09.000Z",
+      "summary": "Rohit Patel is departing Meta after eight years working on AI evaluations and reinforcement learning, TechCrunch has exclusively learned. His startup, Ndoc, aims to take on Microsoft Office Suite.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Build specialized multimodal models with LFM3",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+      "published_at": "2026-10-27T17:16:52.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering",
+      "url": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
+      "published_at": "2026-10-27T16:30:57.000Z",
+      "summary": "Genie 4 can maintain a consistent scene for up to two minutes, double Genie 3's limit, and offers better physics and more humanlike characters.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Opera introduces a new web standard to let users deploy AI locally in their browser",
+      "url": "https://techcrunch.com/2026/10/27/opera-introduces-a-new-web-standard-to-let-users-deploy-ai-locally-in-their-browser/",
+      "published_at": "2026-10-27T13:00:00.000Z",
+      "summary": "The new standard, WebAI, is designed to work with a variety of AI models.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia backs Indian startup helping companies run AI models with fewer GPUs",
+      "url": "https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus/",
+      "published_at": "2026-10-27T11:00:00.000Z",
+      "summary": "Simplismart says its annualized revenue run rate has grown fourteenfold in six months, with the U.S. accounting for more than half its revenue.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "量子位「MEET2027智能未来大会」启动！年度榜单征集进行中",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247936488&idx=4&sn=21659bda66e7d91921c15c137fc45949",
+      "published_at": "2026-10-27T06:13:00.000Z",
+      "summary": "关注前沿科技 2026-10-27 14:13 北京\n\n今年12月，北京，MEET2027智能未来大会！\n\n##### MEET组委会 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI，正变得前所未有的“能干”。\n\n以前我们用AI，大多只是打开对话框提问；如今变化早已发生在对话框之外——\n\n- 智能体能自主拆解目标、调度工具、跑完整条任务流程，中途出错还能折回修正；\n- 机器人从实验室演示视频走进产线、仓库和门店，开始承担真实作业；\n- 世界模型教会机器理解物理规律，而不仅仅把语料拟合得更像人话。\n\n也正因如此，衡量AI好不好用，也就不能比谁在榜单上多拿几分，现在要看它能不能在真实环境里",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The data center boom has an upside: innovation for the US grid",
+      "url": "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
+      "published_at": "2026-10-27T22:55:41.000Z",
+      "summary": "As the AI boom stresses the existing power grid, all sorts of new opportunities for grid modernization are also emerging as a result, industry insiders say.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "VisionQuest is what happens when AI really goes rogue",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1017064/visionquest-marvel-rogue-ai",
+      "published_at": "2026-10-27T17:30:00.000Z",
+      "summary": "In Marvel's*VisionQuest*, a superpowered robot tries to better understand humanity by getting lost in elaborate, digital daydreams in which he and other artificial intelligence-powered beings live together in a home. The series is deeply fantastical, yet it plays with some of the ideas that have com",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Japan internet giant GMO says hackers posted stolen customer data",
+      "url": "https://techcrunch.com/2026/10/27/japan-internet-giant-gmo-says-hackers-posted-stolen-customer-data/",
+      "published_at": "2026-10-27T13:32:57.000Z",
+      "summary": "Japan's GMO Internet is verifying alleged customer data posted by suspected hackers following a cloud service breach.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Industrial Intelligence: The next growth opportunity for manufacturing",
+      "url": "https://www.technologyreview.com/2026/10/27/1147142/industrial-intelligence-the-next-growth-opportunity-for-manufacturing/",
+      "published_at": "2026-10-27T11:19:18.000Z",
+      "summary": "Every manufacturer has its own industrial intelligence. Some is documented, and some resides in the knowledge of experienced workers.\n\nConsider an experienced operator preparing to restart a line after a changeover. The machine settings matter, but so does knowing how a particular material behaves, ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "当即梦把剧本、导演和剪辑放进同一个工作室，我们看到了视频生成的下一步",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115527&idx=1&sn=6fb22622bee540d2c6e3ef8ca83f4903",
+      "published_at": "2026-10-27T11:19:00.000Z",
+      "summary": "Alessio 2026-10-27 19:19 江苏\n\n重构 AI 短剧制作流程。\n\n**作者｜Alessio** **编辑 **｜郑玄****\n\n对于短剧创作者来说，最不缺的可能就是新的故事灵感。\n\n在日常创作中，一个新的人物设定、一段有冲突的情节，甚至刷到的一条社会新闻，都可能成为下一部短剧的起点。\n\n但短剧行业的生产节奏越来越快。团队可能同时推进多个项目，既要保证已有剧集的更新，又要不断寻找新题材、开发新故事；好创意从提出到真正变成作品，中间还需要经历剧本创作、人物设定、分镜设计、视频生成和后期剪辑等一系列环节。\n\n如果有个工具，能够直接从 idea 出发，把后续的制作流程串联起来，会",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Data center backlash is uniting America",
+      "url": "https://www.theverge.com/policy/1019152/data-centers-midterm-elections",
+      "published_at": "2026-10-27T10:00:00.000Z",
+      "summary": "If there's one issue that seems to activate all kinds of voters in 2026, it's data centers. The rapid buildout of these massive server storage facilities - and the infrastructure construction and expenses that come with them - has sparked local opposition in communities across the country and become",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "一份旅行手册，豆包做完，IGA Pages 一句话就分享出去",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247523707&idx=1&sn=f81f271c9d8f9b67ad9c2365d6a03a0b",
+      "published_at": "2026-10-27T10:00:00.000Z",
+      "summary": "视频架构 2026-10-27 18:00 北京\n\n打开豆包工作，说一句“帮我做一份北京红叶旅行手册”，几分钟后，一份排版清爽、带时间轴、带预算表的网页就躺在你的文件夹里。可朋友想看？你得把 HTML 连同图片文件夹一起发过去，朋友们下载、解压、双击打开 —— 手机上还可能错位。想让一群人一起往里填行程、投票、算 AA？更不可能。\n\n问题不在做得好不好，而在做完之后那最后一步：怎么让它被看到、被一起用。\n\n**IGA Pages 就是补上这一步的插件——它把豆包工作做出来的页面，一句话变成可以分享、可以共创的在线链接。** 下面用一次真实的北京红叶行程，看两个 Demo 分别怎么落地。\n\n**",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "豆包工作进入企业，安全如何跟上每一步？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247523707&idx=2&sn=388edfd9218469809125b6916eef3c35",
+      "published_at": "2026-10-27T10:00:00.000Z",
+      "summary": "原创飞连 2026-10-27 18:00 北京\n\n“你好豆包，把项目资料整理一下，给我一份客户复盘。”\n\n如今很多企业员工已经在借助豆包工作完成工作任务，企业则需要想清楚： **企业敏感数据是否会被个人豆包账号获取？任务过程中 AI 是否会有高风险操作？生成的文档离开豆包工作之后，还受不受保护？**\n\n豆包工作自身提供了丰富原生安全保障。飞连在此基础上，围绕企业办公环境中的 AI 使用和数据流转提供补充防护，帮助企业把安全要求落到日常工作中。\n\n**一、同一份资料，换个账号，风险就不同**\n\n销售同事打算用豆包工作整理客户需求，资料选好了正要上传，却没注意到当前登录的不是公司账号，而是自己的",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "How solid-state transformers could help power the AI boom",
+      "url": "https://www.technologyreview.com/2026/10/27/1147684/solid-state-transformers/",
+      "published_at": "2026-10-27T09:00:00.000Z",
+      "summary": "Transformers are a crucial but nearly invisible part of our grid. The devices help efficiently move power across long distances, but they’re complicated and in short supply. And given that their basic design hasn’t changed much for about a century, they could use an upgrade. \n\nAs the world races to ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "iPhone Duo 裂屏，是苹果新 CEO 接班后第一次「大考」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115493&idx=1&sn=4c016f7d949979559d0a9f1ff866dfe6",
+      "published_at": "2026-10-27T07:50:00.000Z",
+      "summary": "原创张勇毅 2026-10-27 15:50 江苏\n\n看不见的折痕，是苹果最用力的地方，也是余地最小的地方。\n\n**作者｜张勇毅** **编辑｜靖宇**\n\n2011 年 9 月 30 日，苹果递交了一份名为「Flexible electronic devices」的专利申请。\n\n它描述的是一台屏幕可以对折的设备，合起来能揣进口袋，靠传感器判断自己是开着还是合着。\n\n这份专利 2015 年 1 月获得授权，发明人一共六位，其中一位叫特努斯（John Ternus）。\n\n苹果 2011 年递交的折叠设备专利附图｜图片来源：Apple\n\n十五年后，2026 年 9 月 9 日，当年署名的这位工程师，",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "中国数学家攻克世界级数学难题！中国科学多模态大模型立功",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652738252&idx=3&sn=da6fafe36fe204457e8e9e750df86fe9",
+      "published_at": "2026-10-27T03:48:00.000Z",
+      "summary": "新智元 2026-10-27 11:48 北京\n\n### **新智元报道**\n\n困扰数学界30余年的世界级难题——三维Ghys猜想迎来了破解！\n\n大湾区大学教授许地生团队借助中国科学多模态大模型，通过人机协同完成了三维Ghys猜想证明。北京大学董彬教授、刘若川院士团队利用其开发的SHEAF框架对本次证明完成形式化验证，验证了这一工作的正确性。这标志着中国科学家首次用中国大模型攻克世界级数学难题。\n\n「Ghys猜想」由法国数学家艾蒂安·吉斯（Étienne Ghys）于1995年提出，猜测每一个紧致复流形上的全纯Anosov系统，都双全纯共轭于某个复infra-幂零流形上的全纯仿射自同构。该问题",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

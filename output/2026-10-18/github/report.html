@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Github 趋势</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #111827;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #91caff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #cfe2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #e9f2ff 0%, #f6f9ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #d6e4ff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #d6e4ff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #91caff 88%, white) 0%,
+      color-mix(in srgb, #91caff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #d6e4ff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">GitHub Trending Snapshot</p>
+        </div>
+        <p class="date-chip">OCT 18, 2026</p>
+      </div>
+      <h1 class="hero-title">Github 趋势</h1>
+      <p class="hero-summary">今日最热方向是围绕 Claude Code 等编程智能体的技能、记忆、编排与配套工具生态。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">anthropics/claude-plugins-official</span>：Anthropic 官方维护的高质量 Claude Code 插件目录。
+          </p>
+          <p class="item-metric">⭐ +1.4K today · 41.7K total</p>
+          <a class="item-link" href="https://github.com/anthropics/claude-plugins-official">https://github.com/anthropics/claude-plugins-official</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">MadsLorentzen/ai-job-search</span>：在你的机器上运行求职流程的 AI 求职申请框架，基于 Claude Code：评估职位、定制简历、撰写求职信、准备面试，Fork 后即可完全掌控。
+          </p>
+          <p class="item-metric">⭐ +1.4K today · 50.4K total</p>
+          <a class="item-link" href="https://github.com/MadsLorentzen/ai-job-search">https://github.com/MadsLorentzen/ai-job-search</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">JavaScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">affaan-m/ECC</span>：面向 Claude Code、Codex、Opencode、Cursor 等的智能体运行框架性能优化系统，涵盖技能、本能、记忆、安全与研究优先开发。
+          </p>
+          <p class="item-metric">⭐ +1.1K today · 282.5K total</p>
+          <a class="item-link" href="https://github.com/affaan-m/ECC">https://github.com/affaan-m/ECC</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">HKUDS/CLI-Anything</span>：“CLI-Anything：让所有软件都成为智能体原生应用”——CLI-Hub：https://clianything.cc/
+          </p>
+          <p class="item-metric">⭐ +574 today · 54.0K total</p>
+          <a class="item-link" href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">K-Dense-AI/scientific-agent-skills</span>：把任何 AI 智能体变成 AI 科学家；面向科学的头号 Agent Skills 库，全球 25 万+ 科学家在用，提供 177 个即用型经验证技能和 100+ 科学数据库，覆盖生物、化学、医学与药物发现，兼容 Cursor、Claude Code、Codex、Pi、Antigravity 及开放 Agent Skills 标准。
+          </p>
+          <p class="item-metric">⭐ +878 today · 52.2K total</p>
+          <a class="item-link" href="https://github.com/K-Dense-AI/scientific-agent-skills">https://github.com/K-Dense-AI/scientific-agent-skills</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">Rust</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">akitaonrails/ai-memory</span>：为智能体编程 CLI 提供长期记忆，并方便在不同智能体供应商之间交接。
+          </p>
+          <p class="item-metric">⭐ +178 today · 9.9K total</p>
+          <a class="item-link" href="https://github.com/akitaonrails/ai-memory">https://github.com/akitaonrails/ai-memory</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">Kotlin</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">android/skills</span>：Android 官方维护的 AI 优化模块化指令与资源库，帮助智能体更好地理解并执行 Android 开发最佳实践；其中的 skills 遵循开放标准，以 SKILL.md 文件为 LLM 提供任务规范与专业领域工作流信息。
+          </p>
+          <p class="item-metric">⭐ +355 today · 8.4K total</p>
+          <a class="item-link" href="https://github.com/android/skills">https://github.com/android/skills</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">stablyai/orca</span>：Orca 是使用智能体集群（如 Grok Bot、Claude Code）的工作场所：用你自己的订阅运行任意编程智能体，支持桌面端、移动端和远程运行时。
+          </p>
+          <p class="item-metric">⭐ +830 today · 95.4K total</p>
+          <a class="item-link" href="https://github.com/stablyai/orca">https://github.com/stablyai/orca</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">anthropics/claude-code</span>：Claude Code 是一款住在终端里的智能体编程工具，能理解你的代码库，并通过自然语言命令执行日常任务、解释复杂代码、处理 Git 工作流，帮你更快写代码。
+          </p>
+          <p class="item-metric">⭐ +179 today · 151.7K total</p>
+          <a class="item-link" href="https://github.com/anthropics/claude-code">https://github.com/anthropics/claude-code</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">Python</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">debpalash/VoiceStudio</span>：VoiceStudio 是开源、完全本地的 ElevenLabs 替代品——支持语音克隆、语音设计、视频配音、听写、转写和有声书创作，覆盖 646 种语言。
+          </p>
+          <p class="item-metric">⭐ +2.1K today · 73.3K total</p>
+          <a class="item-link" href="https://github.com/debpalash/VoiceStudio">https://github.com/debpalash/VoiceStudio</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">11</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">anomalyco/opencode</span>：开源编程智能体。
+          </p>
+          <p class="item-metric">⭐ +438 today · 215.3K total</p>
+          <a class="item-link" href="https://github.com/anomalyco/opencode">https://github.com/anomalyco/opencode</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">12</span>
+            <span class="item-badge">TypeScript</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ruvnet/ruflo</span>：🌊 最初的智能体运行框架：部署智能多玩家集群、协调自主工作流、构建对话式 AI 系统；具备自适应记忆、自学习智能、联邦、向量 RAG 集成，并原生集成 Claude Code / Codex / Hermes 等。
+          </p>
+          <p class="item-metric">⭐ +420 today · 76.1K total</p>
+          <a class="item-link" href="https://github.com/ruvnet/ruflo">https://github.com/ruvnet/ruflo</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-info">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">13</span>
+            <span class="item-badge">Rust</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">xerj-org/xerj</span>：XERJ 是 AI 搜索数据的新方式：autoindex 能力让智能体无需 grep 和 sed 的 token 浪费就能了解你的数据；一条命令即可索引代码、文档、日志和 PDF，用于搜索、RAG、安全审计与智能体记忆，token 消耗比 grep 少 40 倍；兼容 Elasticsearch，现有客户端可直接使用。
+          </p>
+          <p class="item-metric">⭐ +1.2K today · 7.8K total</p>
+          <a class="item-link" href="https://github.com/xerj-org/xerj">https://github.com/xerj-org/xerj</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

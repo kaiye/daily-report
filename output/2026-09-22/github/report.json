@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-09-22",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期 GitHub 热门项目主要围绕智能体（Agent）基础设施与 AI 应用开发展开。",
+  "items": [
+    {
+      "repo": "BuilderIO/agent-native",
+      "url": "https://github.com/BuilderIO/agent-native",
+      "description": "构建智能体应用的框架。",
+      "language": "TypeScript",
+      "stars_today": 607,
+      "stars_total": 5877
+    },
+    {
+      "repo": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "通过开源驱动、跨操作系统集群，以及用于训练、评估和数据生成的基准来扩展 computer-use 2.0。",
+      "language": "HTML",
+      "stars_today": 609,
+      "stars_total": 25683
+    },
+    {
+      "repo": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "description": "为智能体编码 CLI 提供长期记忆，并便于在不同智能体厂商之间交接的解决方案。",
+      "language": "Rust",
+      "stars_today": 167,
+      "stars_total": 7660
+    },
+    {
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "description": "为开发者及其智能体提供安全的环境。",
+      "language": "Go",
+      "stars_today": 460,
+      "stars_total": 16411
+    },
+    {
+      "repo": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services",
+      "description": "面向投资银行、股票研究、私募股权和财富管理等最常见金融服务工作流的参考智能体、技能与数据连接器。",
+      "language": "Python",
+      "stars_today": 424,
+      "stars_total": 35808
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip：AI 驱动的视频剪辑与高光生成，一款智能高光提取与剪辑的二创工具。",
+      "language": "Python",
+      "stars_today": 250,
+      "stars_total": 8213
+    },
+    {
+      "repo": "Crosstalk-Solutions/project-nomad",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "description": "Project NOMAD 是一个离线优先的知识与教育服务器，在自有硬件上运行维基百科、数千本书籍、课程、地图以及可选的本地 AI，无需联网。",
+      "language": "TypeScript",
+      "stars_today": 394,
+      "stars_total": 37845
+    }
+  ]
+}

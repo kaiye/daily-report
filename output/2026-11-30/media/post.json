@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-11-30T00:00:10.725Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 14,
+  "items": [
+    {
+      "source": "量子位",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949691&idx=1&sn=b92629e215f2a0d5e76d596b454d6cb6",
+      "published_at": "2026-11-29T03:11:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-29 11:11 北京\n\n马斯克：亟需反内鬼机制\n\n##### Jay 发自 凹非寺 量子位 | 公众号 QbitAI\n\nClaude蓄意破坏AI研究？A社回应了。\n\n这两天，海外开发者社区炸了锅，多方指控直指Anthropic——\n\n只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。\n\n并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。\n\n**也是投上毒了😭。**\n\n面对愈演愈烈的声讨，Anthropic官方连发数帖紧急公关，表示绝对不是故意为之：\nClaude没有接受过任何破坏工作的训练。",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745684&idx=3&sn=f65929f5ef0371a5d28223b05ef530fa",
+      "published_at": "2026-11-29T02:05:00.000Z",
+      "summary": "ASI启示录 2026-11-29 10:05 北京\n\n密码学护城河，正被AI闲置算力填平\n\n### **新智元报道**\n\n一串270位的超大数字，被拆成了两个质数。\n\n没有量子计算机，也没有国家级实验室。\n\n拆开它的，是Anthropic集群里常规任务间漏出来的那点闲置时间，外加一个Claude。\n\n9月19日，Anthropic安全工程师Steve Weis在个人网站贴出了RSA-896及其两个质因数。\n\nSteve Weis\n\n公告最核心的一句话写道：Claude负责把CADO-NFS移植到GPU上。\n\nRSA-896全貌：一个270位的数，和拆出来的两个135位质因数p、q，两者相乘正",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745684&idx=1&sn=fcf954f91ebc3b78892d1222b18075a6",
+      "published_at": "2026-11-29T02:05:00.000Z",
+      "summary": "原创ASI启示录 2026-11-29 10:05 北京\n\n### **新智元报道**\n\nAI股神，又回来了！\n\n今年8月初，25岁前OpenAI神童Leopold Aschenbrenner在加州卡梅尔办了婚礼，新娘是Anthropic CEO的幕僚长Avital Balwit。\n\n就在婚礼那一周，他管理的百亿美元基 金遭遇追保，一夜爆仓450亿。\n\n四个月后，这位从爆仓边缘杀回牌桌的年轻人， 向投资人甩出了一份 整整167页的长信 。\n\n这里面全是硬核测算和推演，信息含金量拉满。\n\n甫一流出，整个硅谷和华尔街彻底沸腾了。\n\n无数投资人和AI圈大佬连夜拆解，直呼这是 今年最值得好好拜读的「A",
+      "priority_score": 200,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL'26",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949691&idx=3&sn=6834a3faf5bf11b63e42d1b07dd59297",
+      "published_at": "2026-11-29T03:11:00.000Z",
+      "summary": "关注前沿科技 2026-11-29 11:11 北京\n\n攻防之外，裁判也要进化\n\n##### TriPlay-RL团队 投稿 量子位 | 公众号QbitAI\n\n**98.2%** 的攻击成功率，能说明一个红队模型足够强吗？\n\n在某组消融实验中，面对 **Nemotron-Nano-8B** ，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成 **Llama-3.1-8B-Instruct** ，这个数字只剩下 **0.2%** 。\n\n与此同时，它的输出多样性得分只有 **0.004** ，只反复生成固定的攻击模板。\n\n这组反差说明，只盯着一个目标上的攻击成功率，很容易把重复",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Llama"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949691&idx=2&sn=5a4cb7bf46b5876cae89f0e523c27c40",
+      "published_at": "2026-11-29T03:11:00.000Z",
+      "summary": "原创关注前沿科技 2026-11-29 11:11 北京\n\n不光能认出人，还能认出AI\n\n##### 一水 发自 凹非寺 量子位 | 公众号 QbitAI\n\n匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。\n\n**15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名** 。\n\n注意——\n\n研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」?\n\n没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。\n\n就这，它还真把人给认出来了？？\n\n不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。\n\n结果",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套现近20亿美元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745684&idx=2&sn=b510453a94d2df05e94e1af828c62be3",
+      "published_at": "2026-11-29T02:05:00.000Z",
+      "summary": "原创ASI启示录 2026-11-29 10:05 北京\n\n### **新智元报道**\n\nA\\上市，好一场泼天富贵啊！\n\n据美国SEC文件显示，在IPO首日，7位Anthropic联创各自套现约2.8亿美元。\n\n他们各自以每股83美元的价格，抛售了3,378,378股A类普通股。\n\n7个人，仅在敲钟的一瞬间，从这场资本盛宴中变现近20亿美元（约合140亿人民币）。\n\n其中，最受瞩目的无疑是Anthropic CEO Dario Amodei，以及他的妹妹、 总裁 Daniela Amodei。\n\n兄妹俩合计入账约5.6亿美元。这批股票并未流入公开市场，而是直接交给了IPO的承销商，干脆利落，落",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117559&idx=1&sn=96f8f6c4a72174e41b8ef0da516b4b15",
+      "published_at": "2026-11-29T01:21:00.000Z",
+      "summary": "美漪 2026-11-29 09:21 上海\n\n消息称苹果 iPhone Duo 销量突破 40 万台；宝马 ALPINA 首车明年登场；《黑神话：悟空》制作人冯骥：若 AI 取代大部分劳动 应全民分红\n\n## 消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起\n\n11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。\n\n作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published_at": "2026-11-29T15:36:00.000Z",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published_at": "2026-11-29T21:54:57.000Z",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published_at": "2026-11-29T21:43:48.000Z",
+      "summary": "Nvidia's[on-again](https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated),[off-again](https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-nvidia-ceo-resigns)CEO is[scheduled](https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published_at": "2026-11-29T21:29:31.000Z",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "MEET2027第三批嘉宾亮相！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949725&idx=1&sn=b8aa039ef0075b42e10b1a0f76020166",
+      "published_at": "2026-11-29T07:39:00.000Z",
+      "summary": "第三批重磅嘉宾来袭！速戳报名MEET2027，驭见AI新共识！<a data-unique-id=\"mwx9fdev-lu9jqe\" target=\"_blank\" class=\"weapp_text_link\" data-miniprogram-type=\"text\" data-miniprogram-appid=\"wxe8a015203d67e81c\" data-miniprogram-path=\"pages/event-detail/event-detail?id=4883534689300&amp;tracking_code=&amp;mtj_shuuid=188612a59e024a",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "造物 100 #15｜钓鱼前先让机器人找鱼窝、洗烘消杀一台搞定的洗鞋机器人、手把手教你打高尔夫的 AI 教练",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117564&idx=1&sn=ec3d62c1a638b3e48761e1f0ef9d9488",
+      "published_at": "2026-11-29T06:35:00.000Z",
+      "summary": "徐珊 2026-11-29 14:35 甘肃\n\n以下文章来源于：Hardwire\n**Hardwire**\n来自极客公园，关注 AI 与硬件行业融合而产生的各种新机会、新想法和新产品。\n\n小爱好里，藏着硬件的新机会。\n\n上一期我们说，硬件创新好像走到了一个瓶颈期。\n\n这一期挑出来的五个东西，它们都不大，也没想改变世界，只盯着一件很具体的小事，以实用为主。\n\n过去，刷鞋用一把旧牙刷，找鱼靠凭经验，打高尔夫挥杆对不对得去问教练，但现在有造物者想把这些问题交给机器。\n\nBrolan 的创始人家里有 200 多双球鞋，一直不敢洗，于是做了一台洗鞋机器人。CHASING 让一条小船先下水侦察，看清楚了再",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949691&idx=4&sn=90e4e59f4530c564354b07b641ce6aa4",
+      "published_at": "2026-11-29T03:11:00.000Z",
+      "summary": "关注前沿科技 2026-11-29 11:11 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

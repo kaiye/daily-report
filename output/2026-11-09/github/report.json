@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-11-09",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热度集中在面向 AI 智能体的配套工具链，从浏览器自动化、技能仓库到上下文压缩与 GPU 管理平面均有上榜。",
+  "items": [
+    {
+      "repo": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke",
+      "description": "NVIDIA Kubernetes Engine（NVKE），裸金属上 GPU Kubernetes 的管理平面。",
+      "language": "Go",
+      "stars_today": 345,
+      "stars_total": 834
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "开源版 Grok Bot 替代方案，自带可供机器人操作的虚拟机。",
+      "language": "TypeScript",
+      "stars_today": 1439,
+      "stars_total": 18215
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "面向 AI 智能体的浏览器自动化 CLI。",
+      "language": "Rust",
+      "stars_today": 815,
+      "stars_total": 47559
+    },
+    {
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "完全可定制、为智能体准备就绪的开源设计系统。",
+      "language": "TypeScript",
+      "stars_today": 875,
+      "stars_total": 16659
+    },
+    {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Agent Skills 的公开仓库。",
+      "language": "Python",
+      "stars_today": 792,
+      "stars_total": 189605
+    },
+    {
+      "repo": "ranxianglei/billion-context",
+      "url": "https://github.com/ranxianglei/billion-context",
+      "description": "上下文压缩插件，支持长达数月、数十亿 token 的单次会话，100K 小窗口也够用，还能省下 5 倍 token。",
+      "language": "TypeScript",
+      "stars_today": 460,
+      "stars_total": 5121
+    }
+  ]
+}

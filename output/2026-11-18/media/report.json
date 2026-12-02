@@ -1,0 +1,71 @@
+{
+  "report_date": "2026-11-18",
+  "section": "media",
+  "title": "媒体资讯",
+  "summary": "今日AI动态聚焦模型能力向机器人控制、科学发现与办公任务加速落地，同时安全风险、算力成本与头部公司资本动作成为并行主线。",
+  "items": [
+    {
+      "source": "新智元",
+      "title": "研究称GPT等模型可零样本控制机械臂，但存在严重安全隐患",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652743616&idx=3&sn=64e09d3633f69f3da34221ae4288b037",
+      "published_at": "2026-11-17T04:33:00.000Z",
+      "summary": "多模态基础模型正被用作机器人的“大脑”，但在“把手机放进碗里”等测试中，GPT、Claude等模型暴露出可能把菜刀悬在人手上或把手机丢进水里的危险操作。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Proton推出注重隐私的ChatGPT与Claude替代品Lumo桌面版",
+      "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
+      "published_at": "2026-11-17T17:32:25.000Z",
+      "summary": "Lumo桌面应用覆盖Windows、Mac和Linux，可跨文件和已连接应用自动执行任务，并提供细粒度权限控制供用户限定AI可访问的内容。"
+    },
+    {
+      "source": "新智元",
+      "title": "开源决策模型登顶全球榜首，称反超谷歌王牌模型并全尺寸开源",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652743616&idx=1&sn=4bcf52a08587a6397951ba4bb3ac29c9",
+      "published_at": "2026-11-17T04:33:00.000Z",
+      "summary": "在Anthropic IPO材料曝出算力缺口、长链推理与浏览器操作成本高企的背景下，一款“不写字、只判断”的决策模型以全尺寸开源拿下全球榜首。"
+    },
+    {
+      "source": "机器之心",
+      "title": "千万Token场景下，新稀疏注意力方法比DeepSeek式方案再快22倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074900&idx=2&sn=9e3dc407e5451c7ff8aef36fd598f6ce",
+      "published_at": "2026-11-17T03:38:00.000Z",
+      "summary": "在百万Token上下文成为标配后，研究者提出稀疏注意力新解法，称在千万Token下注意力层最高提速72倍，且比DeepSeek式稀疏注意力再快22倍。"
+    },
+    {
+      "source": "新智元",
+      "title": "物理学家称GPT-6 Astra主导完成粒子物理标准模型候选格点定义",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652743616&idx=2&sn=f7767d6988b23444fab741b82f050222",
+      "published_at": "2026-11-17T04:33:00.000Z",
+      "summary": "OpenAI科学博客首篇客座文章介绍，物理学家Nathaniel Craig与GPT-6 Astra合作，为悬置50多年的粒子物理标准模型给出候选格点定义，并由Astra主导写出详细证明。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "谷歌将Spark AI智能体重命名为Tasks并免费开放",
+      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
+      "published_at": "2026-11-17T18:58:01.000Z",
+      "summary": "该功能此前名为Spark，现可在Gemini中从“Chat”切换到“Tasks”，谷歌同时取消使用费用。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "DeepMind分拆的AI药物发现公司Isomorphic Labs完成50亿美元C轮融资",
+      "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
+      "published_at": "2026-11-17T14:50:58.000Z",
+      "summary": "这家从谷歌DeepMind分拆出来的AI药物发现平台称，新资金将用于把候选药物推进到临床试验阶段。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic IPO后亚马逊与谷歌合计持股将接近30%",
+      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+      "published_at": "2026-11-17T22:29:05.000Z",
+      "summary": "其中亚马逊持股略低于15%并保留大幅增持选择权，谷歌以近14%紧随其后。"
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "腾讯开源云端自进化研发平台LoopForge",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808207&idx=1&sn=2e8dc64891bdc8488ea11e48c33711b4",
+      "published_at": "2026-11-17T09:36:00.000Z",
+      "summary": "该平台集7×24小时云端工作区、多角色共享会话、工程级SOP流水线、无人值守自动化与RSI自进化于一体，已服务内部20多个业务并单月自动完成200多个需求与日常单据交付。"
+    }
+  ]
+}

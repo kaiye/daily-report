@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-11-28T00:00:16.489Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 15,
+  "items": [
+    {
+      "source": "极客公园",
+      "title": "智谱辟谣 GLM-5.5 延期；特斯拉和 SpaceX 冲刺年底合并；18 家平台完成算法协商，覆盖 2500 万新就业形态劳动者｜极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117509&idx=1&sn=b26a9ef2a807975c2f2a93b4a45884b4",
+      "published_at": "2026-11-27T00:41:00.000Z",
+      "summary": "Li Yuan 2026-11-27 08:41 北京\n\n马云现身平头哥；英伟达暂停向新加坡交付 AI 服务器\n\n## 智谱辟谣 GLM-5.5 延期：性能 Fable 级、上万张国产 AI 卡进展顺利\n\n11 月 26 日，智谱高管杨昊翊公开辟谣，称此前流传的 GLM-5.5 跳票相关爆料均为假消息。\n\n此前有外媒发布消息称，原计划 12 月发布的智谱 GLM-5.5 将延期至 2027 年第一季度推出，同时月之暗面旗下的 Kimi K4 也将跳票，还声称跳票原因是海外头部 AI 厂商对蒸馏技术设限，阻碍了国产大模型的研发进度。\n\n智谱高管杨昊翊在朋友圈辟谣，表示今天下午的所谓爆料新闻都是假",
+      "priority_score": 228,
+      "matched_keywords": [
+        "GLM",
+        "Kimi"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic拆穿AI假遗忘！46万神经元动几十个，黑客知识就复活",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=3&sn=0f152507b1a02d3d897e4faf8a75467c",
+      "published_at": "2026-11-27T03:29:00.000Z",
+      "summary": "原创ASI启示录 2026-11-27 11:29 北京\n\n### **新智元报道**\n\nAI考试题答不出来，就等于它不会吗？\n\n11月25日，Anthropic晒出两篇新研究，揭开了AI「假遗忘」的真相：有的遗忘模型，46万个神经元里只要动几十个，「删掉」的黑客知识就回来了。\n\n第一篇发现，单个神经元极少一心二用，比想象中好懂。\n\n第二篇拿这套方法做实测，其中一项专门复查「遗忘训练」。\n\n研究人员换了一种阅卷法：不让模型选ABCD，直接比较它给每个答案的概率。\n\n结果：23个遗忘模型里有14个，对遗忘前就会做的题，大多照样给正确答案打出最高概率。\n\n也就是说，它们其实还认得答案。即使考分掉了",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
+      "published_at": "2026-11-27T09:00:00.000Z",
+      "summary": "机器之心 2026-11-27 17:00 北京\n\n只要在已有基模上「长新能力」，都可以用这套通解。\n\n训完一版旗舰模型，训下一版时又要从头起训？基模没办法复用，造成资源浪费真让人头大。\n\n训好了 VLM 基模，继续训额外的能力比如生图，却发现基模原本的能力退化掉了，钱白烧了，更让人头更大了。\n\n给大模型加上图像生成能力，原本会做的题，为什么反而答不好了？这也是原生多模态预训练中的一个老难题。语言模型学习预测下一个词元，图像生成则需要处理连续的视觉信号。当这些目标放进同一个模型，新任务的梯度可能改写已经学到的表示，造成灾难性遗忘。即便采用混合专家模型（MoE），或将理解与生成分支隔离的混合 T",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5",
+      "published_at": "2026-11-27T01:01:00.000Z",
+      "summary": "原创腾讯程序员 2026-11-27 09:01 广东\n\n如何构建可配置可编排的 Agent 长期记忆\n\n作者： eileennchen\n人类最大的优势，是可以把反复验证过的经验沉淀为直觉。对 Agent 来说，能在恰当的时候想起、核对并更新过往经验，才能称得上好的Agent记忆。\n在构建开源多智能体框架 Octop 的过程中，我们最想解决的核心痛点之一，就是如何让 Agent 沉淀出这种真正的“工作直觉”：有人用Octop搭建写作助理，希望它记住“少用套话，多讲具体场景”；有人用Octop充当研发搭档，希望它默契地延续上次刚拍板的技术选型。\n\n真正难记的往往是讨论里形成的结论。用户提出约束，",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "直播预告｜字节跳动 ByteKMP 技术沙龙：从基建优化到业务落地",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524727&idx=2&sn=dc3a3a2e62a255b027ff3b41b17b6f7e",
+      "published_at": "2026-11-27T10:17:00.000Z",
+      "summary": "字节跳动技术团队 2026-11-27 18:17 北京\n\n12 月 1 日 14:00–17:00，我们邀请到了来自 JetBrains 团队的 Frederik Pietzko 及字节跳动多位工程师，一起聊聊 Kotlin 生态的演进路线，字节跳动 ByteKMP 一码多端技术的基础技术优化与业务落地实践。\n\n在本次技术沙龙中，ByteKMP 团队将一次性分享团队在上游社区开源软件的基础上，针对性能、构建、工程化做了哪些优化，并探讨跨端技术如何与 AI 结合实现 1+1 > 2 的效果，业务团队分享如何在快速迭代的业务中做好渐进式演进，欢迎大家一起交流。\n\n值此 Kotlin 15 周年，",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "具身智能新一局，这家公司「出手」了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=1&sn=ef2ebbb2d6ecb322cf51296ebcd3d0c4",
+      "published_at": "2026-11-27T09:00:00.000Z",
+      "summary": "原创关注具身智能的 2026-11-27 17:00 北京\n\n一目科技战略升级：基于触觉感知，构建机器人灵巧操作生态\n\n编辑｜Youli\n\n如果让机器人在实验室完成一次精度达到 ±0.1g 的微量固体试剂称量，有多难？\n\n对科研人员来说，这不过是凭借日常积累的「手感」，拿起容器、控制力度、转移试剂。但对机器人而言却困难重重，过去两年，大模型赋予了机器人越来越聪明的「大脑」和越来越敏锐的「眼睛」，可一旦手指触碰到物体，依然处于盲区： 碰到了哪里？施加了多大的力？容器有没有在指尖滑移？ 这些发生在接触瞬间的物理细节，往往决定了一次精细操作的成败。 如何让机器人也拥有这样的「手感」，正让触觉成为机器",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
+      "published_at": "2026-11-27T03:29:00.000Z",
+      "summary": "ASI启示录 2026-11-27 11:29 北京\n\n### **新智元报道**\n\n就在刚刚，X 科技大 V Chubby（@kimmonismus）发了一条帖子，他说：\n\n**同一个 3D 建图模型，NVIDIA 的研究员在用，研究珊瑚礁的科学家在用，做影视工具的开发者也在用。**\n\n说的正是蚂蚁灵波的 **LingBot-Map 2.0** 。\n\n结尾他还点了一句： **没有可靠的空间记忆，** **机器人** **就谈不上大范围、长时间的自主作业。**\n\n这话，戳中了整个行业的痛处。\n\n机器人进门店上班，最怕的是啥？\n\n记不住路。\n\n送餐、清洁、仓储搬运，这些事情机器人早就会做了。但真",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "让 SSD 读懂业务优先级——NeoHint 的设计与实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524727&idx=1&sn=5fd1623144dd5847582c8391d3dec46d",
+      "published_at": "2026-11-27T10:17:00.000Z",
+      "summary": "原创STE 固件研发团队 2026-11-27 18:17 北京\n\n服务器 STE 固件团队在 FMS 2026 分享 NeoHint：让主机侧I/O优先级贯穿设备执行链路。\n\n在今年美国 FMS 2026（Future of Memory and Storage）峰会上，字节跳动 服务器 STE固件 团队分享了 NeoHint：一种面向主机需求的 NVMe SSD I/O 时延架构设计。围绕云存储中的混合负载，团队介绍了从主机到设备的端到端优先级调度思路，以及内核态、用户态和多租户并发场景下的实验结果。\n\n这项工作的出发点，是一个容易被单盘性能指标掩盖的问题：数据库事务、实时查询与备份归档共",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "published_at": "2026-11-27T14:00:00.000Z",
+      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge\nAside from[dealing with my calendar](https://www.theverge.com/tech/696885/ios-26-visual-intelligence-calendar-screenshot-gemini-assistant), there's one thing I want AI to do: tell me if I'm about to miss the bus.\n\nWhat I need is a widget. It ne",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+      "published_at": "2026-11-27T13:00:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### **Our 2027 Innovators U",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Our 2027 Innovators Under 35 competition is now open",
+      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+      "published_at": "2026-11-27T10:48:47.000Z",
+      "summary": "Every year, the editors at*MIT Technology Review*select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. \n\nWe’re on the hunt for researchers and found",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "阿里技术",
+      "title": "一个 7B 模型服务冷启动要 2 分半，我们把它压进了 12 秒",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512965&idx=1&sn=586669b4c9bf2dd547b6766a6953e1a9",
+      "published_at": "2026-11-27T10:01:00.000Z",
+      "summary": "原创徐子雯 张琦 2026-11-27 18:01 浙江\n\n少做一点、并行做一点、做过的事情尽量别重来\n\n这是2026年的第 85 篇文章\n\n（ 本文阅读时间：约 10 分钟 ）\n\n客户需要在一个平台上托管多种模型，比如 OCR、图像识别、内容审核、信息抽取、评论分析、公式处理等等。这类需求有一个共同的难题：模型种类不少，却不是每个模型都全天在用；冷门的可能一天只被调用几次，热门一点的往往在某几个时段被集中调用。\n\n这就是稀疏流量，即模型很多，但是单个模型很闲。总不能让每个模型都常驻一张 GPU，毕竟几十上百个模型就要几十上百张卡，这笔账谁都算不过来。\n\n我们希望在模型无人使用时彻底退出，把 ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "How cutting-edge prosthetics can help probe the human mind",
+      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+      "published_at": "2026-11-27T10:00:00.000Z",
+      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist.\n\nHe’s",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "大厂的应届生名额，正在先让给 AI 预算",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117520&idx=1&sn=e319ff57dd51d56203a28dd60e582a91",
+      "published_at": "2026-11-27T07:53:00.000Z",
+      "summary": "原创张勇毅 2026-11-27 15:53 江苏\n\n初级活少了，新人还怎么变成有经验的人才。\n\n**作者｜张勇毅** **编辑｜靖宇**\n\n在 AI 时代，最敢给自身组织结构动刀、同时也最能整活的大厂微软，又成为了新的 AI 组织实践者。但这次微软带来的不是好消息，而是公开承认「微软已经延缓了应届生的招聘进度」。\n\n不久前的 The Pragmatic Engineer 播客里，主持人问微软 CEO 萨提亚·纳德拉「微软还招不招应届生」时， **纳德拉在节目上公开承认微软应届生招聘的确放慢了，还表示「很多公司都这样」** 。\n\n对于这个结论，他解释道眼下「首要任务是确保我们内部的所有人，都被",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=2&sn=108a5e867a8bd75f7e51a3e8087a9232",
+      "published_at": "2026-11-27T03:29:00.000Z",
+      "summary": "大卫 Aeneas 2026-11-27 11:29 北京\n\n以下文章来源于：新智元Eden\n**新智元Eden**\n新智元旗下，只发超级智能的大事\n\n你还记得高中地理课上的晨昏线吗？\n\n这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。\n\n如果这颗星球不是完美的圆球，而是被随意捏造、棱角歪斜的「凸多面体」，甚至表面布满平滑与尖锐交错的地形，最少需要挂几颗太阳，才能把它彻底照亮？\n\n1957 年，瑞士数学家Hugo Hadwiger在《数学元素》杂志中，郑重写下了这道后来被称为「第 20 号难题」 的猜想。\n\n哈德维格覆盖猜想（Hadwiger's Covering Conjecture",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

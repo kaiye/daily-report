@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 22, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日最重要的共同信号是：AI智能体与本地模型加速落地，并推动数学等基础科学出现突破性进展，但外界对其成本与真实影响的审视也在同步加强。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@iansh04_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Ansh Bhatnagar</span>：施密特称未来1-2年是智能体创业窗口：做出更强的agent，就可能拥有自己的伟大公司；作者据此整理了大量Claude Code与agent构建资源，催促读者立刻动手。
+          </p>
+          <p class="item-metric">👁 459.4K · ❤️ 2.5K</p>
+          <a class="item-link" href="https://twitter.com/iansh04_/status/2123952035644993625">https://twitter.com/iansh04_/status/2123952035644993625</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@gitghxst</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ghxst</span>：网上大家说AGI明年就来；现实聚餐时朋友却问‘等等，你还在付费买ChatGPT？’——认知落差很荒诞。
+          </p>
+          <p class="item-metric">👁 35.2K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/gitghxst/status/2124201273259876681">https://twitter.com/gitghxst/status/2124201273259876681</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@sciam</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Scientific American</span>：独立数学家已完成对Anthropic数学家Levent Alpöge昨日宣布的黎曼猜想证明的全面验证，并表示结果真实。
+          </p>
+          <p class="item-metric">👁 145.1K · ❤️ 2.2K</p>
+          <a class="item-link" href="https://twitter.com/sciam/status/2124198343773450715">https://twitter.com/sciam/status/2124198343773450715</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@exolabs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">EXO Labs</span>：EXO Labs与Thinking Machines合作优化Inkling 2 Mini本地推理：M5 Ultra Mac Studio达210 tok/s解码，M5 Max MacBook Pro达125 tok/s；循环架构适合内存受限设备，本地建天气应用比Claude Sonnet 5.5快1.8倍、API成本低11倍。
+          </p>
+          <p class="item-metric">👁 439.0K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/exolabs/status/2123953913342935486">https://twitter.com/exolabs/status/2123953913342935486</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@0xwhrrari</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">rari🈀</span>：Anthropic的MCP论文展示‘代码模式’：让agent把工具当文件、按需加载并写代码调用，把工具上下文从15万token压到2千，省98.7%；还能在沙箱过滤数据、循环轮询、默认脱敏并沉淀技能。
+          </p>
+          <p class="item-metric">👁 105.3K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/0xwhrrari/status/2124138527189331995">https://twitter.com/0xwhrrari/status/2124138527189331995</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@mckaywrigley</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Mckay Wrigley</span>：我们已明显进入一个新世界，但不到0.001%的人理解这一点；技术树将以看似科幻、且比想象更快的速度展开，2027-2030年会让世界震惊。
+          </p>
+          <p class="item-metric">👁 42.5K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/mckaywrigley/status/2123961058532757790">https://twitter.com/mckaywrigley/status/2123961058532757790</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@politicalmath</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">PoIiMath</span>：高露洁称仅让LLM扮演目标人群，就能生成90%准确的用户调研数据；这短期影响深远，长期则令人不安。
+          </p>
+          <p class="item-metric">👁 328.6K · ❤️ 7.6K</p>
+          <a class="item-link" href="https://twitter.com/politicalmath/status/2124117909702107331">https://twitter.com/politicalmath/status/2124117909702107331</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@Xenoimpulse</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">psychosomatica</span>：有传闻称，多位接近OpenAI/Anthropic数学结果的人暗示‘多项式时间因数分解算法’接近出现；作者提醒这消息需极度谨慎看待。
+          </p>
+          <p class="item-metric">👁 245.5K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/Xenoimpulse/status/2124219890781605978">https://twitter.com/Xenoimpulse/status/2124219890781605978</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@PosterInternet</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">internet poster</span>：用美元衡量就很清楚：所谓‘Anthropic让随机员工花95亿美元算力去研究零经济价值问题’根本不可能是真的。
+          </p>
+          <p class="item-metric">👁 57.9K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/PosterInternet/status/2124017406989439180">https://twitter.com/PosterInternet/status/2124017406989439180</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@mvernal</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Mike Vernal</span>：作者不认识Alpöge，但认为在‘Claude解决了X/Y’叙事中被低估的是他本人极强的履历；即便没有Claude，他可能也是菲尔兹奖级数学家——天才加上强大工具，或许能把进步提前数十年甚至数百年，这值得乐观。
+          </p>
+          <p class="item-metric">👁 349.0K · ❤️ 3.3K</p>
+          <a class="item-link" href="https://twitter.com/mvernal/status/2123929725160816971">https://twitter.com/mvernal/status/2123929725160816971</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

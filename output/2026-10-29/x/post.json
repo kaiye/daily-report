@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-10-29T00:01:10.214Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-10-28",
+  "source_count": 18,
+  "time_filtered_count": 18,
+  "text_filtered_count": 16,
+  "item_count": 16,
+  "items": [
+    {
+      "id": "2115394340357116169",
+      "text": "1/4\n\nMeet Qwenputer: Qwen3.5-4B with a full RISC-V CPU inside its weights, using the model's own Gated DeltaNet layers as RAM.\n\nIt runs C and MicroPython in its forward passes, no external runtime.\n\nOn DeepMind math: base 55–90%, base + Python tool 95–100%, Qwenputer 97.5–100%. https://t.co/aA7sAX8sDe",
+      "createdAt": "Wed Oct 28 10:44:47 +0000 2026",
+      "viewCount": 206368,
+      "likeCount": 2374,
+      "retweetCount": 281,
+      "author": {
+        "userName": "divagr1925",
+        "name": "div (fp32)",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/divagr1925/status/2115394340357116169",
+      "is_official": false
+    },
+    {
+      "id": "2115489593818816591",
+      "text": "Announcing Gemini 4 Carbon, our strongest model with state-of-the-art cybersecurity and long horizon capabilities.\n\nCarbon represents a step up across most benchmarks, delivering strong frontier performance in autonomous coding and cyber defense.\n\nWe’re first making Carbon available to a subset of trusted cyber defenders in our Fairwind program. We’ll expand access as soon as possible.",
+      "createdAt": "Wed Oct 28 17:03:17 +0000 2026",
+      "viewCount": 185895,
+      "likeCount": 3650,
+      "retweetCount": 358,
+      "author": {
+        "userName": "GoogleAI",
+        "name": "Google AI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/GoogleAI/status/2115489593818816591",
+      "is_official": true
+    },
+    {
+      "id": "2115583698074755078",
+      "text": "Starting today, eligible ChatGPT Pro and Business subscribers can claim up to $500 per month in API credits to build apps and agents. https://t.co/kcbaKSQh1M",
+      "createdAt": "Wed Oct 28 23:17:13 +0000 2026",
+      "viewCount": 82435,
+      "likeCount": 1466,
+      "retweetCount": 118,
+      "author": {
+        "userName": "OpenAIDevs",
+        "name": "OpenAI Developers",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/OpenAIDevs/status/2115583698074755078",
+      "is_official": true
+    },
+    {
+      "id": "2115265133467635877",
+      "text": "Announcing Artificial Analysis Intelligence Index v5, featuring 2 new benchmarks and 3 upgrades. For the first time, the majority of the Index is built on private datasets\n\nThe Artificial Analysis Intelligence Index is our composite measure of model capabilities across tasks reflecting real-world usage today. v5 is our biggest upgrade since v4 launched in January. With v5, 60% of the Index is now based on evaluations with private test sets or held-out answers.\n\nAlongside Intelligence Index v5, we’re launching the Artificial Analysis Progress Index v1, which tracks model capability over time on one continuous scale.\n\nNew to the Intelligence Index:\n\n➤ FrontierCode 2.0: Cognition's newly-launched private benchmark of real-world coding tasks, graded on whether a repository maintainer would merge the agent's change\n\n➤ Terminal-Bench-Science: 70 agentic scientific research tasks, run in a terminal environment\n\nUpgraded:\n\n➤ HLE-Diamond (replacing Humanity's Last Exam): a refined 1,000-question version of Humanity's Last Exam, split evenly between reasoning and knowledge questions\n\n➤ AA-Omniscience v1.1: An updated dataset with saturated and public set questions removed, new questions added, and ambiguous or erroneous questions revised\n\n➤ CritPt v2: a private, 40-question hard subset of CritPt v2, revised by the CritPt authors and run with a code-execution tool\n\nStaying in the Index: AA-Briefcase, AutomationBench-AA, GDP.pdf and Terminal-Bench 4.0\n\nRemoved from the Index: GDPval-AA v2.1, SciCode, and AA-LCR v1.1\n\nKey results:\n\n➤ Claude Opus 5.5 (max) leads at 58, ahead of GPT-6 Astra (max, 57) and GPT-6.1 Sol (max, 55): Anthropic and OpenAI hold the top five models. Gemini 4 Argon (high) is next at 50\n\n➤ The open weights gap widens from 3 points to 12: Kimi K3.1 Pro (weights not yet released) is the top open weights model at 46. Among released weights, DeepSeek V4.1 Flash 1017 (max) and GLM-5.3 (max) lead at 32 - 26 points behind the leader and below Claude Haiku 5.5 (max, 36)\n\n➤ Cost per task varies by more than 13x among the leading models: of the 10 highest-scoring models shown, GPT-6.1 Terra (max) is the cheapest at $0.96 per Intelligence Index task and Claude Fable 5.1 (max) the most expensive at $13.04",
+      "createdAt": "Wed Oct 28 02:11:22 +0000 2026",
+      "viewCount": 1589299,
+      "likeCount": 5159,
+      "retweetCount": 421,
+      "author": {
+        "userName": "ArtificialAnlys",
+        "name": "Artificial Analysis",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/ArtificialAnlys/status/2115265133467635877",
+      "is_official": true
+    },
+    {
+      "id": "2115255882921672914",
+      "text": "Day 6 of Claude Duet! A few updates on access, and really appreciate everyone’s patience on the waitlist:\n\n- We’re getting all Max users in the US off the waitlist first. Lots of invites went out yesterday and today, with more coming this week. \n- Right after Max, we’ll start inviting Pro users in the US.\n- For folks outside the US, we’re working hard on extending access and will share a date as soon as we have one.\n\nIf you’d like to try Claude Duet and help shape it, please join the waitlist. https://t.co/ucxIrHrNaa  \n\nWe’re building it with and for working professionals, small businesses, and entrepreneurs who are constantly juggling a lot. Team is reading every piece of feedback and shipping daily. More soon on how we built Claude Duet, how people are using it, new features and improvements.",
+      "createdAt": "Wed Oct 28 01:34:36 +0000 2026",
+      "viewCount": 175360,
+      "likeCount": 1287,
+      "retweetCount": 56,
+      "author": {
+        "userName": "ahuja_karan",
+        "name": "karan ahuja",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ahuja_karan/status/2115255882921672914",
+      "is_official": false
+    },
+    {
+      "id": "2115467192276025500",
+      "text": "New in Claude for Legal: a gallery of ready-made artifacts for contract review, regulatory horizon scans, cite checks, and more.\n\nStart from the built-in example, add your own documents and connectors, and share it with anyone across the business. https://t.co/Wn2VK2HeMU",
+      "createdAt": "Wed Oct 28 15:34:16 +0000 2026",
+      "viewCount": 3620263,
+      "likeCount": 20480,
+      "retweetCount": 1170,
+      "author": {
+        "userName": "claudeai",
+        "name": "Claude",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/claudeai/status/2115467192276025500",
+      "is_official": true
+    },
+    {
+      "id": "2115491913671508154",
+      "text": "BREAKING: Google unveils Gemini 4 Carbon, its most powerful AI model yet, surpassing Claude Opus 5.5 &amp; GPT-6 Astra on the Artificial Analysis Intelligence Index.",
+      "createdAt": "Wed Oct 28 17:12:30 +0000 2026",
+      "viewCount": 172561,
+      "likeCount": 3673,
+      "retweetCount": 228,
+      "author": {
+        "userName": "Polymarket",
+        "name": "Polymarket",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Polymarket/status/2115491913671508154",
+      "is_official": true
+    },
+    {
+      "id": "2115509390040076427",
+      "text": "Google has specifically prevented its AI tool from telling users who won the 2020 presidential election, even though it happily tells us that Trump won in 2016 and 2024. This sort of political intervention into LLM responses is deeply problematic. (h/t to Charles Mann) https://t.co/9R0ArXTCyJ",
+      "createdAt": "Wed Oct 28 18:21:57 +0000 2026",
+      "viewCount": 66241,
+      "likeCount": 1592,
+      "retweetCount": 348,
+      "author": {
+        "userName": "hausfath",
+        "name": "Zeke Hausfather",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/hausfath/status/2115509390040076427",
+      "is_official": false
+    },
+    {
+      "id": "2115405924646985924",
+      "text": "Add 42 video editing tools to Claude Code, Cursor, and MCP clients with npx ffmpeg-skill.\n\nhttps://t.co/Mxe09BrYbZ https://t.co/FKB4h7r1cJ",
+      "createdAt": "Wed Oct 28 11:30:49 +0000 2026",
+      "viewCount": 53556,
+      "likeCount": 1253,
+      "retweetCount": 119,
+      "author": {
+        "userName": "tom_doerr",
+        "name": "Tom Dörr",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/tom_doerr/status/2115405924646985924",
+      "is_official": false
+    },
+    {
+      "id": "2115489356437651654",
+      "text": "Gemini 4 Carbon is our next frontier model.\n\nIt’s state-of-the-art across cybersecurity and long-horizon capabilities.",
+      "createdAt": "Wed Oct 28 17:02:21 +0000 2026",
+      "viewCount": 798315,
+      "likeCount": 10662,
+      "retweetCount": 1022,
+      "author": {
+        "userName": "GoogleDeepMind",
+        "name": "Google DeepMind",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/GoogleDeepMind/status/2115489356437651654",
+      "is_official": true
+    },
+    {
+      "id": "2115474185766273110",
+      "text": "“ok Claude\nwin this case \nmake no mistakes” https://t.co/lAj9QcFaSP",
+      "createdAt": "Wed Oct 28 16:02:04 +0000 2026",
+      "viewCount": 210709,
+      "likeCount": 13455,
+      "retweetCount": 622,
+      "author": {
+        "userName": "lochan_twt",
+        "name": "spidey",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/lochan_twt/status/2115474185766273110",
+      "is_official": false
+    },
+    {
+      "id": "2115311401212498240",
+      "text": "chatgpt and gemini after 3 years  https://t.co/EuCZrLULGI",
+      "createdAt": "Wed Oct 28 05:15:13 +0000 2026",
+      "viewCount": 530645,
+      "likeCount": 38090,
+      "retweetCount": 3937,
+      "author": {
+        "userName": "lightersdick",
+        "name": "weehee",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/lightersdick/status/2115311401212498240",
+      "is_official": false
+    },
+    {
+      "id": "2115238537792815303",
+      "text": "grok @bot 0.77.0 is now stable and rolling out!\n\n- permissions settings for your auto-review rules\n- pick which payment method bots use first in vault\n- bots can ask several questions on one card\n\nfull changelog: https://t.co/dyBGOXTxKP https://t.co/ottBxbgN4u",
+      "createdAt": "Wed Oct 28 00:25:41 +0000 2026",
+      "viewCount": 440271,
+      "likeCount": 1496,
+      "retweetCount": 123,
+      "author": {
+        "userName": "ericzakariasson",
+        "name": "eric zakariasson",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ericzakariasson/status/2115238537792815303",
+      "is_official": false
+    },
+    {
+      "id": "2115588390414581916",
+      "text": "Team is working on this but it's not rolling out just yet, sorry for any confusion. Plan is to bring together best of both Chat / Work capabilities together at some point this year, but we're going to proceed carefully here and take our time.\n\nWe'll have more to share soon.",
+      "createdAt": "Wed Oct 28 23:35:52 +0000 2026",
+      "viewCount": 89020,
+      "likeCount": 1208,
+      "retweetCount": 57,
+      "author": {
+        "userName": "thsottiaux",
+        "name": "Tibo",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/thsottiaux/status/2115588390414581916",
+      "is_official": false
+    },
+    {
+      "id": "2115525255875686466",
+      "text": "To remove this \"Co-authored-by: Claude\" crap:\n\n~/.claude/settings.json\n\n{\n  \"attribution\": {\n    \"commit\": \"\",\n    \"pr\": \"\"\n  },\n  \"includeCoAuthoredBy\": false\n}",
+      "createdAt": "Wed Oct 28 19:25:00 +0000 2026",
+      "viewCount": 86882,
+      "likeCount": 1453,
+      "retweetCount": 59,
+      "author": {
+        "userName": "tarasshyn",
+        "name": "Taras",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/tarasshyn/status/2115525255875686466",
+      "is_official": false
+    },
+    {
+      "id": "2115446592236823031",
+      "text": "R.I.P. Higgsfield Katana.\n\nI reverse engineered it and made a Claude motion design skill that replaces it.\n\nDownload the skill: https://t.co/MJubKL8z3b\n\n> describe your product, game or brand in a few lines\n\n> Claude writes, animates and cuts the whole film to the beat\n\n> Scenario makes the music and sound effects, 4K out\n\nHiggsfield influencers on Instagram kept promising the Katana setup to anyone who commented. \n\nI commented on every one and only got a link to their landing page. \n\nSo I built it myself, and here it is.",
+      "createdAt": "Wed Oct 28 14:12:25 +0000 2026",
+      "viewCount": 60787,
+      "likeCount": 1291,
+      "retweetCount": 122,
+      "author": {
+        "userName": "emmanuel_2m",
+        "name": "Emm | scenario.com",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/emmanuel_2m/status/2115446592236823031",
+      "is_official": false
+    }
+  ]
+}

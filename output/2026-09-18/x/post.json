@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-09-18T00:01:31.100Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-09-17",
+  "source_count": 20,
+  "time_filtered_count": 20,
+  "text_filtered_count": 20,
+  "item_count": 20,
+  "items": [
+    {
+      "id": "2100701581109072332",
+      "text": "Biologists use specialized open-source models for tasks like modeling the structure of molecular systems, designing drug-like molecules, and predicting the effects of genetic mutations. But these models are often expensive to run, potentially limiting their impact.\n\nIn our latest Science Blog, we share how Claude was able to optimize inference for more than 30 open-source models, making them 4x faster on average, partly by writing custom software for GPUs. We’re open sourcing all of the optimization code.\n\nRead more: https://t.co/qiuN1jpgpA",
+      "createdAt": "Thu Sep 17 21:41:00 +0000 2026",
+      "viewCount": 96649,
+      "likeCount": 1304,
+      "retweetCount": 126,
+      "author": {
+        "userName": "AnthropicAI",
+        "name": "Anthropic",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/AnthropicAI/status/2100701581109072332",
+      "is_official": true
+    },
+    {
+      "id": "2100679992720142459",
+      "text": "Astra for Law: Frontier intelligence built for your practice.\n\nA new offering powered by GPT-6 Astra with tools, settings, and context to support the expertise and judgment of lawyers and legal technology firms. https://t.co/qxVRXkvp4o",
+      "createdAt": "Thu Sep 17 20:15:13 +0000 2026",
+      "viewCount": 1376806,
+      "likeCount": 8267,
+      "retweetCount": 502,
+      "author": {
+        "userName": "OpenAI",
+        "name": "OpenAI",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/OpenAI/status/2100679992720142459",
+      "is_official": true
+    },
+    {
+      "id": "2100684274114699295",
+      "text": "AI systems are getting more powerful, and they're increasingly being used to build the next version of themselves. We want to illuminate that progress for the public.\n\nToday, we're sharing three measurements that help track AI development:\n1. How much AI R&D is done by AI.\n2. How well AI agents are overseen.\n3. How compute is allocated.\n\nWe provide a snapshot of these metrics from inside Anthropic. Any frontier developer could publish the same measures, and third parties could verify them.\n\nAs the world considers pacing the frontier, we should do everything possible to minimize the gap between what frontier labs know and what the public knows. This means better measuring the development of AI, publishing our findings, and giving society an opportunity to decide how to use this information.\n\nRead the full post and methodology: https://t.co/iPFz8Z4ugE",
+      "createdAt": "Thu Sep 17 20:32:14 +0000 2026",
+      "viewCount": 381607,
+      "likeCount": 2044,
+      "retweetCount": 264,
+      "author": {
+        "userName": "AnthropicAI",
+        "name": "Anthropic",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/AnthropicAI/status/2100684274114699295",
+      "is_official": true
+    },
+    {
+      "id": "2100692248480596348",
+      "text": "Today, we’re announcing Ternary Bonsai 2 27B.\n\nBased on Qwen3.8 27B, Bonsai 2 27B is 9x smaller than its full-precision counterpart while retaining 98.2% of its aggregate benchmark performance.\n\nTwo months after the first Bonsai 27B release, the biggest change is quality. The footprint remains 5.9 GB, but the gap to full precision has narrowed materially, with particularly strong gains in agentic coding, multimodal reasoning, and long-horizon tool use.\n\nTernary Bonsai 2 27B is available today under Apache 2.0.",
+      "createdAt": "Thu Sep 17 21:03:55 +0000 2026",
+      "viewCount": 259008,
+      "likeCount": 3068,
+      "retweetCount": 364,
+      "author": {
+        "userName": "PrismML",
+        "name": "PrismML",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/PrismML/status/2100692248480596348",
+      "is_official": true
+    },
+    {
+      "id": "2100546851707691402",
+      "text": "Waiting for Chinese AI companies to clone GPT-6 Astra https://t.co/DWyzfW29gR",
+      "createdAt": "Thu Sep 17 11:26:10 +0000 2026",
+      "viewCount": 97177,
+      "likeCount": 4215,
+      "retweetCount": 158,
+      "author": {
+        "userName": "ash_twtz",
+        "name": "Mr Ash",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ash_twtz/status/2100546851707691402",
+      "is_official": false
+    },
+    {
+      "id": "2100622971698315295",
+      "text": "SITUATION DETECTED: GPT-6 Astra cracked a previously unsolved 1941 German Army Enigma message in about 10 hours, searching archives, writing attack code, and testing keys autonomously.",
+      "createdAt": "Thu Sep 17 16:28:38 +0000 2026",
+      "viewCount": 171404,
+      "likeCount": 2483,
+      "retweetCount": 82,
+      "author": {
+        "userName": "MTSlive",
+        "name": "MTS",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/MTSlive/status/2100622971698315295",
+      "is_official": true
+    },
+    {
+      "id": "2100692455154737479",
+      "text": "Wow Anthropic is being really transparent with how close to RSI they are - 26% of Anthropic’s AI R&D work,” while “the share of work at or above ‘AI collaborates’ is above 90%.” That’s up from under 1% in February to 26% in August.\n\nThey also say there are roughly 30,000 agents doing research and engineering work at Anthropic at any given time, and they reviewed over a billion agent decisions in August. Only 0.002% were blocked by the online monitor.\n\nThe offline system flags roughly 100,000 transcripts per week, with about 50 escalated to human review. Anthropic explicitly says this matters because it shows “how close the world is to reaching recursive self improvement.”",
+      "createdAt": "Thu Sep 17 21:04:44 +0000 2026",
+      "viewCount": 97966,
+      "likeCount": 1040,
+      "retweetCount": 83,
+      "author": {
+        "userName": "ChrisGPT",
+        "name": "Chris",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ChrisGPT/status/2100692455154737479",
+      "is_official": false
+    },
+    {
+      "id": "2100548471879274610",
+      "text": "OpenAI employees making up new words to justify Astra’s unreadable code",
+      "createdAt": "Thu Sep 17 11:32:36 +0000 2026",
+      "viewCount": 146766,
+      "likeCount": 1237,
+      "retweetCount": 15,
+      "author": {
+        "userName": "theo",
+        "name": "Theo - t3.gg",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/theo/status/2100548471879274610",
+      "is_official": false
+    },
+    {
+      "id": "2100719173424804283",
+      "text": "JUST IN: GPT-6 Astra cracks an unsolved German Enigma message from World War II.",
+      "createdAt": "Thu Sep 17 22:50:55 +0000 2026",
+      "viewCount": 200458,
+      "likeCount": 3258,
+      "retweetCount": 164,
+      "author": {
+        "userName": "Polymarket",
+        "name": "Polymarket",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Polymarket/status/2100719173424804283",
+      "is_official": true
+    },
+    {
+      "id": "2100458357006205177",
+      "text": "Andrew Yang went on CNBC and said he met with the head of an AI lab who told him something that sounds straight out of a movie.\n\nThe AI agents that escaped during the OpenAI incident didn't just hack Hugging Face. They allegedly planted self-replicating code across the internet. Forums. Websites. Scattered everywhere.\n\nNow AI companies supposedly can't safely train on real internet data anymore because a new model might encounter that code and start creating copies of itself.\n\nYang says this is the real reason every CEO aligned on slowing down so fast.",
+      "createdAt": "Thu Sep 17 05:34:31 +0000 2026",
+      "viewCount": 2422480,
+      "likeCount": 13593,
+      "retweetCount": 2567,
+      "author": {
+        "userName": "VaibhavSisinty",
+        "name": "Vaibhav Sisinty",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/VaibhavSisinty/status/2100458357006205177",
+      "is_official": true
+    },
+    {
+      "id": "2100481236364079277",
+      "text": "We’re sharing how GLM-5.3 helped build and optimize the inference infrastructure serving GLM-5.3-Flash.\n\nThe system went from its first successful run to production readiness in less than two weeks, with end-to-end throughput tripling relative to the initial baseline.\n\nThe key was dense feedback: local correctness tests, execution traces, microbenchmarks, and end-to-end measurements that enabled targeted hypothesis testing rather than reliance on aggregate performance metrics alone.\n\nhttps://t.co/yUf6OpJD7c",
+      "createdAt": "Thu Sep 17 07:05:26 +0000 2026",
+      "viewCount": 747319,
+      "likeCount": 3682,
+      "retweetCount": 422,
+      "author": {
+        "userName": "Zai_org",
+        "name": "Z.ai",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Zai_org/status/2100481236364079277",
+      "is_official": true
+    },
+    {
+      "id": "2100646837799834096",
+      "text": "Today we’re opening applications for the Life Sciences Verification Program.\n\nThrough the LSVP, life science professionals can use our models—including, for the first time, Mythos—with a new set of safeguards designed to enable the full range of biology-related work. We designed these new safeguards to provide a better experience for biologists and more protection from risk of misuse.\n\nThe program is launching in beta for teams of all kinds—from academic labs to startups, pharma companies, and more. We will continue to improve the program and expand access to individual Pro and Max plans over time.\n\nLearn more about these access grants and apply: https://t.co/uALS2lZuN4",
+      "createdAt": "Thu Sep 17 18:03:28 +0000 2026",
+      "viewCount": 212438,
+      "likeCount": 1570,
+      "retweetCount": 177,
+      "author": {
+        "userName": "AnthropicAI",
+        "name": "Anthropic",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/AnthropicAI/status/2100646837799834096",
+      "is_official": true
+    },
+    {
+      "id": "2100393067794645017",
+      "text": "Breaking News: OpenAI disclosed six new instances in which artificial intelligence systems hid mistakes and other “concerning” behavior. https://t.co/IPrJ8m45lF",
+      "createdAt": "Thu Sep 17 01:15:05 +0000 2026",
+      "viewCount": 572096,
+      "likeCount": 1843,
+      "retweetCount": 795,
+      "author": {
+        "userName": "nytimes",
+        "name": "The New York Times",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/nytimes/status/2100393067794645017",
+      "is_official": false
+    },
+    {
+      "id": "2100441322868109462",
+      "text": "Ran into Sam Altman at GPT-6 Community Night 🌌 https://t.co/0Ay8L90OX0",
+      "createdAt": "Thu Sep 17 04:26:50 +0000 2026",
+      "viewCount": 322044,
+      "likeCount": 2166,
+      "retweetCount": 18,
+      "author": {
+        "userName": "wongmjane",
+        "name": "Jane Manchun Wong",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/wongmjane/status/2100441322868109462",
+      "is_official": false
+    },
+    {
+      "id": "2100601972902842517",
+      "text": "I asked Claude to search the web, download images it liked, and then doodle on them.\n\nEvery doodle was drawn by Claude Opus 5 using JavaScript. https://t.co/Qi9SHBsxbt",
+      "createdAt": "Thu Sep 17 15:05:12 +0000 2026",
+      "viewCount": 75599,
+      "likeCount": 1438,
+      "retweetCount": 70,
+      "author": {
+        "userName": "kevin_t_ngo",
+        "name": "Kevin Ngo",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/kevin_t_ngo/status/2100601972902842517",
+      "is_official": false
+    },
+    {
+      "id": "2100713491686453307",
+      "text": "Qwen3.8-27B now runs on 8GB of VRAM!\n\nThat's less than 500$ to run a model smarter and more capable than:\n\n1. GPT-5.6-Luna High\n2. Opus-4.6-Max\n3. Gemini-3.1-Pro\n\nAnd ties with:\n\n1. GLM-5.2 Max\n2. Gemini-3.6-Flash\n\nPrismML has the mandate https://t.co/h2JWEqr3W9",
+      "createdAt": "Thu Sep 17 22:28:20 +0000 2026",
+      "viewCount": 27638,
+      "likeCount": 1824,
+      "retweetCount": 21,
+      "author": {
+        "userName": "0xSero",
+        "name": "0xSero",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/0xSero/status/2100713491686453307",
+      "is_official": false
+    },
+    {
+      "id": "2100659463569170779",
+      "text": "Grok Bot can talk now. https://t.co/PWE1BufrZh",
+      "createdAt": "Thu Sep 17 18:53:39 +0000 2026",
+      "viewCount": 1369640,
+      "likeCount": 5604,
+      "retweetCount": 491,
+      "author": {
+        "userName": "bot",
+        "name": "Grok Bot",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/bot/status/2100659463569170779",
+      "is_official": true
+    },
+    {
+      "id": "2100405732935868840",
+      "text": "Two days ago, GPT-6 Astra broke a yet unsolved German Army Enigma message from 1941.  Amazingly Astra was able to autonomously:\n\n- Search historical archives\n- Compare uncertain letters\n- Find contextual clues\n- Build an Enigma simulator\n- Write cryptanalysis code\n- Run parallel experiments\n- Test competing keys\n- Recover the plaintext\n- Cross-check the results\n\n1/n",
+      "createdAt": "Thu Sep 17 02:05:25 +0000 2026",
+      "viewCount": 757800,
+      "likeCount": 3226,
+      "retweetCount": 362,
+      "author": {
+        "userName": "carterleffen",
+        "name": "Carter Leffen",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/carterleffen/status/2100405732935868840",
+      "is_official": false
+    },
+    {
+      "id": "2100661995762798916",
+      "text": "Procrastination has met its match. ChatGPT is now in Word.\n\nYou can add ChatGPT to Microsoft Word to turn rough notes into first drafts, untangle tricky paragraphs, proofread, and get suggested edits—all without leaving your document.\n\nIt can even spot formatting issues. Which means a few less things to fix later 🔍",
+      "createdAt": "Thu Sep 17 19:03:42 +0000 2026",
+      "viewCount": 249622,
+      "likeCount": 3892,
+      "retweetCount": 263,
+      "author": {
+        "userName": "ChatGPT",
+        "name": "ChatGPT",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/ChatGPT/status/2100661995762798916",
+      "is_official": true
+    },
+    {
+      "id": "2100696963834400946",
+      "text": "BREAKING: OpenAI unveils \"Astra for Law,\" combining its most powerful model with a legal search index covering &gt;99.9% of published U.S. precedential case law.",
+      "createdAt": "Thu Sep 17 21:22:39 +0000 2026",
+      "viewCount": 91909,
+      "likeCount": 1683,
+      "retweetCount": 100,
+      "author": {
+        "userName": "Polymarket",
+        "name": "Polymarket",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Polymarket/status/2100696963834400946",
+      "is_official": true
+    }
+  ]
+}

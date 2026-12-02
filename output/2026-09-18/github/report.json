@@ -1,0 +1,104 @@
+{
+  "report_date": "2026-09-18",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热的方向是围绕 AI 编码智能体的技能、审计与配套工具链，从代码审查、安全审计到浏览器自动化几乎全由智能体相关项目占据。",
+  "items": [
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "在阿里巴巴规模下久经考验的高效代码审查工具，混合架构由确定性流水线加 LLM Agent 组成，能给出精确到行的评论，并内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars_today": 3286,
+      "stars_total": 34665
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "让编码智能体执行多阶段安全审计，并产出可独立验证、机器可读的审计结果。",
+      "language": "JavaScript",
+      "stars_today": 3607,
+      "stars_total": 10564
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "为 AI 编码智能体打造的生产级工程技能。",
+      "language": "JavaScript",
+      "stars_today": 680,
+      "stars_total": 95835
+    },
+    {
+      "repo": "Tencent/BrowserSkill",
+      "url": "https://github.com/Tencent/BrowserSkill",
+      "description": "让 AI 智能体使用你已登录的真实浏览器而不打断你的工作，通过 CLI 加扩展为任何支持 shell 的 AI 智能体提供浏览器自动化能力。",
+      "language": "TypeScript",
+      "stars_today": 1302,
+      "stars_total": 4097
+    },
+    {
+      "repo": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "把你的编码智能体变成研究智能体。",
+      "language": "Rust",
+      "stars_today": 939,
+      "stars_total": 4932
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code 是住在你终端里的智能体式编码工具，它理解你的代码库，通过自然语言命令执行日常任务、解释复杂代码并处理 git 工作流，帮你更快地写代码。",
+      "language": "TypeScript",
+      "stars_today": 538,
+      "stars_total": 145860
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "description": "开源的插件仓库，主要面向知识工作者，供他们在 Claude Cowork 中使用。",
+      "language": "Python",
+      "stars_today": 287,
+      "stars_total": 24552
+    },
+    {
+      "repo": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "开源 LLM 知识平台：把原始文档变成可查询的 RAG、自主推理智能体以及能自我维护的 Wiki。",
+      "language": "Go",
+      "stars_today": 1125,
+      "stars_total": 26170
+    },
+    {
+      "repo": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "description": "开源的 AI 声音工作室，克隆、听写、创作。",
+      "language": "TypeScript",
+      "stars_today": 667,
+      "stars_total": 54833
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "智能体框架性能优化系统，为 Claude Code、Codex、Opencode、Cursor 等带来技能、本能、记忆、安全与研究优先的开发方式。",
+      "language": "JavaScript",
+      "stars_today": 1171,
+      "stars_total": 261147
+    },
+    {
+      "repo": "roboflow/supervision",
+      "url": "https://github.com/roboflow/supervision",
+      "description": "我们为你编写可复用的计算机视觉工具。💜",
+      "language": "Python",
+      "stars_today": 329,
+      "stars_total": 50797
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "在你已经拥有的硬件上运行前沿 MoE 模型——纯 C、零依赖，专家从磁盘流式加载；小巧引擎，庞大模型。🐦",
+      "language": "C",
+      "stars_today": 873,
+      "stars_total": 35732
+    }
+  ]
+}

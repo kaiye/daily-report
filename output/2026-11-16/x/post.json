@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-11-16T00:01:27.425Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-11-15",
+  "source_count": 17,
+  "time_filtered_count": 17,
+  "text_filtered_count": 17,
+  "item_count": 17,
+  "items": [
+    {
+      "id": "2122026878387290301",
+      "text": "🚨 BREAKING: GEMINI SUBSCRIPTIONS ARE COMING TO HERMES. 🔥\n\nToday, Gemini in Hermes runs on an API key, not the Gemini plan you already pay for.\n\nThat's being worked on, the approved way:\n\n▸ Nous is working with Google to bring your Gemini subscription into Hermes\n▸ It should be officially supported, with Google's sign-off\n▸ Apps plugging in a Gemini plan today aren't doing it the way Google approves\n▸ Not live yet, no date\n\nClaude and ChatGPT subscribers can already bring their plan to Hermes. Gemini is next in line.",
+      "createdAt": "Sun Nov 15 18:00:07 +0000 2026",
+      "viewCount": 89471,
+      "likeCount": 2034,
+      "retweetCount": 143,
+      "author": {
+        "userName": "HermesWatcher",
+        "name": "Hermes Release Watch",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/HermesWatcher/status/2122026878387290301",
+      "is_official": false
+    },
+    {
+      "id": "2121845965997101118",
+      "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming &amp; defense factory... What can we do better or improve?",
+      "createdAt": "Sun Nov 15 06:01:14 +0000 2026",
+      "viewCount": 825266,
+      "likeCount": 4064,
+      "retweetCount": 120,
+      "author": {
+        "userName": "thsottiaux",
+        "name": "Tibo",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/thsottiaux/status/2121845965997101118",
+      "is_official": false
+    },
+    {
+      "id": "2122027112194519526",
+      "text": "we deadass just got optics nuked by a dude w claude code oh my god brah https://t.co/tyr1yGRXQt",
+      "createdAt": "Sun Nov 15 18:01:03 +0000 2026",
+      "viewCount": 115554,
+      "likeCount": 4356,
+      "retweetCount": 229,
+      "author": {
+        "userName": "supersylvie_",
+        "name": "sylvie 🖤",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/supersylvie_/status/2122027112194519526",
+      "is_official": false
+    },
+    {
+      "id": "2122041125171298662",
+      "text": "IMO Grok is currently, the best tool for understanding what’s happening in the world.  Is Jensen being railroaded?  https://t.co/rvruNxuxvf",
+      "createdAt": "Sun Nov 15 18:56:44 +0000 2026",
+      "viewCount": 276310,
+      "likeCount": 1150,
+      "retweetCount": 133,
+      "author": {
+        "userName": "jamesdouma",
+        "name": "jimmah",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/jamesdouma/status/2122041125171298662",
+      "is_official": false
+    },
+    {
+      "id": "2121891917147562456",
+      "text": "Claude built a language model that fits on a floppy disk 💀\n\n367K parameters\n~435 KB total\nRuns on an Intel Pentium\n\nFable 5.2 wrote the transformer\nOpus 5.5 generated ~3,500 training facts https://t.co/kXRLYkPUd8",
+      "createdAt": "Sun Nov 15 09:03:50 +0000 2026",
+      "viewCount": 61478,
+      "likeCount": 1366,
+      "retweetCount": 68,
+      "author": {
+        "userName": "kapilansh_twt",
+        "name": "kapilansh",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/kapilansh_twt/status/2121891917147562456",
+      "is_official": false
+    },
+    {
+      "id": "2121799455041011723",
+      "text": "Claude Fable 5.2 + TradingView... just turned every candle into a trade decision & it feels ILLEGAL\n\nthis FREE TradingView indicator turns every closed candle into a JSON packet for AI agents, & Fable 5.2 reads it & calls SHORT, LONG or WAIT on its own\n\ni rebuilt the same setup as a paper desk & replayed the last 2 weeks of BTC, ETH & SOL: 19 packets, Fable took 7 trades, said WAIT 5 times & all 6 closed trades ended green (+9.01R)\n\nfirst understand how this indicator works:\n\n> you see candles, an AI agent can't read a chart\n> the indicator breaks every closed candle into JSON: regime, trend, momentum, volume, structure, levels & long/short scores out of 100\n> Fable 5.2 reads that packet, makes the call & writes exactly why the trade could fail\n\nhow to use it with Fable 5.2:\n\n1. paste ai-agent-lens.pine from the repo into the Pine Editor on TradingView & hit \"add to chart\"\n\n2. every closed candle gets a long & a short score out of 100, built from 5 factors, with no repainting\n\n3. each setup comes with an entry, an ATR stop & 1.5R / 3R targets, drawn on your chart like TradingView's position tool\n\n4. create ONE alert with \"any alert() function call\" & paste your webhook URL\n\n5. run the webhook receiver from the repo & open a free tunnel to it\n\n6. every packet lands in packets/latest.json the moment the candle closes\n\n7. open Claude Code with Fable 5.2 & give it agent/AGENT_PROMPT.md as its instructions\n\n8. ask for the signal: it returns the decision, confidence, entry, stop, targets, size & exactly why it could fail\n\n9. one alert per chart: add BTC, ETH & SOL & ask it to rank the setups\n\nit's FREE & open source, the repo is in the first reply:",
+      "createdAt": "Sun Nov 15 02:56:25 +0000 2026",
+      "viewCount": 169438,
+      "likeCount": 1360,
+      "retweetCount": 216,
+      "author": {
+        "userName": "carm1nee",
+        "name": "Сarm1ne",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/carm1nee/status/2121799455041011723",
+      "is_official": false
+    },
+    {
+      "id": "2122011842549600506",
+      "text": "It took about a full week and a ridiculous number of Fable credits, but Claude figured out how to train a 6M parameter model that fits into 3.2 MB optimized for Game Boy. The result: on-cartridge generative conversation with a finch oddly knowledgeable about the Revolutionary War https://t.co/yQZHnfIxQ6",
+      "createdAt": "Sun Nov 15 17:00:22 +0000 2026",
+      "viewCount": 73672,
+      "likeCount": 1712,
+      "retweetCount": 108,
+      "author": {
+        "userName": "timhwang",
+        "name": "Tim Hwang",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/timhwang/status/2122011842549600506",
+      "is_official": false
+    },
+    {
+      "id": "2121881702247387455",
+      "text": "PSA: If you're using Luna, switch to DeepSeek Flash or Terra, it'll be way more accurate for the same price.\n\nLuna seems to struggle a lot, thinking way more and trying more things to solve problems, only to fail more and cost as much for less accuracy https://t.co/m2GHIUueUX",
+      "createdAt": "Sun Nov 15 08:23:15 +0000 2026",
+      "viewCount": 43878,
+      "likeCount": 1183,
+      "retweetCount": 53,
+      "author": {
+        "userName": "Teknium",
+        "name": "Teknium 🪽",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Teknium/status/2121881702247387455",
+      "is_official": false
+    },
+    {
+      "id": "2122028598639136810",
+      "text": "Custom themes are just mods so your background can even react to your actual session!\n\nHere I just asked Claude to make it snow as my context fills up (the mod hooks into turn.step) but you can get really creative with it ☃️ https://t.co/qTU6Enw23x",
+      "createdAt": "Sun Nov 15 18:06:57 +0000 2026",
+      "viewCount": 38292,
+      "likeCount": 1086,
+      "retweetCount": 34,
+      "author": {
+        "userName": "lydiahallie",
+        "name": "Lydia Hallie ✨",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/lydiahallie/status/2122028598639136810",
+      "is_official": false
+    },
+    {
+      "id": "2121959521837056436",
+      "text": "I tested Claude Fable 5.2 on Math and I'm already on its hit list 😭 https://t.co/blE8I3hfSw",
+      "createdAt": "Sun Nov 15 13:32:28 +0000 2026",
+      "viewCount": 195910,
+      "likeCount": 3929,
+      "retweetCount": 109,
+      "author": {
+        "userName": "alwayspriyesh",
+        "name": "Priy",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/alwayspriyesh/status/2121959521837056436",
+      "is_official": false
+    },
+    {
+      "id": "2121958665989083253",
+      "text": "(Finally) wrote up \"Understanding Positional Embeddings in Modern LLMs.\"\n\nA RoPE from-scratch tutorial missing from my LLM building blocks collection + what recent architectures do (NoPE, partial RoPE, hybrids).\n\nProb not the flashiest topic, but essential for understanding LLMs https://t.co/mkggue58t4",
+      "createdAt": "Sun Nov 15 13:29:04 +0000 2026",
+      "viewCount": 35371,
+      "likeCount": 1286,
+      "retweetCount": 152,
+      "author": {
+        "userName": "rasbt",
+        "name": "Sebastian Raschka",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/rasbt/status/2121958665989083253",
+      "is_official": false
+    },
+    {
+      "id": "2121970241097842879",
+      "text": "Operating margin at IPO:\n\nGoogle 26%\nFacebook 47%\nAnthropic -3.3%",
+      "createdAt": "Sun Nov 15 14:15:04 +0000 2026",
+      "viewCount": 76502,
+      "likeCount": 1772,
+      "retweetCount": 89,
+      "author": {
+        "userName": "BobEUnlimited",
+        "name": "Bob Elliott",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/BobEUnlimited/status/2121970241097842879",
+      "is_official": false
+    },
+    {
+      "id": "2121884813980557601",
+      "text": "gemini just cooked claude alive 💀 https://t.co/NtWAS6suKJ",
+      "createdAt": "Sun Nov 15 08:35:37 +0000 2026",
+      "viewCount": 199640,
+      "likeCount": 8616,
+      "retweetCount": 222,
+      "author": {
+        "userName": "adnaannasir_",
+        "name": "Adnaan",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/adnaannasir_/status/2121884813980557601",
+      "is_official": false
+    },
+    {
+      "id": "2121904277094592911",
+      "text": "AGI requires understanding. Cadence brains learn sounds as symbols for memorized concepts and objects in space. Equilibrium propagation gives binding for free. No back-propagation, the brain learns during its whole life. At sufficient complexity it becomes conscious.\n\nhttps://t.co/Et7QtTsAXh",
+      "createdAt": "Sun Nov 15 09:52:57 +0000 2026",
+      "viewCount": 415121,
+      "likeCount": 5036,
+      "retweetCount": 171,
+      "author": {
+        "userName": "muellerberndt",
+        "name": "Bernhard Mueller",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/muellerberndt/status/2121904277094592911",
+      "is_official": false
+    },
+    {
+      "id": "2121761681034391625",
+      "text": "The reason @SpaceXSI laid off the Grok Imagine team is because coding models will soon overtake video models for video generation.\n\nYou saw glimmers of this with some of Fable 5.2’s outputs. It can generate videos by writing code that are better in some cases than native video models.\n\nI’m starting to think every task of the future will be solved by code.",
+      "createdAt": "Sun Nov 15 00:26:19 +0000 2026",
+      "viewCount": 141320,
+      "likeCount": 1069,
+      "retweetCount": 35,
+      "author": {
+        "userName": "PatrickToulme",
+        "name": "Patrick C Toulme",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/PatrickToulme/status/2121761681034391625",
+      "is_official": false
+    },
+    {
+      "id": "2121878412604195327",
+      "text": "Hey @grok what percent of Jews strictly follow and read ONLY The Torah without the Talmud or Kabbalah? Just the percent, please. Nothing else.",
+      "createdAt": "Sun Nov 15 08:10:10 +0000 2026",
+      "viewCount": 56191,
+      "likeCount": 1720,
+      "retweetCount": 375,
+      "author": {
+        "userName": "BasedSolutions1",
+        "name": "⚜ • 𝕸𝖎𝖈𝖍𝖆𝖊𝖑 • ⚜",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/BasedSolutions1/status/2121878412604195327",
+      "is_official": false
+    },
+    {
+      "id": "2122011748752318857",
+      "text": "Claude Fable 5.2 has created a stunning underwater world in just 97 KB, running at 180 FPS without a game engine.\n\nThe initial build came from one prompt in Claude Code and runs on phone too https://t.co/vSgfTG7P42",
+      "createdAt": "Sun Nov 15 17:00:00 +0000 2026",
+      "viewCount": 151708,
+      "likeCount": 4344,
+      "retweetCount": 157,
+      "author": {
+        "userName": "Pirat_Nation",
+        "name": "Pirat_Nation 🔴",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Pirat_Nation/status/2122011748752318857",
+      "is_official": false
+    }
+  ]
+}

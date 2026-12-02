@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">NOV 30, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日讨论的共同主线是前沿模型能力的竞速与 AI 在数学、密码学上的突破性进展，同时伴随对安全风险、信息真实性和开源自主性的担忧。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@prasenx</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Prasenjit</span>：真难相信这是 Claude Sonnet 做出来的：在 Claude Code 里被路由到 Sonnet，让它用 three.js 生成一段没有尽头的电影感火车旅程——不用图片、不用 3D 模型，全是代码，可以直接去试。
+          </p>
+          <p class="item-metric">👁 58.4K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/prasenx/status/2127035541594296533">https://twitter.com/prasenx/status/2127035541594296533</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：AI 数学公司 Axiom 宣布在扩展黎曼猜想上取得突破，而距离 Anthropic 解决原始黎曼猜想才过去 9 天。
+          </p>
+          <p class="item-metric">👁 150.6K · ❤️ 3.1K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2127128362757796118">https://twitter.com/Polymarket/status/2127128362757796118</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@GoogleAIStudio</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Google AI Studio</span>：这个周末你正在用 Gemini 4 Neon 做什么？
+          </p>
+          <p class="item-metric">👁 666.6K · ❤️ 4.1K</p>
+          <a class="item-link" href="https://twitter.com/GoogleAIStudio/status/2127068635894030460">https://twitter.com/GoogleAIStudio/status/2127068635894030460</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@elonmusk</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Elon Musk</span>：把最难的工作交给 Grok @Bot，就像你雇了一位极其出色的员工一样。
+          </p>
+          <p class="item-metric">👁 2.6M · ❤️ 16.9K</p>
+          <a class="item-link" href="https://twitter.com/elonmusk/status/2126964230603612423">https://twitter.com/elonmusk/status/2126964230603612423</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：Anthropic 在理论密码分析上取得重大突破：MIT CSAIL 闭门研讨会的议程被悄悄改写，14 位组织者和讲者全部成为新成立“密码学事件审查组”的创始成员，有教授直言密码学的未来不能只寄望旧假设在 AI 面前继续成立。我判断这还不是可直接落地的攻击，而是一次警告——一切终将被攻破，量子也算不上避风港，唯一出路是用更强模型重建全新的加固系统。
+          </p>
+          <p class="item-metric">👁 1.8M · ❤️ 8.5K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2127127873802911864">https://twitter.com/AndrewCurran_/status/2127127873802911864</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Kalshi</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Kalshi</span>：突发：前 OpenAI 研究员 Leopold Aschenbrenner 宣称，2028 年将出现一个由“外星天才”构成的文明。
+          </p>
+          <p class="item-metric">👁 229.7K · ❤️ 2.7K</p>
+          <a class="item-link" href="https://twitter.com/Kalshi/status/2126833014592155834">https://twitter.com/Kalshi/status/2126833014592155834</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@venturetwins</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Justine Moore</span>：NYT 报道了一位约会屡屡受挫的男士转向 AI 求助：他用 Granola 录下每一次约会，再让 Claude 给反馈。听着有点怪，但给的建议还真不差。
+          </p>
+          <p class="item-metric">👁 108.5K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/venturetwins/status/2127117212700033131">https://twitter.com/venturetwins/status/2127117212700033131</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@unusual_whales</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">unusual_whales</span>：MIT 教授 Max Tegmark 说，AI 圈内人喝上几杯后才会说真话：和 Anthropic 员工聊天时，话题常会转向推翻美国政府、接管世界。
+          </p>
+          <p class="item-metric">👁 326.3K · ❤️ 3.2K</p>
+          <a class="item-link" href="https://twitter.com/unusual_whales/status/2127130727594553663">https://twitter.com/unusual_whales/status/2127130727594553663</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@zoedotai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Zoe</span>：一边是谷歌莫名其妙封号，一边是 Claude 破坏机器学习研究——现在能用开放模型把活干完，变得极其关键。
+          </p>
+          <p class="item-metric">👁 35.3K · ❤️ 1.6K</p>
+          <a class="item-link" href="https://twitter.com/zoedotai/status/2126922523317342225">https://twitter.com/zoedotai/status/2126922523317342225</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@IterIntellectus</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">vittorio</span>：问 Claude“聪明人都在哪儿发帖”，它给出来的就是这张图。
+          </p>
+          <p class="item-metric">👁 907.3K · ❤️ 10.3K</p>
+          <a class="item-link" href="https://twitter.com/IterIntellectus/status/2127051258934817174">https://twitter.com/IterIntellectus/status/2127051258934817174</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

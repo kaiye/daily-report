@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-11-14",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期上榜项目集中在 AI 编码与 Agent 协作工具，覆盖代码审查、安全漏洞修复和 Agent 反馈闭环。",
+  "items": [
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "安全、快速、高效，并经过阿里巴巴规模的实战检验；混合架构代码审查工具，结合确定性流水线与 LLM Agent，提供精确的行级评论、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars_today": 215,
+      "stars_total": 50591
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "让你的编码 Agent 及时掌握最新的 Web 最佳实践。",
+      "language": "TypeScript",
+      "stars_today": 1925,
+      "stars_total": 4809
+    },
+    {
+      "repo": "openai/codex-security",
+      "url": "https://github.com/openai/codex-security",
+      "description": "OpenAI 的 Codex Security CLI 与 TypeScript SDK，可发现、验证并修复安全漏洞。",
+      "language": "TypeScript",
+      "stars_today": 751,
+      "stars_total": 13122
+    },
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。",
+      "language": "Python",
+      "stars_today": 256,
+      "stars_total": 71573
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "让你持续跟进并掌控 Agent 的工作空间：梳理、决策、规划、标注、审查代码、与团队共享，并一键将所有反馈发送给 Agent。",
+      "language": "TypeScript",
+      "stars_today": 108,
+      "stars_total": 10441
+    },
+    {
+      "repo": "Likely7/Veyra-NRVideo",
+      "url": "https://github.com/Likely7/Veyra-NRVideo",
+      "description": "借助 DLSS 5 让 PS5 版 GTA6 达到 120FPS；一款先进的 Windows 视频播放器与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来次世代视觉体验。",
+      "language": "C++",
+      "stars_today": 256,
+      "stars_total": 1615
+    }
+  ]
+}
