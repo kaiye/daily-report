@@ -1,0 +1,88 @@
+{
+  "report_date": "2026-12-10",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜几乎被 AI 智能体基础设施占据——从智能体记忆、上下文管理与多智能体编排，到让模型在本地设备上跑起来的推理引擎与一体化 AI 工作室。",
+  "items": [
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "把模型分散到 GPU、内存和 SSD 上运行的开源推理引擎，让普通 Mac 和 PC 也能跑起来，支持 Apple Silicon、NVIDIA、AMD、Intel，或只用 CPU。",
+      "language": "Rust",
+      "stars_today": 1598,
+      "stars_total": 14762
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "面向红队测试的自主黑客智能体。",
+      "language": "Python",
+      "stars_today": 601,
+      "stars_total": 9924
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "在本地运行和训练 LLM 与扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "language": "Python",
+      "stars_today": 344,
+      "stars_total": 82856
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight：会学习的智能体记忆。",
+      "language": "Python",
+      "stars_today": 1573,
+      "stars_total": 68333
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 最早的 agent harness：部署智能多玩家 swarm、编排自主工作流、构建对话式 AI 系统，具备自适应记忆、自学习智能、联邦、向量 RAG 集成，并原生对接 Claude Code / Codex / Hermes 等。",
+      "language": "TypeScript",
+      "stars_today": 465,
+      "stars_total": 83793
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "免费本地插件，把工具输出挡在编码智能体的上下文窗口之外，靠沙箱与 SQLite FTS5 搜索让上下文字节数减少 99%，支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 10 余种智能体，零遥测。",
+      "language": "JavaScript",
+      "stars_today": 114,
+      "stars_total": 35374
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "桌面端一体化本地 AI 工作室：聊天、图像与视频生成、编码智能体集于一个免费开源应用，支持 Windows 和 Linux，无需 Docker、终端或云。",
+      "language": "TypeScript",
+      "stars_today": 504,
+      "stars_total": 6300
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "生产级多平台智能机器人开发平台：Agent、知识库编排、插件系统，可接入 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等。",
+      "language": "Python",
+      "stars_today": 265,
+      "stars_total": 20592
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird（原 Harvey）：跑在你的 Claude 或 ChatGPT 订阅上的开源外联平台，负责找公司与决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。",
+      "language": "Python",
+      "stars_today": 264,
+      "stars_total": 9777
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。",
+      "language": "CSS",
+      "stars_today": 232,
+      "stars_total": 9669
+    }
+  ]
+}

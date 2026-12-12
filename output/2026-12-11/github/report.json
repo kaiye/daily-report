@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-12-11",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的共同焦点是 AI Agent 工具链与本地模型运行，从对话式 Agent 平台、编码 Agent 的上下文管理，到让大模型跑在个人电脑上的推理引擎。",
+  "items": [
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "让 AI 在对话里干活的 AI agents，支持工作流、Agent、知识库编排与插件系统，可接入 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、Matrix 等平台，并集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、Kimi 等模型与工具。",
+      "language": "Python",
+      "stars_today": 832,
+      "stars_total": 21720
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让它们在普通 Mac 和 PC 上也能跑起来，支持 Apple Silicon、NVIDIA、AMD、Intel，或者只用 CPU。",
+      "language": "Rust",
+      "stars_today": 1741,
+      "stars_total": 16429
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "免费的本地插件，把工具输出挡在编码 agent 的上下文窗口之外，配合沙箱和 SQLite FTS5 搜索，让上下文中的字节数减少 99%，支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种 agent，零遥测。",
+      "language": "JavaScript",
+      "stars_today": 438,
+      "stars_total": 35843
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "与你一同成长的 agent。",
+      "language": "Python",
+      "stars_today": 384,
+      "stars_total": 270205
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight：会学习的 Agent 记忆。",
+      "language": "Python",
+      "stars_today": 2235,
+      "stars_total": 69639
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。",
+      "language": "CSS",
+      "stars_today": 1184,
+      "stars_total": 10949
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "开源实时全球情报仪表盘、REST API 和 MCP server，覆盖地缘政治、冲突、航运咽喉要道、市场与国别风险的实时动态。",
+      "language": "TypeScript",
+      "stars_today": 239,
+      "stars_total": 92263
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code：在成本与注意力约束下交付智能。",
+      "language": "TypeScript",
+      "stars_today": 201,
+      "stars_total": 2981
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "一体化的桌面本地 AI 工作室：聊天、图像与视频生成以及编码 agent 都集中在一个免费开源应用里，支持 Windows 和 Linux，无需 Docker、终端，也不需要云端。",
+      "language": "TypeScript",
+      "stars_today": 1102,
+      "stars_total": 7357
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">DEC 09, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日最显著的共同信号是：AI 模型迭代与发布节奏加快，同时 Anthropic 在密码学安全与风险治理上的动作引发广泛讨论。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@alexandr_wang</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Alexandr Wang</span>：1/ muse ember 1.1 发布🔥 距离 muse ember 1.0 仅一个月，我们最小的模型在智能体、编程和多模态任务上更聪明，每任务成本约减半。
+          </p>
+          <p class="item-metric">👁 239.6K · ❤️ 3.7K</p>
+          <a class="item-link" href="https://twitter.com/alexandr_wang/status/2130332213539639763">https://twitter.com/alexandr_wang/status/2130332213539639763</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@imjustnewatai</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">imjustnewatai</span>：数小时后将有一个新的 OpenAI 模型发布，可能是 GPT 6.3。
+          </p>
+          <p class="item-metric">👁 147.9K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/imjustnewatai/status/2130273710078586946">https://twitter.com/imjustnewatai/status/2130273710078586946</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@ying_verse</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Ying | 莺 🍉</span>：在 petit planet 讨论热潮中，提醒大家 LLM 就是“大语言模型”，ChatGPT 和 Claude 都运行在 LLM 上，AI 编程插件也一样——归根结底都是 LLM。
+          </p>
+          <p class="item-metric">👁 41.6K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/ying_verse/status/2130377075219685571">https://twitter.com/ying_verse/status/2130377075219685571</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@AravSrinivas</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Aravind Srinivas</span>：四年前的今天，Perplexity 正式上线。🎂
+          </p>
+          <p class="item-metric">👁 56.5K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/AravSrinivas/status/2130103906990800934">https://twitter.com/AravSrinivas/status/2130103906990800934</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：一名前 Anthropic 研究员承诺将把全部 Anthropic 股权捐给慈善机构，并警告 AI 可能在 2027 年夏季前造成“灾难”。
+          </p>
+          <p class="item-metric">👁 107.3K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2130152205634224320">https://twitter.com/Polymarket/status/2130152205634224320</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@WatcherGuru</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Watcher Guru</span>：突发：Anthropic 禁止用户使用 Claude 开发破解密码学的新方法。
+          </p>
+          <p class="item-metric">👁 476.4K · ❤️ 5.4K</p>
+          <a class="item-link" href="https://twitter.com/WatcherGuru/status/2130364098772943109">https://twitter.com/WatcherGuru/status/2130364098772943109</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@johnmyleswhite</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">John Myles White</span>：最近 Claude 老是用“星形”这个词，比如“矩形是星形的”“圆形是星形的”，让我完全摸不着头脑；我烦到要求它解释，它给了这段回复。
+          </p>
+          <p class="item-metric">👁 243.7K · ❤️ 3.3K</p>
+          <a class="item-link" href="https://twitter.com/johnmyleswhite/status/2130150058028933430">https://twitter.com/johnmyleswhite/status/2130150058028933430</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@jakehalloran1</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Jake Halloran</span>：2022 年 Claude 还不存在；2026 年 Claude 能解决数论问题；而按这里中位数用户的预测，2030 年 AI 对 GDP 的贡献不会超过 2%。
+          </p>
+          <p class="item-metric">👁 109.6K · ❤️ 2.2K</p>
+          <a class="item-link" href="https://twitter.com/jakehalloran1/status/2130144351825363118">https://twitter.com/jakehalloran1/status/2130144351825363118</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@jarredsumner</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Jarred Sumner</span>：Claude Code 现在用 Bun 提前编译为原生代码：内存减少 40%、CPU 减少 40%、启动快 20%、二进制体积小 22%。
+          </p>
+          <p class="item-metric">👁 98.7K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/jarredsumner/status/2130400680649359760">https://twitter.com/jarredsumner/status/2130400680649359760</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

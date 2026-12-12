@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-12-05",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜集中在为 AI 编程与智能体服务的工具链，从技能库、生成式 UI 到浏览器与编辑器插件都在围绕编码智能体加速落地。",
+  "items": [
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "为真正的工程师准备的 Skills，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 694,
+      "stars_total": 339510
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "生成式 UI 的开放标准。",
+      "language": "TypeScript",
+      "stars_today": 231,
+      "stars_total": 17167
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "面向日常工作的桌面应用，以及为你的 AI 想法提供动力的 Harness SDK。",
+      "language": "Python",
+      "stars_today": 297,
+      "stars_total": 20400
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 279,
+      "stars_total": 21645
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "为编码智能体提供的 Chrome DevTools。",
+      "language": "TypeScript",
+      "stars_today": 158,
+      "stars_total": 60596
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents：迈向智能体化金融研究。",
+      "language": "TypeScript",
+      "stars_today": 215,
+      "stars_total": 125082
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "report_date": "2026-12-06",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜的共性集中在 AI 编码代理工具链与本地大模型推理部署这两条主线。",
+  "items": [
+    {
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical 是保护密钥、证书、访问权限与 AI Agents 的开源平台。",
+      "language": "TypeScript",
+      "stars_today": 499,
+      "stars_total": 31954
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "本地运行和训练 LLM 与扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "language": "Python",
+      "stars_today": 181,
+      "stars_total": 81198
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的 Skills，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1125,
+      "stars_total": 340459
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "让大 AI 模型跑在任何消费级硬件上：Windows、Linux、Mac 一键安装，Strata 推理引擎支持所有 Intel、AMD、Nvidia 与 Apple 硬件。",
+      "language": "C++",
+      "stars_today": 804,
+      "stars_total": 51971
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "用 C/C++ 实现的 LLM 推理。",
+      "language": "C++",
+      "stars_today": 173,
+      "stars_total": 137624
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor 插件规范与官方插件。",
+      "language": "TypeScript",
+      "stars_today": 274,
+      "stars_total": 21891
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "生成式 UI 的开放标准。",
+      "language": "TypeScript",
+      "stars_today": 964,
+      "stars_total": 18193
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "在终端、应用、IDE 或手机上免费使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等（1.3B+ 免费 token），现在还支持浏览器原生会话，多 harness 与多模型，支持语音且符合 ToS。",
+      "language": "Python",
+      "stars_today": 397,
+      "stars_total": 77249
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "供编码 agent 使用的 Chrome DevTools。",
+      "language": "TypeScript",
+      "stars_today": 345,
+      "stars_total": 60972
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "对热门品牌设计系统的 DESIGN.md 文件分析合集，放进项目就能让编码 agent 生成匹配的 UI。",
+      "language": "Unknown",
+      "stars_today": 1600,
+      "stars_total": 134768
+    }
+  ]
+}

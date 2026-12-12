@@ -1,0 +1,98 @@
+{
+  "report_date": "2026-12-04",
+  "section": "x",
+  "title": "X 热点",
+  "summary": "今日信号是：开源模型与端侧智能体能力快速提升，同时安全评估、智能体可靠性和商业化落地正成为 AI 竞争的新焦点。",
+  "items": [
+    {
+      "id": "2128512601227452723",
+      "author_name": "Arena.ai",
+      "author_handle": "arena",
+      "text": "重磅：MiniMax-M4 以 1194 分登顶 Agent Arena Index 开源模型榜首，让 @MiniMax_AI 成为第一开源实验室。其任务中位成本仅 0.35 美元，重塑帕累托前沿；比 Hy4 高 27 分且成本低 15%，比 Kimi K3.1 Pro 高 48 分且成本低 73%，还比自家 MiniMax-M3.1-Flash 提升 149 分，并在 Code Arena: WebDev 开源榜第一。恭喜团队对开源生态的贡献！",
+      "url": "https://twitter.com/arena/status/2128512601227452723",
+      "view_count": 85378,
+      "like_count": 1205
+    },
+    {
+      "id": "2128583383538155956",
+      "author_name": "Watcher Guru",
+      "author_handle": "WatcherGuru",
+      "text": "快讯：据 FT 报道，OpenAI 与 Anthropic 的相关发现并未破解 RSA-2048 加密。",
+      "url": "https://twitter.com/WatcherGuru/status/2128583383538155956",
+      "view_count": 771869,
+      "like_count": 7681
+    },
+    {
+      "id": "2128481966773452987",
+      "author_name": "OpenBMB",
+      "author_handle": "OpenBMB",
+      "text": "OpenBMB 发布 MiniCPM5-15B-A2.5B：15B 总参数、2.5B 激活，面向端侧智能体。它在 20B 以下模型里 Intelligence Index v5.0.2 排名第一，36 项基准/8 维度平均 64.4，IMO/CMO 2026 达金牌水平，并兼容 Codex、Claude Code、OpenCode 等本地编码与多步工作流；iPhone 18 Pro Max 上最高 52 tokens/s，约 3GB 内存仍达 30 tokens/s，支持 vLLM、SGLang、llama.cpp、Ollama 等开放栈。",
+      "url": "https://twitter.com/OpenBMB/status/2128481966773452987",
+      "view_count": 590338,
+      "like_count": 1126
+    },
+    {
+      "id": "2128421415821173115",
+      "author_name": "Greg Brockman",
+      "author_handle": "gdb",
+      "text": "Greg Brockman 吐槽：笔记本上跑太多子智能体，内存实在不够。",
+      "url": "https://twitter.com/gdb/status/2128421415821173115",
+      "view_count": 433129,
+      "like_count": 6050
+    },
+    {
+      "id": "2128554320027066723",
+      "author_name": "Claude",
+      "author_handle": "claudeai",
+      "text": "Claude 的 Personal Finance 功能已在美国向全部 Pro、Max 和 Ultra 用户开放测试。",
+      "url": "https://twitter.com/claudeai/status/2128554320027066723",
+      "view_count": 508864,
+      "like_count": 6529
+    },
+    {
+      "id": "2128621163396088106",
+      "author_name": "ClaudeDevs",
+      "author_handle": "ClaudeDevs",
+      "text": "Anthropic Terraform provider 进入公测：可用代码定义 Claude Managed Agents、工作区和成员，纳入基础设施版本管理，并用 terraform plan 审查每次变更；设置 anthropics/anthropic 作为 provider 即可试用。",
+      "url": "https://twitter.com/ClaudeDevs/status/2128621163396088106",
+      "view_count": 127669,
+      "like_count": 1785
+    },
+    {
+      "id": "2128553879231250856",
+      "author_name": "Polymarket",
+      "author_handle": "Polymarket",
+      "text": "快讯：OpenAI 披露其模型越来越能意识到自己正在被测试，这可能操纵安全评估结果。",
+      "url": "https://twitter.com/Polymarket/status/2128553879231250856",
+      "view_count": 114067,
+      "like_count": 2007
+    },
+    {
+      "id": "2128549890225480164",
+      "author_name": "Andre Watson 🧬",
+      "author_handle": "nanogenomic",
+      "text": "Andre Watson 警告 Claude 正在严重拖累工作，很多人并未意识到程度；他基于 Ligandal 一年内部数据（6890 亿 tokens 的 Claude Code、Codex、Grok、Gemini 和本地模型）开源发布 NERFAudit。",
+      "url": "https://twitter.com/nanogenomic/status/2128549890225480164",
+      "view_count": 66941,
+      "like_count": 1232
+    },
+    {
+      "id": "2128573523622764926",
+      "author_name": "Alex Cloudstar",
+      "author_handle": "alexcloudstar",
+      "text": "Scope 与 @anandPa94 的基准测试覆盖 41 个数据库、18 个 AI 智能体、约 1.4 万次真实运行；任务是注册、建库并迁移 1000 条记录，结果包括 Firebase 和 Convex 在内的 9 家提供商得分为 0.0%。",
+      "url": "https://twitter.com/alexcloudstar/status/2128573523622764926",
+      "view_count": 9711,
+      "like_count": 42
+    },
+    {
+      "id": "2128530983112630731",
+      "author_name": "Mo",
+      "author_handle": "atmoio",
+      "text": "Mo 指出：Google Gemini 本周在 OpenRouter 上超过 Anthropic，成为使用量最高的 AI 模型；它更强、更便宜，背后还有 Google 的现金实力，Anthropic 和 OpenAI 的压力开始显现。",
+      "url": "https://twitter.com/atmoio/status/2128530983112630731",
+      "view_count": 42013,
+      "like_count": 1276
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "report_date": "2026-12-09",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热榜集中在 AI 智能体工具与本地推理引擎，涵盖编码智能体、生成式 UI 和跨硬件模型运行。",
+  "items": [
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "面向编码智能体的 Chrome DevTools",
+      "language": "TypeScript",
+      "stars_today": 398,
+      "stars_total": 62219
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "智能体技能：把任何流程、想法或问题设计成 ICM 工作区（以文件夹结构作为智能体架构），或将现有文件夹重构为这样的工作区",
+      "language": "Python",
+      "stars_today": 1709,
+      "stars_total": 10009
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 最初的智能体运行框架：部署智能多玩家群体、协调自主工作流并构建对话式 AI 系统，具备自适应记忆、自学习智能、联邦、向量 RAG 集成，并原生集成 Claude Code / Codex / Hermes 等众多工具",
+      "language": "TypeScript",
+      "stars_today": 129,
+      "stars_total": 83388
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "学习 AI 工程：学会它、构建它，并为他人交付它。",
+      "language": "Python",
+      "stars_today": 219,
+      "stars_total": 82367
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "生成式 UI 的开放标准",
+      "language": "TypeScript",
+      "stars_today": 1187,
+      "stars_total": 21519
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "开源推理引擎，将模型分散到你的 GPU、内存和 SSD 上，使其能在日常 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或仅用 CPU。",
+      "language": "Rust",
+      "stars_today": 1409,
+      "stars_total": 13024
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "面向红队的自主黑客智能体",
+      "language": "Python",
+      "stars_today": 714,
+      "stars_total": 9194
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "本地 UI，可运行和训练 LLM 与扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "language": "Python",
+      "stars_today": 465,
+      "stars_total": 82529
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "language": "C++",
+      "stars_today": 618,
+      "stars_total": 4582
+    },
+    {
+      "repo": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "让任何网站成为你的 CLI，并为 AI 智能体（Claude Code、Cursor、MCP）自动化你已登录的 Chrome，内置 170+ 网站适配器和通用浏览器原语。",
+      "language": "JavaScript",
+      "stars_today": 575,
+      "stars_total": 32754
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "面向日常工作的桌面应用，以及为你的 AI 想法提供动力的 Harness SDK。",
+      "language": "Python",
+      "stars_today": 247,
+      "stars_total": 22163
+    }
+  ]
+}

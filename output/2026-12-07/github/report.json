@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-12-07",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热的方向集中在本地大模型推理与面向 Agent 的开发工具链，多款本地推理引擎和 Agent 技能项目同时冲榜。",
+  "items": [
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "让大模型跑在任何消费级硬件上：Windows / Linux / Mac 一键安装，Strata 推理引擎支持 Intel、AMD、Nvidia 和 Apple 全部硬件。",
+      "language": "C++",
+      "stars_today": 1170,
+      "stars_total": 53771
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "面向日常工作的桌面应用，同时提供 Harness SDK 来驱动你的 AI 想法。",
+      "language": "Python",
+      "stars_today": 427,
+      "stars_total": 21343
+    },
+    {
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "面向 Apple Silicon 的 LLM 推理服务器，具备连续批处理与 SSD 缓存，可从 macOS 菜单栏管理。",
+      "language": "Python",
+      "stars_today": 306,
+      "stars_total": 24749
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "针对 NVIDIA Blackwell 优化的本地推理引擎。",
+      "language": "C++",
+      "stars_today": 304,
+      "stars_total": 3392
+    },
+    {
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical 是用于保护密钥、证书、访问权限和 AI Agent 的开源平台。",
+      "language": "TypeScript",
+      "stars_today": 702,
+      "stars_total": 32568
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "为编码 Agent 提供的 Chrome DevTools。",
+      "language": "TypeScript",
+      "stars_today": 405,
+      "stars_total": 61328
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent 技能：把任何流程、想法或问题设计成一个 ICM 工作区（以文件夹结构作为 Agent 架构），或把现有文件夹重构为这样的工作区。",
+      "language": "Python",
+      "stars_today": 2723,
+      "stars_total": 7263
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "运行和训练 LLM 与扩散模型的本地 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "language": "Python",
+      "stars_today": 476,
+      "stars_total": 81649
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "生成式 UI 的开放标准。",
+      "language": "TypeScript",
+      "stars_today": 1056,
+      "stars_total": 19258
+    }
+  ]
+}

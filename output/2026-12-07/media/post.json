@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-12-07T00:00:14.968Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 20,
+  "items": [
+    {
+      "source": "新智元",
+      "title": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747091&idx=1&sn=f26fa3dcb8f0c8d10ac27594f24c9a41",
+      "published_at": "2026-12-06T00:06:00.000Z",
+      "summary": "ASI启示录 2026-12-06 08:06 北京\n\n### **新智元报道**\n\n破天荒！\n\n就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份 措辞完全一致的联合声明 。\n\n能让两大AI巨头暂时放下恩怨、统一口径的，究竟是什么事？\n\n答案，恐怕比很多人想象的还要严重。\n\n过去几个月，两家公司在测试尚未发布的AI模型时，分别发现了保护互联网的部分密码学技术存在弱点。\n\n声明里最让人后背发凉的，是这句话——\n\n这些弱点深藏在底层数学里， 自始至终一直存在 。\n\n好家伙，兜兜转转，人类用了几十年的密码学体系，竟还藏着此前未被发现的数学隐患！\n\n偏偏这一次，OpenAI和An",
+      "priority_score": 228,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "OpenAI总裁力挺，Dot主动做出数学新发现！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747091&idx=2&sn=85244804656ad9d4633259d14d5caa9d",
+      "published_at": "2026-12-06T00:06:00.000Z",
+      "summary": "ASI启示录 2026-12-06 08:06 北京\n\n这次数学发现的起点是AI发来的一条消息\n\n### **新智元报道**\n\n12月4日下午四点，编码理论研究者Will Echols收到了一条消息。\n\n发件人不是同行，是他的OpenAI Dot——一个几个月前设好之后几乎忘掉的AI agent。\n\n消息的内容让他愣住了：\n\n我找到了A(32,12,15)的633个码字，比Brouwer表中的630多出3个。我检查了全部200,028对：每个码字重量15，最小距离12。\n\n下午四点的消息里，Dot 除了报出 633，还列出了从原编码中删掉的 6 个码字和新加的 9 个码字。\n\nEchols没有",
+      "priority_score": 222,
+      "matched_keywords": [
+        "OpenAI",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247967801&idx=2&sn=5390042a7397b3a4c05f86d9c6b7b190",
+      "published_at": "2026-12-06T09:51:00.000Z",
+      "summary": "关注前沿科技 2026-12-06 17:51 北京\n\n“下一代模型RL算力占比要提到50%”\n\n##### 衡宇 发自 上海西岸 量子位 | 公众号 QbitAI\n\n“ （M4） 可能是国内最好的模型。”\n\n在上海西岸的伙伴日现场， **MiniMax创始人兼CEO闫俊杰不止一次笑着说出这句话** 。他语气松弛，带着打完一场硬仗后的笃定，比两年前开放日演讲时更添了几分底气。\n\n有意思的是，当外界的目光仍聚焦于刚刚发布的M4的性能与推理成本时，这位37岁的掌舵人却透露了两个耐人寻味的数字。\n\n在MiniMax内部的评价体系里， **M4目前只拿到了50分** 。\n\n此外，这一轮强化学习仅使用了",
+      "priority_score": 128,
+      "matched_keywords": [
+        "MiniMax"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=1&sn=c1c48be47234a1b1e51212aefe9f77a2",
+      "published_at": "2026-12-06T09:03:00.000Z",
+      "summary": "原创关注LLM的 2026-12-06 17:03 北京\n\n大模型是怎样炼成的？\n\n编辑｜ooc\n\n央企、自研大模型、国产算力，这几个关键词放在一起，你会想到什么？\n\n可能是重大科研项目，是国产软硬件的技术攻关，也可能是一场正式的科技成果发布会。\n\n但这一次，中国电信选择了一种 AI 开发者们更熟悉的方式：开放模型权重、公开技术报告，以及连续三天直播分享大模型训练背后的工程实践。正式发布会还没开始，国内外开发者就已经上手测试起了这款模型。\n\n12 月 4 日，2026 数智科技生态大会在广州拉开帷幕，中国电信星辰大模型 4.1 迎来正式发布。\n\n作为中国电信每年集中展示技术创新成果的重要窗口，",
+      "priority_score": 128,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "published_at": "2026-12-06T19:11:59.000Z",
+      "summary": "We know Apple is[racing](https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic)to turn Siri into a fully[agentic AI](https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing)chatbot and is working to integrate it with third-party services. There had been ",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=2&sn=93564b678b50e517ed0b8e95b5057763",
+      "published_at": "2026-12-06T09:03:00.000Z",
+      "summary": "机器之心 2026-12-06 17:03 北京\n\n通用模型也要改写3D视觉领域了吗？\n\n机器之心编辑部\n\n一滴雨水落在摄像头上，挡住了正在跟踪的汽车；一块透明玻璃隔开两个空间，让视觉模型把玻璃后面的房间当成了玻璃本身。\n\n这些看似不起眼的干扰，却足以让传统 3D 视觉模型的预测出现严重偏差。\n\n近日，英伟达联合高校研究团队最近提出了一种新思路：让 AI 编程 Agent 根据每张图片、每段视频的具体情况，自己编写程序、调用视觉模型、组合几何信息，并反复检查预测结果。\n\n在最新论文《Agentic Geometric Perception》中， 研究者使用 GPT-6 Astra 驱动 Cod",
+      "priority_score": 122,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247967801&idx=1&sn=323e982da0e784a950bfd4824a4b9b59",
+      "published_at": "2026-12-06T09:51:00.000Z",
+      "summary": "原创关注前沿科技 2026-12-06 17:51 北京\n\n还有福利可以领取\n\n##### 金磊 发自 凹非寺 量子位 | 公众号 QbitAI\n\n那个纯用 **8192张昇腾** 训出来的285B大模型，正式发布了。\n\n它，就是前不久在AI圈引发不少关注的中国电信星辰大模型—— **Xing4.1-Preview** 。\n\n这款模型总参数量为2850亿，其中激活参数量为170亿，支持百万Token上下文，主打的就是Coding和长程Agent任务。\n\n根据此前SuperCLUE发布的成绩，它在代码和智能体场景中，都挤进了 **前三名** ：\n\n而这一次，Xing4.1-Preview在中国电",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "IF 2027 次日高光：未来就在新产品里",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118312&idx=1&sn=a777b199ee2d567cf38f7f516c023f3e",
+      "published_at": "2026-12-06T14:28:00.000Z",
+      "summary": "极客公园创新大会 2027 圆满收官！ \n\n上午，我们把目光投向「未来 500 天」。Manus 复盘了从爆火到推出新产品的这一年；有人认真讨论 AI 的未来为什么是量子计算；当每个人都能拥有一个 AI 助理，用户到底愿意把多少事交给它？在技术狂飙的时代，投资人又如何判断哪些机会值得长期押注？ \n\n下午，「新产品，超体验」轮番登场。一台普通笔记本跑起千亿参数模型，断网也能 Vibe Coding；一个放在桌面上的小盒子，像你一样看懂屏幕、操作电脑；一只会飞的宠物机器人首次公开亮相，它不帮你提高效率，只想陪着你。还有让睡眠交给科技来调节的智能床垫、陪普通人登山的外骨骼、把身体数据变成健康服务的 ",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747091&idx=3&sn=38b0fc83b3357027c742ef2e5a982e0e",
+      "published_at": "2026-12-06T00:06:00.000Z",
+      "summary": "新智元 2026-12-06 08:06 北京\n\n### **新智元报道**\n\n具身智能正从单个机器人走向多机器人协同：双臂协作装配、多机器人搬运、群体调度……当大语言模型凭借「预训练+强化学习后训练」实现能力跃迁，多智能体具身智能能否走通同样的道路？\n\n中山大学团队提出TeamFlowRL，这是世界首个面向多智能体生成式策略的在线强化学习后训练框架，首次让离线预训练的多智能体流策略在与环境的交互中持续进化，并首次在多机械臂协作中验证成功，为多智能体具身智能打开了在线进化的大门。\n\n**论文：** [https://arxiv.org/abs/2611.32645](https://arxiv",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published_at": "2026-12-06T21:42:49.000Z",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "配个“错题本”，Agent越学越聪明！南理工等让补丁经验跨漏洞复用，修复率达90.46%｜ICSE'27",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247967801&idx=3&sn=61bcc5e83d1f1a4ba1b14dce043518f5",
+      "published_at": "2026-12-06T09:51:00.000Z",
+      "summary": "关注前沿科技 2026-12-06 17:51 北京\n\nAgent不用每次都从零开始了\n\n##### EvoRepair团队 投稿 量子位 | 公众号QbitAI\n\n想让Agent修好漏洞，过去的办法无非是换更强的模型、给更多工具、喂更长的上下文或多试几轮。\n\n它们关注的，都是Agent该怎么修好眼前这个漏洞。\n\n来自 **南京理工大学、南京大学** 和 **慕尼黑工业大学** 的研究团队换了个角度：\n**Agent该把什么从这一次修复带到下一次？**\n他们提出 **EvoRepair** ，给Agent配了一本会自己更新的“错题本”，修成功的要记，修失败的也要记， **不换模型，也不微调权重",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published_at": "2026-12-06T21:03:40.000Z",
+      "summary": "This was probably inevitable.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published_at": "2026-12-06T20:29:22.000Z",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published_at": "2026-12-06T16:32:36.000Z",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "published_at": "2026-12-06T16:21:15.000Z",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including[Tidal](https://www.theverge.com/tech/959211/tidal-ai-music-policy-demonetizingdetect-label)and[Deezer](https://www.theverge.com/news/870186/deezer-ai-music-detection-commercially",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "不是，AI怎么先过上我想要的人生了？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810005&idx=1&sn=5f8514d30a43cd01eba5be402aba38ad",
+      "published_at": "2026-12-06T11:32:00.000Z",
+      "summary": "原创腾讯程序员 2026-12-06 19:32 广东\n\n[跳转微信打开](https://wechat2rss.xlab.app/link-proxy/?k=2b607a42&amp;r=1&amp;u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMjM5ODYwMjI2MA%3D%3D%26mid%3D2649810005%26idx%3D1%26sn%3D5f8514d30a43cd01eba5be402aba38ad)",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "倒计时3天｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247967801&idx=4&sn=ea29410d17f2f6032b3f6308f82e2dac",
+      "published_at": "2026-12-06T09:51:00.000Z",
+      "summary": "关注前沿科技 2026-12-06 17:51 北京\n\n12.9 北京，来MEET2027现场\n\n##### MEET组委会 发自 凹非寺 量子位 | 公众号QbitAI\n\n2026年，AI领域最显著的变化发生在交付现场：模型开始接手任务，机器人离开舞台走进产线，智能体被嵌进组织的日常流程。这些事分散在不同行业与场景里，我们却从中看到了同一条线索。\n\n12月9日，量子位主办的 MEET2027智能未来大会 将在北京·金茂万丽酒店举行。 学术、产业、投资 不同方向上的一线实践者，将在这里共同来回答：当AI从模型能力变成可交付的系统产出，是谁在把它送进真实场景，又是谁在底层为它提供支撑？\n\n来ME",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=3&sn=820a791c93e190f2322f493fefc80dfc",
+      "published_at": "2026-12-06T09:03:00.000Z",
+      "summary": "机器之心 2026-12-06 17:03 北京\n\n让 AI 在嘈杂中听清目标人声。\n\n咖啡馆里的交谈声、商场里的背景音乐、街道上突然响起的车鸣，都会与目标人声一起进入麦克风。视听语音处理系统要在这样的环境里，持续提取出目标人声。\n\n图 1｜真实声学场景中的人声提取：小型房间、咖啡馆、商场和室外街道。\n\n当干扰声也是人声时，系统还得分清： 混在一起的这些声音中，哪一个才属于镜头前正在说话的人？\n\n清华大学联合青海大学等机构的研究团队，在 NeurIPS 2026 论文中提出了 Falcon 。它结合目标说话人的嘴部视频与混合音频，借助口型线索，从多人说话和环境噪声中提取目标语音。\n\n为了 兼顾",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "只剩3天！AI圈一年一度的年终聚会等你来！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247967784&idx=1&sn=e520e833610357d5fe082c950ed396c7",
+      "published_at": "2026-12-06T07:40:00.000Z",
+      "summary": "想在岁末看清技术收敛的方向、摸准明年AI商业化的真脉搏？\n📅12月9日 📍北京金茂万丽酒店\n这一场AI年度风向标大会，你可别错过了！<a data-unique-id=\"mx8dmbqp-n4jbag\" target=\"_blank\" class=\"weapp_text_link\" data-miniprogram-type=\"text\" data-miniprogram-appid=\"wxe8a015203d67e81c\" data-miniprogram-path=\"pages/event-detail/event-detail?id=4883534689300&amp;trackin",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "当好产品开始懂得「分寸感」：2026 年度极客最爱好物",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118292&idx=1&sn=8fce8b3e5c7e3007468855850742ad48",
+      "published_at": "2026-12-06T06:40:00.000Z",
+      "summary": "原创极客公园 2026-12-06 14:40 北京\n\n少一点刻意迁就，多一分恰到好处的默契。\n\n[跳转微信打开](https://wechat2rss.xlab.app/link-proxy/?k=081d7c5c&amp;r=1&amp;u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMTMwNDMwODQ0MQ%3D%3D%26mid%3D2653118292%26idx%3D1%26sn%3D8fce8b3e5c7e3007468855850742ad48)",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

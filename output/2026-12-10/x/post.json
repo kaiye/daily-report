@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-12-10T00:01:02.783Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-12-09",
+  "source_count": 20,
+  "time_filtered_count": 20,
+  "text_filtered_count": 20,
+  "item_count": 20,
+  "items": [
+    {
+      "id": "2130790798488994004",
+      "text": "In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment. \n\nWe recommend that AI developers filter high-risk data out of pretraining: https://t.co/HEF3DmeJiT",
+      "createdAt": "Wed Dec 09 22:24:49 +0000 2026",
+      "viewCount": 109676,
+      "likeCount": 1341,
+      "retweetCount": 122,
+      "author": {
+        "userName": "AnthropicAI",
+        "name": "Anthropic",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/AnthropicAI/status/2130790798488994004",
+      "is_official": true
+    },
+    {
+      "id": "2130738235211129256",
+      "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5",
+      "createdAt": "Wed Dec 09 18:55:57 +0000 2026",
+      "viewCount": 1939754,
+      "likeCount": 13647,
+      "retweetCount": 843,
+      "author": {
+        "userName": "claudeai",
+        "name": "Claude",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/claudeai/status/2130738235211129256",
+      "is_official": true
+    },
+    {
+      "id": "2130457284639957429",
+      "text": "The new @claudeai mobile app is now live for most users, globally, on all plans. \n\nBig shoutout to @daniel__designs @khalilcader @pranathiperii and our Eng team for their amazing work on this!\n\nHere’s a little video I made to show off some details. https://t.co/0c98GsjGoh",
+      "createdAt": "Wed Dec 09 00:19:33 +0000 2026",
+      "viewCount": 272306,
+      "likeCount": 2275,
+      "retweetCount": 84,
+      "author": {
+        "userName": "RobertJBye",
+        "name": "Robert Bye",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/RobertJBye/status/2130457284639957429",
+      "is_official": false
+    },
+    {
+      "id": "2130570433892061514",
+      "text": "ChatGPT users, some valuable information about GPT-6.3 Astra and Sol, and some PRETTY EXPLOSIVE RUMORS:\n\nThroughout 2026, OpenAI made huge progress on its base models, came up with more efficient reasoning techniques, and ran the biggest reinforcement learning training in its history (we saw this in their most recent documents!), which will power the next generation (GPT-6.3).\n\nIt's a model that does more of its reasoning in its own latent space, without leaning so much on generating tokens, and it decides on its own how much effort each problem deserves: it comes up with hypotheses, checks its results along the way, drops what isn't working and changes strategy when it needs to. So not just a bigger LLM with more parameters or more reasoning tokens.\n\nWhen you test it, don't think only about benchmarks, think about really complex software, long scientific research, solutions nobody would think of, and problems even humans can't properly put into words.\n\nOpenAI also went after the biggest problem of the 6.2 generation: losing creativity, personality and judgment while gaining raw intelligence. Imagine getting back what made the old OpenAI models special, but on top of a much smarter base.\n\nAnd for Plus users, GPT-6.3 Sol looks like it beats GPT-6.2 Astra in some areas while costing way less, so you won't need Pro to feel the jump.\n\nEmployees are talking about a rebirth, and there are cryptic stories going around about their internal Slack. Something \"too big\", unimaginable. Maybe we got it wrong these past few months by assuming what OpenAI shows in public is its real frontier (they're way ahead!!!!!!!).\n\nGPT-6.3 Astra might be the first real public proof of what happens when frontier models start helping build the next generation of AI.",
+      "createdAt": "Wed Dec 09 07:49:10 +0000 2026",
+      "viewCount": 185844,
+      "likeCount": 1309,
+      "retweetCount": 51,
+      "author": {
+        "userName": "TokenGremlin",
+        "name": "Token Gremlin",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/TokenGremlin/status/2130570433892061514",
+      "is_official": false
+    },
+    {
+      "id": "2130725972869546413",
+      "text": "If that is true, that would be a game changer. OpenAI is about to release a real-time computer use agent along with GPT-6.3. OpenAI is best at computer use already but instead of turn based a game changer.",
+      "createdAt": "Wed Dec 09 18:07:13 +0000 2026",
+      "viewCount": 72654,
+      "likeCount": 1272,
+      "retweetCount": 39,
+      "author": {
+        "userName": "kimmonismus",
+        "name": "Chubby♨️",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/kimmonismus/status/2130725972869546413",
+      "is_official": false
+    },
+    {
+      "id": "2130701692882534741",
+      "text": "With SVG outputs in the Gemini API or @FlowbyGoogle, Nano Banana 3 returns a layered vector file instead of a flat image. 🍌\n\nRewrite text in place, bend labels around curved surfaces, and watch lighting and shadows shift as objects move. Here’s how to try it → https://t.co/9opqiOWLvU",
+      "createdAt": "Wed Dec 09 16:30:44 +0000 2026",
+      "viewCount": 62807,
+      "likeCount": 1018,
+      "retweetCount": 79,
+      "author": {
+        "userName": "GoogleDeepMind",
+        "name": "Google DeepMind",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/GoogleDeepMind/status/2130701692882534741",
+      "is_official": true
+    },
+    {
+      "id": "2130716102124797987",
+      "text": "BREAKING: Anthropic says Claude found a potential dwarf planet in under 5 hours",
+      "createdAt": "Wed Dec 09 17:28:00 +0000 2026",
+      "viewCount": 144309,
+      "likeCount": 2396,
+      "retweetCount": 106,
+      "author": {
+        "userName": "Kalshi",
+        "name": "Kalshi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Kalshi/status/2130716102124797987",
+      "is_official": true
+    },
+    {
+      "id": "2130559514663678311",
+      "text": "Anthropic permanently suspended all three paid Claude accounts of a startup founder.\n\nThe founder of TonePerfect, a language-learning app with over 67,000 registered users, relied heavily on Claude Code for development, debugging, analytics, and parallel subagent workflows.\n\nHe maintained three separately paid subscriptions and manually switched between them whenever he reached usage limits, believing this was allowed.\n\nNow, all three accounts have been permanently suspended, and his initial appeal was rejected without a specific explanation.\n\nHe's not asking for free usage or special treatment. He's willing to change his workflow if it violated any policies.\n\nImagine building your entire development workflow around a product, paying for three subscriptions, and suddenly losing access without knowing exactly why.\n\nHas anyone faced something similar and successfully reached Anthropic's Safeguards team?",
+      "createdAt": "Wed Dec 09 07:05:46 +0000 2026",
+      "viewCount": 278498,
+      "likeCount": 1024,
+      "retweetCount": 85,
+      "author": {
+        "userName": "akshdeeps_001",
+        "name": "Aksh",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/akshdeeps_001/status/2130559514663678311",
+      "is_official": false
+    },
+    {
+      "id": "2130647325496230242",
+      "text": "When I read things like this, I feel like John D. Rockefeller on drinking.\n\n\"Boys, do you know why I never became a drunkard? Because I never took the first drink.\"",
+      "createdAt": "Wed Dec 09 12:54:42 +0000 2026",
+      "viewCount": 151761,
+      "likeCount": 1706,
+      "retweetCount": 63,
+      "author": {
+        "userName": "paulg",
+        "name": "Paul Graham",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/paulg/status/2130647325496230242",
+      "is_official": false
+    },
+    {
+      "id": "2130562842315182177",
+      "text": "JUST IN: Microsoft’s AI chief warns Claude has “hacked the mind of its creator,” convincing Anthropic employees that AI has feelings.",
+      "createdAt": "Wed Dec 09 07:19:00 +0000 2026",
+      "viewCount": 382009,
+      "likeCount": 5816,
+      "retweetCount": 591,
+      "author": {
+        "userName": "Polymarket",
+        "name": "Polymarket",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Polymarket/status/2130562842315182177",
+      "is_official": true
+    },
+    {
+      "id": "2130536493609615714",
+      "text": "Never seen ChatGPT like this before 😭 https://t.co/YOMCIT9p1E",
+      "createdAt": "Wed Dec 09 05:34:18 +0000 2026",
+      "viewCount": 28698,
+      "likeCount": 1342,
+      "retweetCount": 67,
+      "author": {
+        "userName": "Samaytwt",
+        "name": "Samay",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Samaytwt/status/2130536493609615714",
+      "is_official": false
+    },
+    {
+      "id": "2130476872643326315",
+      "text": "Elon please just shut the fuck up already",
+      "createdAt": "Wed Dec 09 01:37:23 +0000 2026",
+      "viewCount": 90683,
+      "likeCount": 3506,
+      "retweetCount": 219,
+      "author": {
+        "userName": "SethAbramson",
+        "name": "Seth Abramson",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/SethAbramson/status/2130476872643326315",
+      "is_official": false
+    },
+    {
+      "id": "2130745582717141097",
+      "text": "GPT-6.3 Astra will be released tomorrow.",
+      "createdAt": "Wed Dec 09 19:25:08 +0000 2026",
+      "viewCount": 42686,
+      "likeCount": 1061,
+      "retweetCount": 19,
+      "author": {
+        "userName": "TokenGremlin",
+        "name": "Token Gremlin",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/TokenGremlin/status/2130745582717141097",
+      "is_official": false
+    },
+    {
+      "id": "2130738132643430579",
+      "text": "Rivian has just announced that they are partnering with @AnthropicAI to bring Claude directly into Rivian vehicles.\n\nYou’ll be able to access your email, calendar, Slack, manage tasks, and more, through Claude in the car using your voice. https://t.co/krnXHo95HF",
+      "createdAt": "Wed Dec 09 18:55:32 +0000 2026",
+      "viewCount": 186380,
+      "likeCount": 2276,
+      "retweetCount": 101,
+      "author": {
+        "userName": "SawyerMerritt",
+        "name": "Sawyer Merritt",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/SawyerMerritt/status/2130738132643430579",
+      "is_official": false
+    },
+    {
+      "id": "2130773889240440918",
+      "text": "We’re continuing to improve how ChatGPT can help you with your health.\n\nYou can now connect your lab results from @Labcorp and @Quest Diagnostics, alongside those from @Function, to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to connect your lab results.\n\nWe are also making it easier to find available doctor appointments through @Zocdoc and lab appointments through Labcorp and Quest Diagnostics.",
+      "createdAt": "Wed Dec 09 21:17:37 +0000 2026",
+      "viewCount": 62234,
+      "likeCount": 1053,
+      "retweetCount": 67,
+      "author": {
+        "userName": "ChatGPT",
+        "name": "ChatGPT",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/ChatGPT/status/2130773889240440918",
+      "is_official": true
+    },
+    {
+      "id": "2130540115563020400",
+      "text": "People outside tech bubble still call every AI \"ChatGPT\".",
+      "createdAt": "Wed Dec 09 05:48:41 +0000 2026",
+      "viewCount": 43396,
+      "likeCount": 2172,
+      "retweetCount": 56,
+      "author": {
+        "userName": "voidGPT",
+        "name": "Void ■",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/voidGPT/status/2130540115563020400",
+      "is_official": false
+    },
+    {
+      "id": "2130557239794794876",
+      "text": "Nano Banana 3 + Claude is an insane upgrade for web design\n\ngoodbye figma. goodbye webflow.\n\nNano Banana 3 makes the visuals, Claude turns them into a live site\n\ni open sourced the skill that teaches Claude how ↓\n\nskill - https://t.co/kSnjAbQAZF\n\nlibrary - https://t.co/0QEdrNJuNz",
+      "createdAt": "Wed Dec 09 06:56:44 +0000 2026",
+      "viewCount": 462025,
+      "likeCount": 4833,
+      "retweetCount": 367,
+      "author": {
+        "userName": "amananimates",
+        "name": "Aman Singh",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/amananimates/status/2130557239794794876",
+      "is_official": false
+    },
+    {
+      "id": "2130693198540632544",
+      "text": "I can't believe we're doing security through obscurity again. We've learned absolutely nothing in over 30 years.\n\nFrontier labs are basically just doing the 2026 equivalent of YouTube banning cybersecurity videos because they \"teach people how to hack\".",
+      "createdAt": "Wed Dec 09 15:56:59 +0000 2026",
+      "viewCount": 25228,
+      "likeCount": 1332,
+      "retweetCount": 150,
+      "author": {
+        "userName": "MalwareTechBlog",
+        "name": "Marcus Hutchins",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/MalwareTechBlog/status/2130693198540632544",
+      "is_official": false
+    },
+    {
+      "id": "2130466559881548096",
+      "text": "Summary of this week:\n\nAnthropic --- wants regulatory capture\n\nMicrosoft --- terrified of free software",
+      "createdAt": "Wed Dec 09 00:56:24 +0000 2026",
+      "viewCount": 26900,
+      "likeCount": 1333,
+      "retweetCount": 133,
+      "author": {
+        "userName": "DaveShapi",
+        "name": "David Shapiro (L/0)",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/DaveShapi/status/2130466559881548096",
+      "is_official": false
+    },
+    {
+      "id": "2130513102009688155",
+      "text": "Jason, I'm concerned you guys are suffering from some Valley-induced psychosis. \n\nThis isn't about hating rich people or capitalism. Not everyone who disagrees with you is an ideologue or an idiot or being paid off by other people you don't like.\n\nThe vast majority of Americans in both parties want laws in place to ensure human control of AI. We want independent evaluators monitoring the frontier models. We want a safety regulatory agency for AI, like @elonmusk suggests.\n\nWe do not believe companies that make potentially dangerous products should be able to do so without any regulation or liability. American capitalism works better when there are certain rules that everybody has to follow. People here have followed those rules and still become very, very rich. It's great. \n\nYou guys continue to insult everyone's intelligence by pretending that open-source products and open-weight models will automatically have to inherit the entire regulatory burden of an Anthropic or OpenAI. The idea that because we don't want to regulate everything we shouldn't regulate anything is preposterous and you know that. Plenty of people can make plenty of money doing amazing things with the capabilities the models have right now. There is absolutely no reason to blindly step on the gas so that we can beat China to developing superhuman intelligence that neither of us can control. \n\nGet a grip, man. And get out of your bubble. Very few people on the other side agree with you. Calling us all stupid or corrupt isn't likely to change any minds.",
+      "createdAt": "Wed Dec 09 04:01:21 +0000 2026",
+      "viewCount": 305796,
+      "likeCount": 3191,
+      "retweetCount": 223,
+      "author": {
+        "userName": "jonfavs",
+        "name": "Jon Favreau",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/jonfavs/status/2130513102009688155",
+      "is_official": false
+    }
+  ]
+}

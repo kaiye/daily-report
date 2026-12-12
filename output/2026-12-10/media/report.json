@@ -1,0 +1,71 @@
+{
+  "report_date": "2026-12-10",
+  "section": "media",
+  "title": "媒体资讯",
+  "summary": "当日重点集中在OpenAI与谷歌推进AI代理和安全能力、Anthropic把Claude拓展到协作与科研发现，以及DeepSeek推理优化和AI药物发现的大额融资。",
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI为ChatGPT新增涉暴力风险对话干预机制",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published_at": "2026-12-09T23:19:04.000Z",
+      "summary": "OpenAI称当对话持续表现出对暴力的关注时，ChatGPT会发出警告、终止对话并可能暂停账户访问。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ChatGPT重回美国iPhone免费应用下载榜首位",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "published_at": "2026-12-09T17:47:47.000Z",
+      "summary": "该榜单显示ChatGPT之后依次是Google Gemini、TikTok、WhatsApp和Google等应用。"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "谷歌面向工作场景全球推出Gemini AI代理",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "published_at": "2026-12-09T14:30:00.000Z",
+      "summary": "该工作型AI代理可在Google Workspace及Slack等关联服务中执行任务。"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Google AI Ultra订阅可在部分编程代理中使用",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_at": "2026-12-09T22:30:00.000Z",
+      "summary": "符合条件的用户可在Amp、Vercel的fx、Hermes Agent、OpenClaw、OpenCode和Pi等编程代理中使用Gemini 4。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Claude新增探索页可查找同事创建的Artifacts",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "published_at": "2026-12-09T19:00:00.000Z",
+      "summary": "新页面让用户发现同事创建的Artifacts，Anthropic同时推出一个精选公共Artifacts页面。"
+    },
+    {
+      "source": "量子位",
+      "title": "多伦多大学博士生用一条提示让Claude发现新的矮行星候选体",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247968630&idx=2&sn=ef68b29c16ce38b393fea39132b77b23",
+      "published_at": "2026-12-09T04:15:00.000Z",
+      "summary": "该博士生原本让Claude寻找太阳系第九行星，结果它在公开望远镜历史数据中找出一颗此前未被确认的矮行星候选体，整个过程不到5小时。"
+    },
+    {
+      "source": "机器之心",
+      "title": "阿里RTP团队用异构芯片推理DeepSeek-V4-Flash，单位卡吞吐最高提升1.82倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=1&sn=10a29303aa4dcf8823d6a34b31d62332",
+      "published_at": "2026-12-09T04:00:00.000Z",
+      "summary": "该团队让算力卡承担Prefill、平头哥PPU承担Decode，在跨机房异构集群上跑通统一推理引擎RTP并提升吞吐。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AgentPhone获450万美元融资，让AI代理拥有专属电话号码",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "published_at": "2026-12-09T15:25:26.000Z",
+      "summary": "这家YC支持的初创公司允许AI代理自行注册电话号码，并跨多个消息平台通信。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI药物发现公司Valkai融资后估值达15亿美元",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published_at": "2026-12-09T22:19:32.000Z",
+      "summary": "这家由29岁Vignesh Rajendran运营、成立近两年的公司在周三宣布B轮融资，投资方包括Sequoia、Index和a16z。"
+    }
+  ]
+}

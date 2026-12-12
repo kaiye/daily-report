@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">DEC 03, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期最明显的共同信号是：前沿模型竞争已从跑分蔓延到真实世界——AI 智能体被用于攻击与防御、企业私有化部署落地，同时能力突破也在冲击编译器安全、数学难题与开发者工作流。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@AravSrinivas</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Aravind Srinivas</span>：10月底到11月初，有攻击者操控一个自主AI智能体对Perplexity持续进攻两周，企图窃取Amazon Bedrock凭证来获取前沿模型访问权限，峰值时13分钟内发出约4.8万次请求。
+          </p>
+          <p class="item-metric">👁 661.2K · ❤️ 5.9K</p>
+          <a class="item-link" href="https://twitter.com/AravSrinivas/status/2128185898470908147">https://twitter.com/AravSrinivas/status/2128185898470908147</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：Dots现已纳入全球Plus、Pro、Business和Enterprise套餐，连欧盟、英国、冰岛、挪威、瑞士和列支敦士登也包含在内，正在ChatGPT中逐步推送。
+          </p>
+          <p class="item-metric">👁 2.0M · ❤️ 13.5K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2128136924430991456">https://twitter.com/OpenAI/status/2128136924430991456</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@theaidesk_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">AI Desk</span>：爆料称Gemini 5 Krypton在Artificial Analysis智能指数上拿到69分，编码、智能体任务、电脑操作、科学与推理多项表现惊艳，谷歌或在2026年底打出最后一记重拳；同时Claude Sonnet 5.6与Opus 5.6据传最快下周登场。
+          </p>
+          <p class="item-metric">👁 166.1K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/theaidesk_/status/2128155070801809597">https://twitter.com/theaidesk_/status/2128155070801809597</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@dummerspast39</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Binkg</span>：Anthropic让Claude去证明Rust的内存安全，结果Claude找出编译器里几十个漏洞：几行普通Rust代码就能让编译器放行并输出垃圾数据，而编译器自2019年起就一直接受这类代码，修复仍未发布。
+          </p>
+          <p class="item-metric">👁 336.0K · ❤️ 2.2K</p>
+          <a class="item-link" href="https://twitter.com/dummerspast39/status/2128177754692587928">https://twitter.com/dummerspast39/status/2128177754692587928</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@calc_guy</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Calc</span>：有人整理出一套斯坦福AI课程，只花两小时就能学会用AI搭建并自动化几乎任何东西，强烈建议先收藏。
+          </p>
+          <p class="item-metric">👁 605.4K · ❤️ 7.6K</p>
+          <a class="item-link" href="https://twitter.com/calc_guy/status/2127999990215651679">https://twitter.com/calc_guy/status/2127999990215651679</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@lydiahallie</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Lydia Hallie ✨</span>：Claude Code 现已在多数1M模型上默认启用400k自动压缩，长会话更省额度；想保留完整1M上下文可运行 &quot;/autocompact 1m&quot; 或在 /config 里设置。
+          </p>
+          <p class="item-metric">👁 347.4K · ❤️ 3.1K</p>
+          <a class="item-link" href="https://twitter.com/lydiahallie/status/2127937350835806672">https://twitter.com/lydiahallie/status/2127937350835806672</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@OpenAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">OpenAI</span>：客户现在可通过AWS AI Factories在自家数据中心内运行OpenAI模型：AWS负责构建并运营专属基础设施，推理始终留在客户安全边界内，团队沿用现有的Amazon Bedrock API。
+          </p>
+          <p class="item-metric">👁 358.8K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/OpenAI/status/2128193948124619259">https://twitter.com/OpenAI/status/2128193948124619259</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@crazyMLguy</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Crazy ML</span>：OpenUncensored发布Ergo Uncensored，对亚马逊1.1万亿参数（55B激活）模型做abliteration：4块NVIDIA B300、626GB权重，仅修改39个BF16张量，12分钟完成权重改写，无需全量重训。
+          </p>
+          <p class="item-metric">👁 92.9K · ❤️ 2.0K</p>
+          <a class="item-link" href="https://twitter.com/crazyMLguy/status/2127929490601078930">https://twitter.com/crazyMLguy/status/2127929490601078930</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：Anthropic内部Claude模型声称已自主解决长期悬而未决的不变子空间问题。
+          </p>
+          <p class="item-metric">👁 190.6K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2128217387396956581">https://twitter.com/Polymarket/status/2128217387396956581</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@akashkhan74040</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Akash | AI Tools &amp; News</span>：别再把Claude当实习生使唤：不要说&quot;分析一下&quot;&quot;做个计划&quot;&quot;给点想法&quot;，这里有10条可直接复制粘贴的提示词。
+          </p>
+          <p class="item-metric">👁 1.5M · ❤️ 4.8K</p>
+          <a class="item-link" href="https://twitter.com/akashkhan74040/status/2127930773189865928">https://twitter.com/akashkhan74040/status/2127930773189865928</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,385 @@
+{
+  "generated_at": "2026-12-12T00:00:17.542Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 31,
+  "items": [
+    {
+      "source": "新智元",
+      "title": "刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=1&sn=1fe6a100ec3700d9833d87e2dc15654b",
+      "published_at": "2026-12-11T00:11:00.000Z",
+      "summary": "原创ASI启示录 2026-12-11 08:11 北京\n\n### **新智元报道**\n\n就在刚刚，Anthropic经济团队挂出一篇45页重磅论文： **《递归自我改进与AI进步的速度》。**\n\nAGI到底哪天到来？\n\n在这篇论文里，经济学家用219种严密的推演，算出了答案——\n\n2028年底！\n\n论文的结论是： **如果不采取极端的「刹车」措施，到2028年底，AI在绝大多数脑力劳动上，将有超过一半的概率完全碾压人类最强大脑！**\n\n而在Anthropic内部，已经用上神秘模型Model 7了！\n\n下面这张AI能力增长曲线图，瞬间刷屏全网。过去Claude的能力指数（AECI）每年增长15",
+      "priority_score": 322,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude",
+        "AGI"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118806&idx=1&sn=82323cddf5cf50d2ee8442721dde7de6",
+      "published_at": "2026-12-11T00:33:00.000Z",
+      "summary": "苏子华 2026-12-11 08:33 新加坡\n\n· 苹果推出 iPhone 新分期机制：逾期不还款，手机功能将受限\n\n## Anthropic 首席执行官达里奥·阿莫代伊当选《时代》2026 年度人物\n\n12 月 10 日，《时代》杂志公布 2026 年度人物，Anthropic 联合创始人兼首席执行官达里奥·阿莫代伊当选。杂志认为，阿莫代伊及其领导的 Anthropic 已成为全球人工智能竞赛中的关键力量，其技术发展和安全决策将对 AI 行业乃至社会产生重要影响。\n\n阿莫代伊曾在百度从事 AI 研究，后加入 OpenAI 并参与推动大语言模型研发及安全研究。2019 年，他与其他研究人员",
+      "priority_score": 228,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "不采真机数据，VLM直接上真机，零样本成功率56%！南洋理工开源",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767",
+      "published_at": "2026-12-11T00:11:00.000Z",
+      "summary": "新智元 2026-12-11 08:11 北京\n\n### **新智元报道**\n\n南洋理工大学S-Lab开源的RoMA，在合成仿真中学习机器人操作，再零样本迁移到真机。操作训练 **没用过一条真机数据，也没见过一帧真实相机画面** 。\n\nGPT-6Astra写代码，在SAPIEN里生成 **5,000个可自动判定任务成败的环境** 。团队用这些环境继续训练Qwen3.8-27B，把模型原有的2D定位与数学计算用于机器人操作。负责出动作的是 **RoMA-27B** 。\n\n真机测试中，胶带卷套上可乐罐后，夹爪没能按计划抬起，模型根据相机反馈改为只上抬3cm。换到另一个任务，画面亮度只有平时约20%",
+      "priority_score": 228,
+      "matched_keywords": [
+        "GPT",
+        "Qwen"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "summary": "OpenAI is[rolling out GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text tran",
+      "priority_score": 222,
+      "matched_keywords": [
+        "OpenAI",
+        "GPT"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118858&idx=2&sn=e1bf217edf17bc9ad2a3a727c332af02",
+      "published_at": "2026-12-11T06:59:00.000Z",
+      "summary": "原创郑玄 2026-12-11 14:59 江苏\n\n收购 DuckDB，AWS 想把这个原本让人在笔记本上就能搞定数据分析的高效工具，变成 Agent 查数据时最好用的引擎。\n\n**作者｜郑玄**\n\n今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。\n\n在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 Du",
+      "priority_score": 174,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET2027",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969454&idx=2&sn=bb7847fc19816fc2067f99079a9777f9",
+      "published_at": "2026-12-11T06:35:00.000Z",
+      "summary": "关注前沿科技 2026-12-11 14:35 北京\n\n从一条高铁重轨产线，看高端制造为什么需要AI。\n\n##### 编辑部 整理自MEET2027 量子位 | 公众号QbitAI\n\n当AI Agent开始在数字世界接管越来越复杂的工作流，一场相似的变革也正在工业生产线上发生。\n\n今年1月，西门子与英伟达宣布联手构建工业AI操作系统，试图用AI重塑整个工业价值链；国内钢铁巨头也相继出手，河钢集团和中国宝武分别于1月、4月发布钢铁行业全域大模型威赛博2.0、上线AI智慧高炉。\n\n从全球工业巨头到国内制造业龙头，AI正在深入高端制造的核心环节： **工艺决策与生产控制。**\n\n如何将一线工艺专家数",
+      "priority_score": 150,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05",
+      "published_at": "2026-12-11T04:04:00.000Z",
+      "summary": "机器之心 2026-12-11 12:04 北京\n\n兼顾专项决策能力与轻量化部署的新选择。\n\n机器之心发布\n\n在复杂研发场景中跑过 Agent 的开发者，几乎都有过类似的体验：Agent 调用大模型并不只是为了 “写代码”，大量 Token 和等待时间，其实都烧在了高频的琐碎判断上 —— 下一步该调哪个工具、几千行日志要不要留、任务算不算完成、该上大模型还是小模型。把这些边界清晰的判断从昂贵的主模型里剥离出来，交给一个轻量、便宜的专用决策小模型接管，正成为 Agent 降本提效的新共识。\n\n当前决策模型大多面向通用场景，而软件工程中的决策高度依赖具体项目的代码逻辑、工程约束和执行状态。这些判断",
+      "priority_score": 150,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "杨慧：AI 的下一次提速，可能来自量子计算",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118858&idx=1&sn=44e3eb6b0b3e5214c301631eae86e935",
+      "published_at": "2026-12-11T06:59:00.000Z",
+      "summary": "原创汤一涛 2026-12-11 14:59 江苏\n\n省下来的算力，会变成 AI 多一次迭代的机会。\n\n**作者｜汤一涛** **编辑｜靖宇**\n\n过去一年，大模型正在给机器人装上「大脑」。谷歌 DeepMind 今年 7 月发布的 Gemini Robotics 2，已经能控制人形机器人的五指灵巧手打结、封密封袋；Physical Intelligence 在 4 月发布的 π0.7，能在没见过的环境里听懂指令、完成多步骤任务。机器人开始从只会重复单一任务，向应对陌生场景迈进。\n\n但机器人越能干、任务越长，它面对的选择也在指数级增长。\n\n机器人把一个东西从左手递到右手，背后就是一棵不断分叉的",
+      "priority_score": 128,
+      "matched_keywords": [
+        "DeepMind"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published_at": "2026-12-11T07:41:20.000Z",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969454&idx=1&sn=5b0efe3a8ff16cbc160c899bc5ecb885",
+      "published_at": "2026-12-11T06:35:00.000Z",
+      "summary": "原创关注前沿科技 2026-12-11 14:35 北京\n\n纯代码Coding有声视频\n\n##### 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI\n\n这帮搞AI的，是真能整活儿啊！！！\n\n来，先把音量调大，看段视频。\n\n猜猜，这里面哪些东西是AI写代码生成的？\n\n**答案是，全部。**\n\n从星空下的小熊、旁边跳动的篝火，到小熊的动作、画面下方的字幕，甚至你耳朵听到的声音，都是AI靠一行行代码手搓出来的。\n\n没有调用外部音视频生成模型，也没有嵌入现成的音视频素材——\n\n纯Coding！\n\n同一句台词，小熊换了个片场，连说话的语调都换了。\n\n当然了，这段也是靠纯代码硬搓出来的。\n\n不是，手",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Qwen"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=2&sn=5d4d2473aa3135968accb9987c81b754",
+      "published_at": "2026-12-11T00:11:00.000Z",
+      "summary": "ASI启示录 2026-12-11 08:11 北京\n\n### **新智元报道**\n\n1954年的普林斯顿，32岁的杨振宁刚写下自己与合作者构建的新规范场理论。\n\n台下，物理学巨头沃尔夫冈·泡利（Wolfgang Pauli）冷冷地发问：「这个场的质量是多少？」\n\n杨振宁回答，还不知道。泡利紧追不舍，又问了一遍。杨振宁一时招架不住，最后奥本海默出面打圆场，才请他继续讲下去。\n\n那一刻，黑板前的冷场，成了一道横亘在现代物理学与数学之间长达72年的天堑。\n\n11月12日，由诺贝尔物理学奖得主David Gross领衔的评审团宣布——\n\nOpenAI的模型，成功证明了「千禧年大奖难题」——杨-米尔斯",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810162&idx=1&sn=882d2ca1456890bf3ea4bb5b940a96f0",
+      "published_at": "2026-12-11T11:27:00.000Z",
+      "summary": "微信AI 2026-12-11 19:27 广东\n\n以下文章来源于：微信AI\n**微信AI**\n微信团队人工智能技术分享与交流\n\nGCore 是面向微信大模型业务的统一训练框架。针对算法流程多变、新模型接入和并行效率、异构设备适配与长期运行等问题，框架将算法编排、模型计算和设备适配分层，已用于 AI 问答、小微、小程序小工具、微信小店，以及图像和视频生成等业务。\n\nGCore 要解决的是微信大模型训练中的一个核心问题：在模型和算法快速迭代、算力资源受限的条件下，如何提升业务的训练效率？为此，微信技术架构部基础架构GCore团队建设统一的训练工作流，将 workflow、分布式 modeling",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=2&sn=656428d64dfec5f294978331cbdc96e5",
+      "published_at": "2026-12-11T04:04:00.000Z",
+      "summary": "机器之心 2026-12-11 12:04 北京\n\n已上线WorkSwarm。\n\n机器之心发布\n\n用 Agent 写代码、排故障，选模型一直是个两难的选择。全程用旗舰模型，效果稳但开销大；换成高性价比模型，花钱少了，可碰上复杂问题效果又不理想。最近，Google Antigravity 推出了主打特性 “Orchestrator 模式”：由高成本的强模型负责规划，低成本的弱模型负责执行，并在遇阻时回退给强模型修复计划。\n\n针对相同问题， openJiuwen 更进一步，提出了 “多模型自适应编排 MoA”，通过多模型按需协同和协同经验沉淀 ，使得 WorkSwarm 在四项权威的代码评测中，仅",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published_at": "2026-12-11T23:13:05.000Z",
+      "summary": "Now Google's SynthID Detector can also[spot C2PA content credentials](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/), to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\n\nSynthID is a[Google-developed watermarking ",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published_at": "2026-12-11T16:10:27.000Z",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "published_at": "2026-12-11T13:00:00.000Z",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.\n\n\"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" War",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "published_at": "2026-12-11T10:00:00.000Z",
+      "summary": "Every year, our newsroom produces a list of[10 Breakthrough Technologies](https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/). It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are*really*wor",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=3&sn=f37cbf59c6063f28ac55143b62e52b7e",
+      "published_at": "2026-12-11T04:04:00.000Z",
+      "summary": "机器之心 2026-12-11 12:04 北京\n\nAgent 自主构建高保真的仿真世界，在其中采集数据、训练和迭代策略。\n\n本文作者来自加州伯克利、英伟达、卡耐基梅隆、伊利诺伊大学厄巴纳香槟分校。团队在 Robotic Simulation、Agentic Robotics 等领域有广泛探索，并且在今年 ICRA 的生成式数字孪生研讨会获得了最佳论文奖，这篇是他们在这一领域的又一力作。\n\n2026 年，从视觉-语言-动作（VLA）模型，到世界-动作（WAM）模型，再到通用大模型驱动的 Agent，不断涌现的具身范式共享着一个核心需求—— **大规模、多样化、高质量的机器人操作数据** 。\n\n",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published_at": "2026-12-11T20:57:05.000Z",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "published_at": "2026-12-11T18:23:07.000Z",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published_at": "2026-12-11T16:05:06.000Z",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published_at": "2026-12-11T15:59:27.000Z",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The minimalist phones are starting to figure it out",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "published_at": "2026-12-11T15:00:00.000Z",
+      "summary": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge\nFor[more than a decade](https://www.wired.com/story/the-beautiful-impossible-dream-of-a-simpler-smartphone/)now, the team building the Light Phone has been h",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published_at": "2026-12-11T14:59:34.000Z",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "published_at": "2026-12-11T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### AI is infiltrating IVF.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "published_at": "2026-12-11T13:00:00.000Z",
+      "summary": "Aw, just look at that guy.\nThe Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for.\n\nI mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't mediated by Appl",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "published_at": "2026-12-11T10:00:00.000Z",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies.\n\nThat’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "published_at": "2026-12-11T09:07:13.000Z",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had[seemingly given itself a forever license to do anything it wants with your data](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license), including training AI, in new MyQ ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "2027 年，当 AI 不再依赖云端，端侧智能会带来什么？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118859&idx=1&sn=7a360cc51ec3d21230bc2df88d8ee45f",
+      "published_at": "2026-12-11T09:00:00.000Z",
+      "summary": "原创Moonshot 2026-12-11 17:00 江苏\n\n当端侧智能足够好用，AI 就能留在设备本地，普惠每一个人。\n\n**作者｜Moonshot** **编辑｜靖宇**\n\n过去几年，AI 行业的技术竞争主要发生在云端。模型参数规模不断扩大，能力从最初的文本对话，逐渐延伸至代码编写、视频生成和复杂任务执行。\n\n随着 AI 应用走向高频交互和规模化落地，云端集中式计算的局限性也逐渐显现。\n\n一款智能眼镜、一副 AI 耳机或者一个陪伴机器人，如果每一次交互都需要调用云端模型，产品卖出去之后，厂商仍然需要持续承担推理成本。除此之外，网络环境的稳定性也在制约 AI 产品的使用体验，数据合规的刚需",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969454&idx=3&sn=87631095da4a8c97373db003793f94b9",
+      "published_at": "2026-12-11T06:35:00.000Z",
+      "summary": "关注前沿科技 2026-12-11 14:35 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published_at": "2026-12-11T00:55:42.000Z",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

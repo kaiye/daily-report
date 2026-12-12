@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">DEC 08, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日最值得关注的共同信号是：AI 竞争正从单一模型能力转向代理设备、平台数据护城河与安全治理的多线博弈。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：Anthropic CEO Dario Amodei 表示，如果中国愿意参与，他支持全球暂停前沿 AI 开发。
+          </p>
+          <p class="item-metric">👁 1.1M · ❤️ 4.1K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2129790160925585891">https://twitter.com/Polymarket/status/2129790160925585891</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@Muse</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Muse</span>：Muse 发布首款为个人 AI 代理 Muse 打造的设备 Muse Charm，称它将改变一切，连开机回报也不例外，现已开售。
+          </p>
+          <p class="item-metric">👁 1.7M · ❤️ 7.0K</p>
+          <a class="item-link" href="https://twitter.com/Muse/status/2129955245694365777">https://twitter.com/Muse/status/2129955245694365777</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@JustinBleuel</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Justin</span>：Justin 解释 ChatGPT 移动端为简化界面移除了显眼的“新聊天”按钮（现在藏在 ... 菜单里），并分享三种不那么明显的开新对话方式，问大家是否开始习惯。
+          </p>
+          <p class="item-metric">👁 185.5K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/JustinBleuel/status/2129819359799345514">https://twitter.com/JustinBleuel/status/2129819359799345514</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@pmddomingos</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Pedro Domingos</span>：Pedro Domingos 讽刺：当 Sam Altman 说人类正处在奇点前夜，实际意思是 OpenAI 濒临破产。
+          </p>
+          <p class="item-metric">👁 46.4K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/pmddomingos/status/2129872237629235280">https://twitter.com/pmddomingos/status/2129872237629235280</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@WatcherGuru</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Watcher Guru</span>：Watcher Guru：突发，Anthropic $ANT 与 OpenAI 加大力度防范加密攻击。
+          </p>
+          <p class="item-metric">👁 220.3K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/WatcherGuru/status/2129982844223238293">https://twitter.com/WatcherGuru/status/2129982844223238293</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@cb_doge</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">DogeDesigner</span>：DogeDesigner 引述 Elon Musk：Grok 是唯一被允许在 X 上训练的 AI，所以最懂 X，也是唯一实时的 AI，其他模型都不被允许。
+          </p>
+          <p class="item-metric">👁 50.0K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/cb_doge/status/2129834114614530380">https://twitter.com/cb_doge/status/2129834114614530380</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@karlykingsley</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Karly Kingsley</span>：Karly Kingsley 称，OpenAI 内部人士透露 Sam Altman 对 Z 世代对 AI 缺乏热情、甚至选择回归模拟生活感到愤怒，并在全员会上要求拿出解决方案，哪怕要“CTRL ALT DEL”式回应；她直斥这些人是疯子。
+          </p>
+          <p class="item-metric">👁 213.3K · ❤️ 7.6K</p>
+          <a class="item-link" href="https://twitter.com/karlykingsley/status/2129742609904009331">https://twitter.com/karlykingsley/status/2129742609904009331</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@Angry_Staffer</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Angry Staffer</span>：Angry Staffer 谈加密：OpenAI 与 Anthropic 的联合声明称，他们在测试未发布模型时发现互联网加密体系存在既有数学弱点，并把自家后量子迁移提前到 2027 年上半年；作者认为这不是世界末日，但人类可能越来越难理解自己试图控制的 AI，而且美国不能单方面停下，因为对手不会。
+          </p>
+          <p class="item-metric">👁 34.9K · ❤️ 1.0K</p>
+          <a class="item-link" href="https://twitter.com/Angry_Staffer/status/2129915314208968828">https://twitter.com/Angry_Staffer/status/2129915314208968828</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@adeoressi</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Adeo Ressi</span>：Adeo Ressi 宣布让 Hermes 代理退休，停掉所有 Cron 任务和进程：它一度很前沿但太复杂，自己喜欢它的能力却讨厌它的界面，于是 15 分钟就把一切迁到了 Grok Bot。
+          </p>
+          <p class="item-metric">👁 1.3M · ❤️ 1.8K</p>
+          <a class="item-link" href="https://twitter.com/adeoressi/status/2129810045152149540">https://twitter.com/adeoressi/status/2129810045152149540</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@_HimanshuBuilds</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Official Himanshu</span>：Official Himanshu 号召大家今晚别刷 Netflix，花两小时看这份 Claude AI 完整课程，学会构建和自动化任何东西；称今晚看完的人明天就会多一项新技能，建议立刻收藏。
+          </p>
+          <p class="item-metric">👁 300.1K · ❤️ 3.4K</p>
+          <a class="item-link" href="https://twitter.com/_HimanshuBuilds/status/2129779975075315764">https://twitter.com/_HimanshuBuilds/status/2129779975075315764</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

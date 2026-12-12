@@ -1,0 +1,88 @@
+{
+  "report_date": "2026-12-12",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日上榜项目几乎都围绕给编码智能体加装技能、管理上下文与记忆这一方向展开。",
+  "items": [
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "免费本地插件，把工具输出挡在编码智能体的上下文窗口之外，靠沙箱与 SQLite FTS5 搜索让上下文中的字节数减少 99%，适用于 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，零遥测。",
+      "language": "JavaScript",
+      "stars_today": 468,
+      "stars_total": 36772
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "一个编码智能体技能，用于多阶段安全审计，产出可独立验证、机器可读的发现。",
+      "language": "JavaScript",
+      "stars_today": 462,
+      "stars_total": 85182
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "让 AI 在对话里干活的智能体平台，支持工作流、Agent、知识库编排与插件系统，覆盖 Discord、Slack、LINE、Telegram、微信（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ、Matrix 等渠道，并集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等。",
+      "language": "Python",
+      "stars_today": 1556,
+      "stars_total": 23017
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "开源实时全球情报仪表盘、REST API 与 MCP 服务器，涵盖地缘政治、冲突、航运咽喉、市场与国家风险。",
+      "language": "TypeScript",
+      "stars_today": 675,
+      "stars_total": 92915
+    },
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集，包含 agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer，适配 Claude Code、Codex 及 40 多个智能体。",
+      "language": "Python",
+      "stars_today": 178,
+      "stars_total": 23449
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight：会学习的智能体记忆。",
+      "language": "Python",
+      "stars_today": 1279,
+      "stars_total": 70794
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce 精心整理的智能体技能合集，用于构建应用，针对 Agentforce Vibes 优化，并兼容各类 AI 工具。",
+      "language": "Python",
+      "stars_today": 213,
+      "stars_total": 1506
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code：在成本与注意力约束下交付智能。",
+      "language": "TypeScript",
+      "stars_today": 413,
+      "stars_total": 3322
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI 智能体像屋里最懒的资深开发者一样思考——最好的代码，就是你从未写下的代码。",
+      "language": "JavaScript",
+      "stars_today": 643,
+      "stars_total": 209376
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。",
+      "language": "CSS",
+      "stars_today": 1312,
+      "stars_total": 12100
+    }
+  ]
+}

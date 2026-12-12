@@ -1,0 +1,449 @@
+{
+  "generated_at": "2026-12-10T00:00:16.124Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 37,
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published_at": "2026-12-09T23:19:04.000Z",
+      "summary": "OpenAI detailed[new safeguards in ChatGPT](https://openai.com/index/violence-interventions-in-chatgpt/)to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims th",
+      "priority_score": 300,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "published_at": "2026-12-09T17:47:47.000Z",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "priority_score": 300,
+      "matched_keywords": [
+        "ChatGPT",
+        "GPT",
+        "Google Gemini"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "published_at": "2026-12-09T17:50:19.000Z",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "priority_score": 250,
+      "matched_keywords": [
+        "AGI",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "published_at": "2026-12-09T15:25:26.000Z",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "priority_score": 246,
+      "matched_keywords": [
+        "AGI",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "published_at": "2026-12-09T19:00:00.000Z",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "priority_score": 200,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=1&sn=10a29303aa4dcf8823d6a34b31d62332",
+      "published_at": "2026-12-09T04:00:00.000Z",
+      "summary": "机器之心 2026-12-09 12:00 北京\n\n从「拼单卡参数」到「拼系统工程」！\n\n机器之心发布\n\n大模型推理走到今天，越来越多团队撞上了同一堵墙： 业务涨得比机房快，底层的卡却越来越 “杂”。 走进任何一家大型 MaaS 服务商的智算集群，多架构、多代际芯片并存早已不是权宜之计，而是常态。这时候，摆在推理团队面前最现实的问题，不再是 “能不能买到清一色的旗舰卡”，而是 —— 在同样的卡预算下，守住输出时延底线，怎么把手里的异构芯片榨出最高吞吐，稳稳接住海量长上下文请求？ 在 DeepSeek-V4-Flash 上，阿里巴巴 RTP 团队交出了一份硬核工程答卷： 基于统一推理引擎 RTP",
+      "priority_score": 128,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_at": "2026-12-09T22:30:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "Google AI"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "published_at": "2026-12-09T14:30:00.000Z",
+      "summary": "Google is now[globally rolling out](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people wil",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "奥特曼罕见认怂：RSI Stop！真让AI自我迭代人类就悬了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247968630&idx=3&sn=22e8d5da602ffed7cc6dce0cf2a75736",
+      "published_at": "2026-12-09T04:15:00.000Z",
+      "summary": "原创关注前沿科技 2026-12-09 12:15 北京\n\n谷歌RSI已叫停\n\n##### 鹭羽 发自 凹非寺 量子位 | 公众号 QbitAI\n我们不希望AI以最快速度前进，我们需要 **某种上限** ，并且不希望突破它。\n后荡后荡，这话居然是从OpenAI掌门人 **奥特曼** 嘴里冒出来的？？？\n\n眩晕了家人们。。。\n\n奥特曼，AKA硅谷乃至全世界最激进的超级智能推手，在最新访谈里亲口承认：\n\n自己是个天生的 **技术加速主义派** ，但不得不给出这个结论。\n如果我们按下全面RSI的按钮，我对人类能毫发无损、一切顺利的把握，并没有那么高。\n更让人意外的猛料还在后头。\n\n在这段a16z播客",
+      "priority_score": 100,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "用Claude发现一颗新的矮行星，00后博士生只用了一条Prompt",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247968630&idx=2&sn=ef68b29c16ce38b393fea39132b77b23",
+      "published_at": "2026-12-09T04:15:00.000Z",
+      "summary": "原创关注前沿科技 2026-12-09 12:15 北京\n\n喜提一篇MIT论文合著。\n\n##### 程浅 发自 凹非寺 量子位 | 公众号QbitAI\n\nAI for science已经拓展到 **太阳系第九行星搜索** 了……\n\n多伦多大学的天体物理学博士生Nolan Koblischke，给Claude Fable 5.2布置了一项任务：寻找尚未被证实存在的太阳系第九大行星。\n\n第九大行星虽没找到，但不到5小时，Claude就从公开的望远镜历史观测数据中找出了一颗新的 **矮行星候选体** 。\n\n此前，做出同类发现的，是OSSOS国际巡天研究团队、普林斯顿高等研究院、鲁宾天文台这样的专业科",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "不到5小时，Claude找到一颗新候选矮行星",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=2&sn=55e9a0084075ba4ec926d10c9a3e8b2f",
+      "published_at": "2026-12-09T04:00:00.000Z",
+      "summary": "原创关注AI的 2026-12-09 12:00 北京\n\nMIT也发现了它。\n\n编辑｜杨文\n\n「请查找行星 9」。\n\n一名博士生在 Claude 中输入这个提示词，便真得到了一颗新的候选矮行星。\n\n整个过程只花了不到 5 个小时。\n\n这名博士生叫 Nolan Koblischke，是多伦多大学天体物理学博士生，研究方向是星系。在此之前，他甚至从未搜索过矮行星。\n\n他原本希望 Claude 找到一颗假设存在、但始终未被直接观测到的太阳系第九行星。最终，Claude 没能找到行星 9，却在公开望远镜档案中挖出了一颗此前未被确认的矮行星候选天体。\n\n更巧的是，MIT 的一支研究团队几乎在同一时间，也",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published_at": "2026-12-09T22:26:39.000Z",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247968630&idx=1&sn=dec56329489c5faed8a9d58d2020f56d",
+      "published_at": "2026-12-09T04:15:00.000Z",
+      "summary": "关注前沿科技 2026-12-09 12:15 北京\n\nMEET2027智能未来大会\n\n##### 组委会 发自 MEET2027大会现场 量子位 | 公众号 QbitAI\n\n站在岁末，回望2026年，AI圈最出圈的一个词，或许是 **“养龙虾”** 。\n\n年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI。AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用。\n\nAI开始接手越来越多的任务，模型调用量也在快速增长。据中国信通院，今年6月，国内日均 **Token（词元）** 消耗量已达约500",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "published_at": "2026-12-09T21:17:22.000Z",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "published_at": "2026-12-09T14:54:05.000Z",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “[AI 2027](https://ai-2027.com/),” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a for",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "published_at": "2026-12-09T14:30:00.000Z",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "Hy3D PolyGen 3.0 上线，一键直出美术级低模",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810137&idx=1&sn=ab461531eaab5c72de0bdfa92fa2e3e6",
+      "published_at": "2026-12-09T07:10:00.000Z",
+      "summary": "腾讯技术工程 2026-12-09 15:10 广东\n\n一张概念图，或一个高模，最快 15 秒得到可直接进入引擎的美术级低模。\n\n让 3D 生成真正“可用”，一直是行业难题。高模能精细刻画形体与细节，但面数动辄百万，布线也常常不够规整，难以直接放进引擎；中低模能在有限面数内兼顾结构完整与美术规范，然而传统的手工重拓扑，一个模型往往要耗费数小时乃至数天。\n\n今天，腾讯混元 3D 正式发布智能拓扑模型 Hy3D PolyGen 3.0 ， 旗舰版与快速版（ Hy3D PolyGen 3.0 flash ） 同步上线，最快 15 秒 即可生成高质量的原生四边面中低模。新版模型支持多模态输入，无论从一",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118704&idx=1&sn=fb6c309e5e5fbc6a690553b4262bdf15",
+      "published_at": "2026-12-09T06:40:00.000Z",
+      "summary": "原创Moonshot 2026-12-09 14:40 江苏\n\nAI 视频的下一场技术竞争，可能不在视频模型。\n\n**作者｜Moonshot** **编辑｜郑玄**\n\n现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。\n\n12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。\n\n作为新一代旗舰视频模型，Hap",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published_at": "2026-12-09T22:19:32.000Z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "published_at": "2026-12-09T17:00:00.000Z",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published_at": "2026-12-09T19:14:53.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published_at": "2026-12-09T17:04:49.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We ",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=3&sn=4957744bfe273206f7b4e1cff505009b",
+      "published_at": "2026-12-09T04:00:00.000Z",
+      "summary": "机器之心 2026-12-09 12:00 北京\n\n机器人密室逃脱，最强模型也犯难。\n\n## 导读\n\n前沿大模型已经能看着相机画面、靠工具调用直接操控机器人，这类智能体被称为 Robot-Use Agent（RUA）。数字世界里有 Terminal-Bench 这样的基准来考察智能体的长程能力，每个任务都带参考解和自动测试，机器人这边还缺一个对应物。近日，复旦大学、清华大学和美团的研究团队提出了 RoboEscape，一个为 RUA 自动生成可验证密室的框架。每一关都先由符号规划器证明有解，再由参考控制器在 Isaac Sim 里实际跑通，机关和关卡都可以继续拓展。11 个模型、560 局实测",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published_at": "2026-12-09T21:48:56.000Z",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "published_at": "2026-12-09T20:53:13.000Z",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published_at": "2026-12-09T20:04:30.000Z",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "published_at": "2026-12-09T18:20:18.000Z",
+      "summary": "Cloudflare CEO Matthew Prince has ignited a[firestorm](https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash)on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin.\n\nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi[lashed out]",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "published_at": "2026-12-09T17:34:17.000Z",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published_at": "2026-12-09T17:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "published_at": "2026-12-09T16:30:00.000Z",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "published_at": "2026-12-09T14:22:13.000Z",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "published_at": "2026-12-09T14:00:00.000Z",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "published_at": "2026-12-09T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### The creator of Pokémon ",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "summary": "New York Governor Kathy Hochul. | AFP via Getty Images\nNew York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.\n\nIn a",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "不扫码、不掏证件，华为钱包让大型活动入场更简单了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118715&idx=1&sn=0c06afd3d2c9424f4a6f8a62837e136d",
+      "published_at": "2026-12-09T09:08:00.000Z",
+      "summary": "原创陈方圆 2026-12-09 17:08 北京\n\n不用亮屏，碰一碰，手机没网也能验票。\n\n**作者｜陈方圆** **编辑｜郑玄**\n\n这些年，将交通卡、门禁卡、车钥匙装进手机，我们已经习以为常。进地铁站、回小区，拿起手机碰一碰就能过去。\n\n现在，演出票也可以这么用了。\n\n12 月 5 日举行的鸿蒙星光盛典，尝试了一种新的入场方式。持有门票的观众，如果使用搭载 HarmonyOS 5.0 及以上版本的华为手机，可在活动前将电子门票添加到华为钱包。到了检票口，手机背面碰一碰闸机，再完成人脸核验，就可以入场。\n\n**不用掏身份证，不用打开 App 找二维码，甚至不用点亮手机屏幕。** 一场有约两",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247968630&idx=4&sn=96a24dc055c942f20323a3337fb6e47b",
+      "published_at": "2026-12-09T04:15:00.000Z",
+      "summary": "关注前沿科技 2026-12-09 12:15 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

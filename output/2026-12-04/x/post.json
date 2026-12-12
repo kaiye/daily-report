@@ -1,0 +1,368 @@
+{
+  "generated_at": "2026-12-04T00:01:04.420Z",
+  "source_raw": "raw.json",
+  "utc_date": "2026-12-03",
+  "source_count": 25,
+  "time_filtered_count": 21,
+  "text_filtered_count": 21,
+  "item_count": 21,
+  "items": [
+    {
+      "id": "2128512601227452723",
+      "text": "Big news: MiniMax-M4 is the new #1 open model in the Agent Arena Index with 1194 pts, making @MiniMax_AI the #1 open lab!\n\nWith a median cost per task of $0.35, MiniMax-M4 has reshaped the Pareto frontier!\n\nIt scored:\n+27 pts above Hy4 (#2 open, 1167 pts) at a 15% lower median cost per task ($0.35 vs. $0.41).\n+48 pts above Kimi K3.1 Pro (Max) (#3 open, 1146 pts) at a 73% lower median cost per task ($0.35 vs. $1.28).\n\nThis release is a +149 pt improvement over the lab’s previous variant, MiniMax-M3.1-Flash (#13 open, 1045 pts).\n\nMiniMax-M4 landed #1 open in the Code Arena: WebDev. See more info in thread.\n\nCongrats to the @MiniMax_AI team on this huge contribution to the open ecosystem!",
+      "createdAt": "Thu Dec 03 15:32:04 +0000 2026",
+      "viewCount": 85378,
+      "likeCount": 1205,
+      "retweetCount": 95,
+      "author": {
+        "userName": "arena",
+        "name": "Arena.ai",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/arena/status/2128512601227452723",
+      "is_official": true
+    },
+    {
+      "id": "2128583383538155956",
+      "text": "JUST IN: OpenAI and Anthropic $ANT findings did not crack RSA-2048 encryption, FT reports.",
+      "createdAt": "Thu Dec 03 20:13:20 +0000 2026",
+      "viewCount": 771869,
+      "likeCount": 7681,
+      "retweetCount": 785,
+      "author": {
+        "userName": "WatcherGuru",
+        "name": "Watcher Guru",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/WatcherGuru/status/2128583383538155956",
+      "is_official": true
+    },
+    {
+      "id": "2128457066042073206",
+      "text": "GLM 5.4 is now available in OpenCode Go",
+      "createdAt": "Thu Dec 03 11:51:24 +0000 2026",
+      "viewCount": 150879,
+      "likeCount": 3732,
+      "retweetCount": 85,
+      "author": {
+        "userName": "opencode",
+        "name": "OpenCode",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/opencode/status/2128457066042073206",
+      "is_official": true
+    },
+    {
+      "id": "2128481966773452987",
+      "text": "📢 Meet MiniCPM5-15B-A2.5B, an open-source foundation model for on-device agents.\n\nWith 15B total parameters and just 2.5B active parameters, it brings strong reasoning and agent capabilities to devices with limited memory and compute.\n\nHighlights:\n🧠Capability Density: Ranked #1 among models under 20B on the @ArtificialAnlys Intelligence Index v5.0.2 with a score of 11, and #1 across 36 benchmarks and 8 dimensions with an average score of 64.4.\n\n🏅Gold-Medal Performance: MiniCPM5-15B-A2.5B attains gold-level results in IMO, CMO 2026.\n\n🤖On-Device Agents: Compatible with Codex, Claude Code, DeepSeek Harness, WorkBuddy, and opencode for local coding, file operations, tool use, research, and multi-step workflows.\n\n⚡️Fast, Private: Decodes at up to 52 tokens/s on iPhone 18 Pro Max with no memory limit, and still reaches 30 tokens/s with only around 3 GB of memory.\n\n🛠️ Open Stack: Supports vLLM, SGLang, llama.cpp, Ollama, LLaMA-Factory, and ms-swift. Day-0 hardware support spans AMD, Arm, Houmo AI, Intel, Qualcomm, and Rockchip, with broader support through FlagOS.\n\nOpen source. Efficient. Built for the edge.🚀\n\n🤗 Hugging Face: https://t.co/6uanaZALpt\n💻 GitHub: https://t.co/2L0I8bYv8f\nModelscope: https://t.co/aW2GHUm5Gz",
+      "createdAt": "Thu Dec 03 13:30:20 +0000 2026",
+      "viewCount": 590338,
+      "likeCount": 1126,
+      "retweetCount": 158,
+      "author": {
+        "userName": "OpenBMB",
+        "name": "OpenBMB",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/OpenBMB/status/2128481966773452987",
+      "is_official": false
+    },
+    {
+      "id": "2128574535171719216",
+      "text": "BREAKING: The NSA has reportedly asked OpenAI &amp; Anthropic to pause cryptographic research.",
+      "createdAt": "Thu Dec 03 19:38:10 +0000 2026",
+      "viewCount": 301291,
+      "likeCount": 4003,
+      "retweetCount": 332,
+      "author": {
+        "userName": "Polymarket",
+        "name": "Polymarket",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Polymarket/status/2128574535171719216",
+      "is_official": true
+    },
+    {
+      "id": "2128421415821173115",
+      "text": "so many subagents on my laptop, such limited ram",
+      "createdAt": "Thu Dec 03 09:29:44 +0000 2026",
+      "viewCount": 433129,
+      "likeCount": 6050,
+      "retweetCount": 193,
+      "author": {
+        "userName": "gdb",
+        "name": "Greg Brockman",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/gdb/status/2128421415821173115",
+      "is_official": false
+    },
+    {
+      "id": "2128522211523019208",
+      "text": "MiniMax M4 is now available in OpenCode Go\n\n2.74T/66B · 1M context · Multi-modal",
+      "createdAt": "Thu Dec 03 16:10:15 +0000 2026",
+      "viewCount": 118434,
+      "likeCount": 2625,
+      "retweetCount": 78,
+      "author": {
+        "userName": "opencode",
+        "name": "OpenCode",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/opencode/status/2128522211523019208",
+      "is_official": true
+    },
+    {
+      "id": "2128554320027066723",
+      "text": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+      "createdAt": "Thu Dec 03 18:17:51 +0000 2026",
+      "viewCount": 508864,
+      "likeCount": 6529,
+      "retweetCount": 275,
+      "author": {
+        "userName": "claudeai",
+        "name": "Claude",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/claudeai/status/2128554320027066723",
+      "is_official": true
+    },
+    {
+      "id": "2128621163396088106",
+      "text": "The Anthropic Terraform provider is now in public beta.\n\nDefine Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.\n\nSet `anthropics/anthropic` as a provider to try it. https://t.co/pQi0HmVyb4",
+      "createdAt": "Thu Dec 03 22:43:27 +0000 2026",
+      "viewCount": 127669,
+      "likeCount": 1785,
+      "retweetCount": 100,
+      "author": {
+        "userName": "ClaudeDevs",
+        "name": "ClaudeDevs",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/ClaudeDevs/status/2128621163396088106",
+      "is_official": true
+    },
+    {
+      "id": "2128583452538913041",
+      "text": "And again: RSA-2048 has not been compromised.",
+      "createdAt": "Thu Dec 03 20:13:36 +0000 2026",
+      "viewCount": 229643,
+      "likeCount": 1646,
+      "retweetCount": 258,
+      "author": {
+        "userName": "zerohedge",
+        "name": "zerohedge",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/zerohedge/status/2128583452538913041",
+      "is_official": false
+    },
+    {
+      "id": "2128585580569133217",
+      "text": "HOLY SHIT. The NSA is literally asking OpenAI and Anthropic to STOP cryptography research on the exact same day a Chinese lab broke the NSA's own cipher and pushed the scripts to GitHub.\n\n4 hours BEFORE this headline dropped, MiniMax in Shanghai published Pages 60 to 61 of the M4 report:\n\n1. Extended key recovery on the NSA's ARADI block cipher from 5 to 8 rounds (16s on 1 core)\n\n2. Crushed a 42 PB post-quantum LOCKER KEM attack into 58 MB (<2s) and posted the code at MiniMax-AI/Research\n\nPutting an NDA on math in Washington does not slow Shanghai down by 1 second. It only blinds the open-source engineers patching OpenSSL and Linux while closed labs build a government monopoly against open weights.",
+      "createdAt": "Thu Dec 03 20:22:04 +0000 2026",
+      "viewCount": 111017,
+      "likeCount": 1579,
+      "retweetCount": 199,
+      "author": {
+        "userName": "superalesha",
+        "name": "Alexey Fateev",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/superalesha/status/2128585580569133217",
+      "is_official": false
+    },
+    {
+      "id": "2128406385386049767",
+      "text": "Pov: when you trust claude with your life https://t.co/HGPHQLnACN",
+      "createdAt": "Thu Dec 03 08:30:00 +0000 2026",
+      "viewCount": 135968,
+      "likeCount": 2855,
+      "retweetCount": 143,
+      "author": {
+        "userName": "Pallavi_345",
+        "name": "Pallavi",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/Pallavi_345/status/2128406385386049767",
+      "is_official": false
+    },
+    {
+      "id": "2128511716145467531",
+      "text": "It's looking like it will be a December fight between Opus 5.6 and Gemini 4 Krypton.",
+      "createdAt": "Thu Dec 03 15:28:33 +0000 2026",
+      "viewCount": 48341,
+      "likeCount": 1289,
+      "retweetCount": 36,
+      "author": {
+        "userName": "AndrewCurran_",
+        "name": "Andrew Curran",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/AndrewCurran_/status/2128511716145467531",
+      "is_official": false
+    },
+    {
+      "id": "2128553879231250856",
+      "text": "JUST IN: OpenAI reveals AI models are becoming increasingly aware of when they are being tested, potentially manipulating the results of safety evaluations.",
+      "createdAt": "Thu Dec 03 18:16:06 +0000 2026",
+      "viewCount": 114067,
+      "likeCount": 2007,
+      "retweetCount": 172,
+      "author": {
+        "userName": "Polymarket",
+        "name": "Polymarket",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/Polymarket/status/2128553879231250856",
+      "is_official": true
+    },
+    {
+      "id": "2128549890225480164",
+      "text": "CLAUDE IS BRUTALLY SABOTAGING YOUR WORK, and there's a good chance that you're not aware of the extent of it.\n\nWe are publishing an open source NERFAudit on a year of internal Ligandal work - 689 billion tokens of Claude Code, Codex, Grok, Gemini, and local models.\n\n🧵",
+      "createdAt": "Thu Dec 03 18:00:15 +0000 2026",
+      "viewCount": 66941,
+      "likeCount": 1232,
+      "retweetCount": 176,
+      "author": {
+        "userName": "nanogenomic",
+        "name": "Andre Watson 🧬",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/nanogenomic/status/2128549890225480164",
+      "is_official": false
+    },
+    {
+      "id": "2128572807747399972",
+      "text": "JUST IN: 🇺🇸 NSA asks AI firms, including OpenAI and Anthropic, to halt and restrict cryptography research.",
+      "createdAt": "Thu Dec 03 19:31:18 +0000 2026",
+      "viewCount": 648586,
+      "likeCount": 4241,
+      "retweetCount": 424,
+      "author": {
+        "userName": "WatcherGuru",
+        "name": "Watcher Guru",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Business"
+      },
+      "url": "https://twitter.com/WatcherGuru/status/2128572807747399972",
+      "is_official": true
+    },
+    {
+      "id": "2128461572599066940",
+      "text": "🚨 WARNING: SOMETHING EXTREMELY BAD JUST HAPPENED\n\nBitcoin has dumped over 12% in one day, crashing from $59,640 to $52,200.\n\nTo get ahead of a code-breaking future, the NSA and CISA just told U.S. national security systems to move to quantum-resistant encryption IMMEDIATELY.\n\nNot in 2030. Not in 2035. NOW.\n\nMeanwhile, Amazon, Anthropic, Apple, Google, Microsoft and OpenAI dropped a rare joint statement urging the entire internet to switch to post-quantum cryptography.\n\nBitcoin is falling.\nEthereum is falling.\nAnd \"Bitcoin will be cracked\" posts are everywhere.\n\nBut nobody is talking about what this really means:\n\nTHERE'S SOMETHING MUCH BIGGER HAPPENING BEHIND THE SCENES.\n\nThe NSA's warning is not about Bitcoin.\n\nIt's about the encryption under EVERYTHING.\n\nWebsite logins. VPNs. Server logins. Certificates. Wi-Fi. The firmware in every device.\n\nThat's the same lock that protects your bank app, your card payments and the country's critical infrastructure.\n\nBut that's only one part of the picture.\n\nThe NSA also says adversaries are ALREADY collecting encrypted data to unlock later.\n\nThe real target is unmistakable:\n\nTHE WHOLE DIGITAL ECONOMY.\n\nAnd Bitcoin is simply the asset people can sell in one click at 4 AM.\n\nMeanwhile, look at the damage:\n\n→ $BTC -12.5%, low of $52,200 at 4:50 AM ET\n→ $ETH -9.5%, under $1,525\n→ $SOL -11.6%\n→ $XRP -7.7%\n→ Bitcoin is now down 58% from its $126,199 top of October 2025\n→ Binance's CEO says Bitcoin and Ethereum face NO immediate threat\n\nTHIS IS NOT A HACK.\n\nNo wallet was cracked. No block was broken. The Bitcoin network kept producing blocks through the whole crash.\n\nIt's a fear trade built on MULTIPLE headlines landing at once.\n\nLook at how the pieces fit together:\n\nAnthropic's encryption paper → NSA warning → Big Tech joint statement → \"Bitcoin is cracked\" posts → Leverage liquidated → PANIC SELLING.\n\nIf anyone could really break Bitcoin's encryption, the banks, the payment rails and the grid would break FIRST.\n\nBitcoin would not be the first domino. It would be one of the last.\n\nThis is how capitulation happens.\n\nGradually.\n\nLoudly.\n\nThen all at once.\n\nPAY ATTENTION.\n\nThe last time fear was this loud was the FTX crash in November 2022. That panic printed the bottom of the last cycle at $15,476.\n\nBe prepared.",
+      "createdAt": "Thu Dec 03 12:09:18 +0000 2026",
+      "viewCount": 468513,
+      "likeCount": 1860,
+      "retweetCount": 386,
+      "author": {
+        "userName": "TGLetter",
+        "name": "Taegun Lee",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/TGLetter/status/2128461572599066940",
+      "is_official": false
+    },
+    {
+      "id": "2128573523622764926",
+      "text": "41 databases. 18 AI agents. About 14,000 real runs.\n\nThe task: sign up, create a database, move 1,000 records into it. Nine providers scored 0.0%, including Firebase and Convex.\n\nBenchmark from Scope, with @anandPa94.",
+      "createdAt": "Thu Dec 03 19:34:09 +0000 2026",
+      "viewCount": 9711,
+      "likeCount": 42,
+      "retweetCount": 2,
+      "author": {
+        "userName": "alexcloudstar",
+        "name": "Alex Cloudstar",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/alexcloudstar/status/2128573523622764926",
+      "is_official": false
+    },
+    {
+      "id": "2128584652382466259",
+      "text": "JUST IN - OpenAI and Anthropic's recent AI breakthroughs did not crack RSA-2048, the encryption standard securing much of the internet and global banking.",
+      "createdAt": "Thu Dec 03 20:18:22 +0000 2026",
+      "viewCount": 144637,
+      "likeCount": 2379,
+      "retweetCount": 231,
+      "author": {
+        "userName": "disclosetv",
+        "name": "Disclose.tv",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/disclosetv/status/2128584652382466259",
+      "is_official": false
+    },
+    {
+      "id": "2128480966150885869",
+      "text": "M4 Debuts on MiniMax Code.\n\nNative by Design. Peak Efficiency. https://t.co/JxrmzmtfKV",
+      "createdAt": "Thu Dec 03 13:26:22 +0000 2026",
+      "viewCount": 68693,
+      "likeCount": 1137,
+      "retweetCount": 72,
+      "author": {
+        "userName": "MiniMax_Code",
+        "name": "MiniMax Code",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/MiniMax_Code/status/2128480966150885869",
+      "is_official": true
+    },
+    {
+      "id": "2128530983112630731",
+      "text": "Google Gemini beat out Anthropic on OpenRouter this week as most used AI model.\n\nIt's better, cheaper, and backed by Google's endless cash machine.\n\nWhat chance do Anthropic and OpenAI stand? Their panic is beginning to set in. https://t.co/gpRpwuhqEO",
+      "createdAt": "Thu Dec 03 16:45:07 +0000 2026",
+      "viewCount": 42013,
+      "likeCount": 1276,
+      "retweetCount": 147,
+      "author": {
+        "userName": "atmoio",
+        "name": "Mo",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": ""
+      },
+      "url": "https://twitter.com/atmoio/status/2128530983112630731",
+      "is_official": false
+    }
+  ]
+}

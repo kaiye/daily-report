@@ -6,7 +6,7 @@
 # Compatible with any OpenAI-compatible endpoint (SiliconFlow, DeepSeek, etc.)
 llm:
   base_url: https://cf.api.fan/v1
-  model: deepseek-v4-flash
+  model: deepseek-flash
   temperature: 0.2
   proxy: ""   # optional; set empty to disable
 
