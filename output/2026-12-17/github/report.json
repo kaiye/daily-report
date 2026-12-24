@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-12-17",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期热门集中在 AI 编码代理与 agentic 工程实践，涵盖 Claude Code 技能与最佳实践、自主黑客代理、AI 视频编辑器以及生产级 RAG 课程。",
+  "items": [
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI 插件。",
+      "language": "JavaScript",
+      "stars_today": 620,
+      "stars_total": 10068
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "开源 AI 视频编辑器：剪辑自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制任何视频；写 HTML，渲染 MP4，由 HeyGen 出品。",
+      "language": "TypeScript",
+      "stars_today": 2118,
+      "stars_total": 108528
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "从 vibe coding 走向 agentic engineering——练习让 Claude 更完美。",
+      "language": "HTML",
+      "stars_today": 753,
+      "stars_total": 71256
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "为真正的工程师准备的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1313,
+      "stars_total": 349556
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "面向红队的自主黑客代理。",
+      "language": "Python",
+      "stars_today": 2614,
+      "stars_total": 17896
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "基于 Avalonia 构建、支持 Windows、macOS 和 Linux 的开源 C# 和 .NET IDE：由 Roslyn 驱动的编辑器、自带支持热重载的调试器、CPU 与内存分析器、Avalonia 和 WPF 的 XAML 工具，以及面向编码代理的 MCP 服务器。",
+      "language": "C#",
+      "stars_today": 523,
+      "stars_total": 1883
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "第一阶段 RAG 系统：arXiv 论文策展器，一门以学习者为中心的生产级 RAG 系统课程，通过动手实践从零构建现代 AI 系统，掌握最抢手的 AI 工程技能——RAG（检索增强生成）。",
+      "language": "Python",
+      "stars_today": 173,
+      "stars_total": 10883
+    }
+  ]
+}

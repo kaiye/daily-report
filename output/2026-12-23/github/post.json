@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-12-23T00:00:33.537Z",
+  "source_raw": "raw.json",
+  "source_count": 20,
+  "item_count": 15,
+  "language_breakdown": {
+    "Python": 8,
+    "C++": 1,
+    "TypeScript": 2,
+    "HTML": 2,
+    "Rust": 2
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars_today": 2518,
+      "stars_total": 8676,
+      "forks": 775
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_today": 2312,
+      "stars_total": 8187,
+      "forks": 736
+    },
+    {
+      "rank": 3,
+      "repo": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars_today": 568,
+      "stars_total": 12117,
+      "forks": 1291
+    },
+    {
+      "rank": 4,
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_today": 324,
+      "stars_total": 7766,
+      "forks": 784
+    },
+    {
+      "rank": 5,
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars_today": 117,
+      "stars_total": 26712,
+      "forks": 2230
+    },
+    {
+      "rank": 6,
+      "repo": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars_today": 838,
+      "stars_total": 42397,
+      "forks": 6749
+    },
+    {
+      "rank": 7,
+      "repo": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars_today": 1025,
+      "stars_total": 12505,
+      "forks": 1877
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.\n\nHarness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed:",
+      "language": "Python",
+      "stars_today": 510,
+      "stars_total": 32403,
+      "forks": 3200
+    },
+    {
+      "rank": 10,
+      "repo": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_today": 1089,
+      "stars_total": 4964,
+      "forks": 774
+    },
+    {
+      "rank": 11,
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars_today": 920,
+      "stars_total": 13142,
+      "forks": 1398
+    },
+    {
+      "rank": 12,
+      "repo": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars_today": 338,
+      "stars_total": 23735,
+      "forks": 2778
+    },
+    {
+      "rank": 14,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_today": 432,
+      "stars_total": 167297,
+      "forks": 17499
+    },
+    {
+      "rank": 15,
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_today": 802,
+      "stars_total": 13248,
+      "forks": 1005
+    },
+    {
+      "rank": 16,
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars_today": 321,
+      "stars_total": 128515,
+      "forks": 16715
+    },
+    {
+      "rank": 17,
+      "repo": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "language": "HTML",
+      "stars_today": 127,
+      "stars_total": 7444,
+      "forks": 355
+    }
+  ]
+}

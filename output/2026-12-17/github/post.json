@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-17T00:00:34.388Z",
+  "source_raw": "raw.json",
+  "source_count": 12,
+  "item_count": 9,
+  "language_breakdown": {
+    "JavaScript": 1,
+    "Rust": 2,
+    "TypeScript": 1,
+    "HTML": 1,
+    "Shell": 1,
+    "Python": 2,
+    "C#": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_today": 620,
+      "stars_total": 10068,
+      "forks": 1249
+    },
+    {
+      "rank": 2,
+      "repo": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_today": 825,
+      "stars_total": 2597,
+      "forks": 282
+    },
+    {
+      "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_today": 2118,
+      "stars_total": 108528,
+      "forks": 10135
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_today": 753,
+      "stars_total": 71256,
+      "forks": 7020
+    },
+    {
+      "rank": 5,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1313,
+      "stars_total": 349556,
+      "forks": 29662
+    },
+    {
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": 2614,
+      "stars_total": 17896,
+      "forks": 3095
+    },
+    {
+      "rank": 7,
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars_today": 523,
+      "stars_total": 1883,
+      "forks": 136
+    },
+    {
+      "rank": 8,
+      "repo": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_today": 1040,
+      "stars_total": 14805,
+      "forks": 2517
+    },
+    {
+      "rank": 9,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation\n\nMaster the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation)",
+      "language": "Python",
+      "stars_today": 173,
+      "stars_total": 10883,
+      "forks": 2352
+    }
+  ]
+}

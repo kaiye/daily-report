@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-24T00:00:35.829Z",
+  "source_raw": "raw.json",
+  "source_count": 23,
+  "item_count": 8,
+  "language_breakdown": {
+    "TypeScript": 2,
+    "Rust": 1,
+    "Python": 3,
+    "Go": 1,
+    "JavaScript": 1
+  },
+  "items": [
+    {
+      "rank": 9,
+      "repo": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars_today": 139,
+      "stars_total": 215109,
+      "forks": 61963
+    },
+    {
+      "rank": 12,
+      "repo": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars_today": 649,
+      "stars_total": 110030,
+      "forks": 14178
+    },
+    {
+      "rank": 14,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_today": 1249,
+      "stars_total": 168500,
+      "forks": 17601
+    },
+    {
+      "rank": 17,
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_today": 851,
+      "stars_total": 8557,
+      "forks": 852
+    },
+    {
+      "rank": 18,
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars_today": 2957,
+      "stars_total": 11132,
+      "forks": 922
+    },
+    {
+      "rank": 19,
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars_today": 526,
+      "stars_total": 128955,
+      "forks": 16760
+    },
+    {
+      "rank": 21,
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "stars_today": 414,
+      "stars_total": 60346,
+      "forks": 4677
+    },
+    {
+      "rank": 22,
+      "repo": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "stars_today": 150,
+      "stars_total": 122266,
+      "forks": 37464
+    }
+  ]
+}

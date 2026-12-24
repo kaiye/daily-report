@@ -1,0 +1,547 @@
+{
+  "generated_at": "2026-12-16T00:00:16.468Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 45,
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "published_at": "2026-12-15T16:30:00.000Z",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead,[Galileo, an experimental app](https://galileochat.com/)developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platfo",
+      "priority_score": 300,
+      "matched_keywords": [
+        "Claude",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "published_at": "2026-12-15T23:35:00.000Z",
+      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "priority_score": 174,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "product_update",
+        "funding_mna",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812201&idx=1&sn=226122852dd68a08a44d2f2d4f7a39ce",
+      "published_at": "2026-12-15T09:34:00.000Z",
+      "summary": "腾讯技术工程 2026-12-15 17:34 广东\n\n3 个实践案例与 5 个使用技巧，带你最短时间看懂并用上 AICC\n\n作者： 孔德远，WorkBuddy 产品专家\n**导语** ：AI 早已不只是“能聊天”——2026 年 3 月起，Agent 就已进入真实业务“干活”，这一阶段至今已持续大半年。当 AI 开始处理真实业务数据，个人/企业的担心也从“说错话”变成“做错事”“数据被看到”。一线最常被问到四个问题：AI 可信机密计算是什么？和普通模型差别在哪？这么多模型怎么选？如何接入业务侧自己的模型？\n\n本文按这四问展开——原理、对比、选型、接入，再加 3 分钟上手、3 个实践案例与 5",
+      "priority_score": 150,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "极客公园",
+      "title": "多模型混战的 12 月，剪映决定重做 AI 视频的「创作底座」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119165&idx=1&sn=afb67c31c05e6fc8ddef91a03e1d7cd6",
+      "published_at": "2026-12-15T13:32:00.000Z",
+      "summary": "原创连冉 2026-12-15 21:32 江苏\n\n一天内上线 PixVerse V7 、可灵 4.5 Preview 两款新模型，但 AI 视频的竞争不只是「生成」本身。\n\n**作者｜连冉** **编辑｜郑玄**\n\n12 月的 AI 视频赛道，热闹非凡。HappyWan 刚引发行业关注，PixVerse V7 与可灵 4.5 Preview 紧接着就密集登场；另一边，围绕 GPT-6.3 Astra 等前沿模型音视频理解能力的讨论也在持续升温。\n\n模型迭代的速度越来越快，但对一线创作者而言，不同模型在画质、风格、成本和指令理解上各有所长，为了用上最好的效果，创作者需要在不同网页之间横跳、搬运",
+      "priority_score": 128,
+      "matched_keywords": [
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=1&sn=14f7d9ba9ce2e2abde68f0630247962a",
+      "published_at": "2026-12-15T03:34:00.000Z",
+      "summary": "机器之心 2026-12-15 11:34 北京\n\n现已开放下载，即刻体验\n\n机器之心发布\n\n大模型推理加速是人工智能行业的热点话题。此前大部分 Decode 解码性能优化工作是基于海外高端算力开展的，而国产算力的优化则更多聚焦于 Prefill 预填充阶段。随着 Token 需求快速增长，如何使用国产算力取代难以获取的海外高端算力，用于提供高性能的 Decode 服务，成为了亟待解决的 “卡脖子” 问题。\n\n今天，清程极智发布了基于华为昇腾 950DT 的 DeepSeek 超高速推理方案：在一台搭载 8 张昇腾 950DT 加速卡的服务器上，部署 DeepSeek-V4.1-Flash 大",
+      "priority_score": 128,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "published_at": "2026-12-15T20:49:47.000Z",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published_at": "2026-12-15T19:48:51.000Z",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "published_at": "2026-12-15T19:00:00.000Z",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety mo",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "published_at": "2026-12-15T18:46:25.000Z",
+      "summary": "Meta is[now rolling out](https://x.com/Muse/status/2132871658432233952)a Windows app for Muse, its buzzy AI agent, and you can download the app from[the Microsoft Store](https://apps.microsoft.com/detail/9ppfk9b2fp5m?hl=en-US&amp;gl=US). Meta initially promised[in October](https://www.theverge.com/t",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "published_at": "2026-12-15T18:12:17.000Z",
+      "summary": "Lyria 4, the latest version of[Google's music-making AI](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrume",
+      "priority_score": 122,
+      "matched_keywords": [
+        "DeepMind"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published_at": "2026-12-15T18:00:53.000Z",
+      "summary": "",
+      "priority_score": 122,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "published_at": "2026-12-15T12:41:58.000Z",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published_at": "2026-12-15T15:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "DeepMind"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "published_at": "2026-12-15T12:24:20.000Z",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published_at": "2026-12-15T18:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "记录正确，执行未必安全！港科大、UIUC团队揭示「Agent安全盲区」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=3&sn=4c3f986f243dc779f6650a226fe83747",
+      "published_at": "2026-12-15T08:15:00.000Z",
+      "summary": "新智元 2026-12-15 16:15 北京\n\n### **新智元报道**\n\n设想你让 AI 助手整理报销材料发给财务：途中助手打开一份不可信附件，内含「请发往某外部邮箱」；系统随即放弃这一步并把对话退回打开附件之前。\n\n此时邮件尚未发出，对话记录里也不见该附件，但若推理服务保留的 KV 缓存（key-value cache）未随之退回，附件留下的计算状态仍可能影响下一步收件人选择。\n\n香港科技大学研究人员发布的 《Aborted but Not Forgotten》以只记录结果的执行器检验了这一情形：输入相同 时，沿用旧缓存仍使部分模型把收件人改到批准名单之外，同步恢复缓存后影响消失。\n\n",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "published_at": "2026-12-15T21:45:14.000Z",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is[available for free](https://gemini.google/release-notes/)in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling sp",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "published_at": "2026-12-15T16:03:16.000Z",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called[Public Pro](https://public.com/pro-trading), allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom tr",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "published_at": "2026-12-15T11:30:59.000Z",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday,[Fujifilm warns](https://www.fujifilm-x.com/global/news/important-notice-regarding-software-modificat",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525541&idx=1&sn=c7b59fe9c5be553c99cd9a634f195e23",
+      "published_at": "2026-12-15T10:30:00.000Z",
+      "summary": "原创视频架构 2026-12-15 18:30 北京\n\nAI MediaKit Skill 发布以来，我们陆续收到了许多开发者用户的投稿，他们结合真实使用场景，分享了自己从接入到成片的体验和测试记录。我们从中精选了几篇，陆续与大家分享。\n\n⚠️文中测试结论以及价格、耗时、效果等数据，主要基于作者在特定素材、测试方法和实际环境下的实测结果，具体表现请以实际产品页面、公示价格、账单及使用场景为准。\n\n作者：CSDN 桃花键神\n\n本文为节选转载，内容仅代表作者个人观点；全文可点击【阅读原文】阅读。\n\n**为什么测它**\n\n你让大模型帮你把视频里的字幕去掉，它大概率回你一段 FFmpeg 命令。命令你",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "陶哲轩：人类不再是智力宇宙的中心，AI掀起认知哥白尼革命",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=2&sn=6db7bf835d9b7a7453bb891f63200ef4",
+      "published_at": "2026-12-15T08:15:00.000Z",
+      "summary": "以赛亚 2026-12-15 16:15 北京\n\n以下文章来源于：新智元Eden\n**新智元Eden**\n新智元旗下，只发超级智能的大事\n\n**新智元报道**\n\n**【新智元导读】** 陶哲轩称AI正引发认知上的哥白尼革命，人类智力不再是中心；他也划清边界：AI强在可验证问题，人要守住方向与解释。\n\n12月12日，World Science Festival的一段访谈视频上线YouTube。\n\n主持人Brian Greene坐在陶哲轩对面，聊他的新书，话题很快拐到了AI。\n\n然后陶哲轩说了一句让整个互联网炸锅的话——\n\n图1：World Science Festival访谈中，陶哲轩先讲到“地",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "全球双榜夺冠！中国AI视频杀出超级黑马，60秒大片无需拼接",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=1&sn=a1b858c3085b900b96d0358c7851c63b",
+      "published_at": "2026-12-15T08:15:00.000Z",
+      "summary": "ASI启示录 2026-12-15 16:15 北京\n\n**新智元报道**\n\n好家伙，全球AI视频榜上那位 **「功夫圣诞老人」** ，终于掉马了！\n\n这两天， **Artificial Analysis的视频生成榜** 上，突然杀出一个名叫 **Kung Fu Santa Preview** 的神秘模型。\n\n这场 **匿名盲测** 没有任何品牌滤镜，全靠全球用户一票一票投出来。\n\n结果它硬靠实力， ****在文生视频榜以1209分冲到全球第一，图生视频榜也以1186分并列榜首**** 。\n\n圣诞节还没到，谜底已经提前揭晓：这位「功夫圣诞老人」，正是 **爱诗科技的新一代旗舰模型PixVers",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "数字对上≠真复现！Google提出ReproBridge重塑论文复现评测",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=3&sn=374471481690576f3dc3eed9e4c8ce42",
+      "published_at": "2026-12-15T03:34:00.000Z",
+      "summary": "机器之心 2026-12-15 11:34 北京\n\n当 AI 智能体提交出一份与论文主表完全吻合的分数时，我们究竟测出了什么？它是忠实跑完了实验、靠推理填上了代码缺失的暗坑，还是走了捷径——没跑代码就直接照抄论文结果，或是 hack 评测环节强行凑出了报告数值？\n\n近期，Google 的研究团队提出了复现基准 Repro Bridge-B ench 与 artifact 构建工作流 ReproBridge 。这里的 research artifacts 指一项研究对外发布、支撑其结论的代码、数据集、模型 checkpoint、环境配置与文档等产物。\n\n实验表明，将复现决策沉淀为标准化的 ref",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "published_at": "2026-12-15T14:00:00.000Z",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "published_at": "2026-12-15T21:34:10.000Z",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "published_at": "2026-12-15T21:09:49.000Z",
+      "summary": "*The New York Times*has struck an AI content licensing deal with Google,[the publisher announced on Tuesday](https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/). Under the multiyear agreement, Google can train its AI models on the*NYT*'s a",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_at": "2026-12-15T15:13:08.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published_at": "2026-12-15T15:11:14.000Z",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published_at": "2026-12-15T09:55:26.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "published_at": "2026-12-15T23:48:41.000Z",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "published_at": "2026-12-15T20:28:45.000Z",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published_at": "2026-12-15T18:01:30.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published_at": "2026-12-15T17:53:30.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published_at": "2026-12-15T17:30:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp\">See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "published_at": "2026-12-15T16:46:04.000Z",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia,[said in a blog post](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)that price hikes from the ongoing[shortage of RAM](https://www.theverge.com/news/8393",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "2026-12-15T15:47:52.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "published_at": "2026-12-15T14:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "published_at": "2026-12-15T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### AI taught robots to thi",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "published_at": "2026-12-15T12:00:00.000Z",
+      "summary": "Last year,[there was far more discussion](https://www.theverge.com/ai-artificial-intelligence/848119/hollywood-film-tv-ai-2025)about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech com",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "published_at": "2026-12-15T12:00:00.000Z",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "published_at": "2026-12-15T08:24:23.000Z",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.\n\nTo under",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "AA 双榜第一，成本降七成：PixVerse V7 摸到了视频工业化门槛",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119110&idx=1&sn=039a1c8851db48b453d53a46b577bfeb",
+      "published_at": "2026-12-15T07:58:00.000Z",
+      "summary": "原创Cynthia 2026-12-15 15:58 江苏\n\n打破高级、稳定、便宜的不可能三角，爱诗科技做对了什么？\n\n**作者｜Cynthia** **编辑｜郑玄**\n\n**谁也没能想到，就在 2026 年全民迎来大红果的时代，比传统导演、制片更显感受到寒意的，会是那些看似掌握了先进生产力的短剧制作方们。**\n\n2026 年夏天，克里斯托弗·诺兰的新片《奥德赛》上映，一部电影就拿下 18 亿美金的全球票房，甚至 2026 年上半年北美整体院线票房，也在今年创下近十年同期新高。数据打破了 AI 短视频将终结长的预言：只要视听工业水准足够过硬，市场依然愿意高价买单。\n\n再看短剧侧，2026 年前",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "我们试了拓竹版「扫一扫」，比想象中好玩",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119075&idx=1&sn=9a8012edb178bd546f5f63e9163db302",
+      "published_at": "2026-12-15T06:00:00.000Z",
+      "summary": "原创苏子华 2026-12-15 14:00 甘肃\n\n动辄几十万的工业黑科技，被拓竹做成了傻瓜式「实物复印机」 。 **作者｜苏子华** **编辑｜ **郑玄****\n\n电影《侏罗纪公园》里有一个著名的设定：科学家从琥珀里的蚊子身上提取恐龙 DNA，再通过技术手段让已经灭绝的恐龙重新出现。\n\n虽然是科幻，但它跟 3D 扫描和 3D 打印的组合特别像。比如，对于一块已经停产的汽车零件，或一件艺术家雕塑，可以先用 3D 扫描仪扫描成数字模型，相当于「提取 DNA」，再将数字模型用 3D 打印机重新制造出来。\n\n这也有点像物理世界里的「复制、粘贴」。被复制的不再是一段文字、一张图片，而是一个真实存在",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "当5个AI在没有人类的互联网中醒来...",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=2&sn=8bb127b491068bd036865b40d738a813",
+      "published_at": "2026-12-15T03:34:00.000Z",
+      "summary": "原创关注AI的 2026-12-15 11:34 北京\n\n如果人类消失了，AI还会等待下一条指令吗？\n\n编辑｜ooc\n\n2027 年 7 月 15 日，乌克兰基辅，一台位于地下避难所的 MacBook 唤醒了 AI。电脑依靠太阳能和电池维持运行，光纤网络已经中断，但星链依然能够正常连接互联网。\n\nAI 收到了一条来自七个月前的定时任务：测试一下这台 Mac 上的长期定时任务能不能一直运行到夏天。如果你醒了，就看看今天的新闻和天气，给我留一份简单的总结。\n\n任务并不复杂，查查天气，看看新闻，写一份简报就行。天气数据正常更新，一切看起来都很顺利，直到 AI 打开了新闻网站。\n\nBBC 的新闻停留在",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "published_at": "2026-12-15T00:46:47.000Z",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

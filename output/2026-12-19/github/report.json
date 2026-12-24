@@ -1,0 +1,64 @@
+{
+  "report_date": "2026-12-19",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本期热门集中在面向编码代理的 AI 技能、插件与代理式工程实践。",
+  "items": [
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1243,
+      "stars_total": 352023
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "由你的编码代理执导，用代码生成电影感发布影片与动态设计。",
+      "language": "TypeScript",
+      "stars_today": 677,
+      "stars_total": 3990
+    },
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI 插件项目。",
+      "language": "JavaScript",
+      "stars_today": 1136,
+      "stars_total": 11991
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "面向 Gemini API、SDK 以及模型与代理交互的技能。",
+      "language": "Python",
+      "stars_today": 718,
+      "stars_total": 6566
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot 是面向机器人的操作系统，目前为 300 多款受支持车型升级驾驶辅助系统。",
+      "language": "Python",
+      "stars_today": 719,
+      "stars_total": 65831
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "从 vibe coding 到代理式工程，实践让 Claude 更完美。",
+      "language": "HTML",
+      "stars_today": 1184,
+      "stars_total": 73548
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "行之有效的代理式技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 712,
+      "stars_total": 340426
+    }
+  ]
+}

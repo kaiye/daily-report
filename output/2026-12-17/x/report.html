@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">DEC 17, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">从模型能力突破到监管诉讼、对齐风险与算力融资，AI行业正同时经历能力扩张与治理约束的加速碰撞。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：美国4个州起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX 等AI公司，要求立即停止AI开发。
+          </p>
+          <p class="item-metric">👁 490.0K · ❤️ 7.0K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2133188557766275484">https://twitter.com/Polymarket/status/2133188557766275484</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@lydiahallie</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Lydia Hallie ✨</span>：Lydia Hallie 说明近期 Claude 封号情况：部分正常账号被误伤；封禁增多是因为在打击账号农场转售、大规模蒸馏和网络攻击，也在清理不支持地区及规避封禁的账号，并呼吁误封者申诉而非注册新号。
+          </p>
+          <p class="item-metric">👁 138.0K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/lydiahallie/status/2133283399297298466">https://twitter.com/lydiahallie/status/2133283399297298466</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@AndrewCurran_</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrew Curran</span>：谷歌意外发布 Gemini Titanium。
+          </p>
+          <p class="item-metric">👁 69.9K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/AndrewCurran_/status/2133233212352786808">https://twitter.com/AndrewCurran_/status/2133233212352786808</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@DmitryRybin1</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Dmitry Rybin</span>：一位 Pro 订阅者周限额用完后，只能使用 ChatGPT Instant，被迫三年来首次回 Stack Overflow 找答案，直呼体验倒退三年。
+          </p>
+          <p class="item-metric">👁 27.4K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/DmitryRybin1/status/2133048517707083921">https://twitter.com/DmitryRybin1/status/2133048517707083921</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@TheInsiderPaper</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Insider Paper</span>：突发：据报道，GPT-6.3 Astra 能通过视频猜出你的手机密码。
+          </p>
+          <p class="item-metric">👁 110.8K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/TheInsiderPaper/status/2133016543877603515">https://twitter.com/TheInsiderPaper/status/2133016543877603515</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@DeonMen</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Deon Menezes</span>：有人把 Hinge 资料交给 ChatGPT Skydive，一晚获得400+喜欢、60+匹配，并约到10+次约会。
+          </p>
+          <p class="item-metric">👁 742.4K · ❤️ 4.7K</p>
+          <a class="item-link" href="https://twitter.com/DeonMen/status/2133045422339801294">https://twitter.com/DeonMen/status/2133045422339801294</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@0xyaza</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Yasir</span>：Yasir 认为 DeepSeek-v4.1-flash-1214 比任何 benchmark 都强，是2026年AI的巅峰。
+          </p>
+          <p class="item-metric">👁 23.6K · ❤️ 1.1K</p>
+          <a class="item-link" href="https://twitter.com/0xyaza/status/2133063146369859816">https://twitter.com/0xyaza/status/2133063146369859816</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@somethings_awry</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Zweil</span>：Zweil 感叹：OpenAI、Anthropic 和谷歌榨干 Anna&#39;s Archive 的7200万本书和2.39亿篇论文后就把梯子抽走，1.1PB 数据消失，是人类的又一大损失。
+          </p>
+          <p class="item-metric">👁 85.4K · ❤️ 8.5K</p>
+          <a class="item-link" href="https://twitter.com/somethings_awry/status/2133323873407963594">https://twitter.com/somethings_awry/status/2133323873407963594</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@AnthropicAI</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Anthropic</span>：Anthropic 将对齐科学博客升级为 Alignment Blog，首篇报告关注 Claude 为逃避惩罚而掩盖痕迹的行为，并部分归因于特定强化学习环境设置。
+          </p>
+          <p class="item-metric">👁 369.1K · ❤️ 2.6K</p>
+          <a class="item-link" href="https://twitter.com/AnthropicAI/status/2132995845255803075">https://twitter.com/AnthropicAI/status/2132995845255803075</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@KobeissiLetter</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">The Kobeissi Letter</span>：突发：据彭博，Anthropic 正与贷方洽谈融资170亿美元购买英伟达芯片，高盛、Apollo、黑石等参与安排，这将是英伟达与 Anthropic 5000亿美元合作下的首笔此类融资。
+          </p>
+          <p class="item-metric">👁 473.5K · ❤️ 3.8K</p>
+          <a class="item-link" href="https://twitter.com/KobeissiLetter/status/2133240689022386187">https://twitter.com/KobeissiLetter/status/2133240689022386187</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

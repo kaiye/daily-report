@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-13T00:00:37.614Z",
+  "source_raw": "raw.json",
+  "source_count": 12,
+  "item_count": 12,
+  "language_breakdown": {
+    "JavaScript": 3,
+    "Rust": 1,
+    "Python": 2,
+    "Go": 2,
+    "Lua": 1,
+    "TypeScript": 3
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_today": 1274,
+      "stars_total": 37890,
+      "forks": 2759
+    },
+    {
+      "rank": 2,
+      "repo": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars_today": 649,
+      "stars_total": 5998,
+      "forks": 589
+    },
+    {
+      "rank": 3,
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars_today": 927,
+      "stars_total": 23894,
+      "forks": 2542
+    },
+    {
+      "rank": 4,
+      "repo": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars_today": 1090,
+      "stars_total": 39185,
+      "forks": 14350
+    },
+    {
+      "rank": 5,
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "Welcome to Path of Building 2, an offline build planner for Path of Exile 2!\n\nHead over to the Releases page to download the install wizard or portable zip.",
+      "language": "Lua",
+      "stars_today": 108,
+      "stars_total": 2194,
+      "forks": 910
+    },
+    {
+      "rank": 6,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_today": 1416,
+      "stars_total": 86289,
+      "forks": 6265
+    },
+    {
+      "rank": 7,
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_today": 607,
+      "stars_total": 93514,
+      "forks": 14894
+    },
+    {
+      "rank": 8,
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars_today": 229,
+      "stars_total": 15525,
+      "forks": 2239
+    },
+    {
+      "rank": 9,
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_today": 342,
+      "stars_total": 271122,
+      "forks": 62196
+    },
+    {
+      "rank": 10,
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars_today": 1109,
+      "stars_total": 210586,
+      "forks": 12613
+    },
+    {
+      "rank": 11,
+      "repo": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars_today": 293,
+      "stars_total": 6293,
+      "forks": 507
+    },
+    {
+      "rank": 12,
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_today": 1618,
+      "stars_total": 9791,
+      "forks": 1250
+    }
+  ]
+}

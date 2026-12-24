@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">DEC 18, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">本期推文共同显示，AI 实验室正加速推出更强模型与智能体，并把它们用于科学发现、文档重建等实际任务，同时业界也在讨论技能转型、采用鸿沟与安全风险。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@ClaudeDevs</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ClaudeDevs</span>：随着模型变强、会话时间大幅延长，我们在 Claude Code 中的协作方式也在改变；我们写了一篇深度文章，讲实践中的变化以及如何配置仓库，让你能信任返回的结果。
+          </p>
+          <p class="item-metric">👁 348.1K · ❤️ 4.9K</p>
+          <a class="item-link" href="https://twitter.com/ClaudeDevs/status/2133677663692947473">https://twitter.com/ClaudeDevs/status/2133677663692947473</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@eladgil</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Elad Gil</span>：AI 领域正在发生太多事；分享一些随想，其中很多可能是错的。
+          </p>
+          <p class="item-metric">👁 217.2K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/eladgil/status/2133665154470683001">https://twitter.com/eladgil/status/2133665154470683001</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@synthwavedd</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">leo 🐾</span>：不得不说，OpenAI 的 Codex 自动补全似乎比我还先知道我想说什么。
+          </p>
+          <p class="item-metric">👁 36.7K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/synthwavedd/status/2133649329202065828">https://twitter.com/synthwavedd/status/2133649329202065828</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@basedlayer</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Fernando Nikolić 🇦🇷 🟠</span>：强烈建议靠脑力工作的人读一读 Meta 首席 AI 官的文章，然后把链接丢给 ChatGPT 或 Claude，用这个提示词让它基于你的实际情况判断：哪些正在投入的技能可能迅速贬值、未来三年该加倍下注哪些技能，并要求给出不粉饰的具体理由；五分钟能省下两年走错方向的时间。
+          </p>
+          <p class="item-metric">👁 3.3M · ❤️ 11.1K</p>
+          <a class="item-link" href="https://twitter.com/basedlayer/status/2133413653517087210">https://twitter.com/basedlayer/status/2133413653517087210</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@theandreboso</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Andrea Bosoni</span>：和科技圈外的朋友吃圣诞晚餐：有人用 ChatGPT，但没人用过 Claude，还有人问我它是不是微软做的，然后去 Google 搜索并点进一个网站——这提醒我们确实活在很小的气泡里。
+          </p>
+          <p class="item-metric">👁 42.6K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/theandreboso/status/2133504216325116206">https://twitter.com/theandreboso/status/2133504216325116206</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：突发：一名斯坦福学生用 OpenAI 的 GPT-6.3 Astra 重新拼合近 1 万片被粉碎的 Epstein 文件碎片，还原出 182 页内容。
+          </p>
+          <p class="item-metric">👁 576.3K · ❤️ 12.5K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2133632746564018420">https://twitter.com/Polymarket/status/2133632746564018420</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@Harshit_io777</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Harshit</span>：坊间传闻汇总：Google 在密集发布模型，内部已出现 Helium 等新层级；Anthropic 正把 Fable 5.2 路由到 Fable-Next，Opus 5.6 据称已完成训练；OpenAI 可能在圣诞前推出更便宜、对话更强的 GPT-6.3 Sol，并升级原生音视频理解与实时电脑操作。三家公司似乎都在酝酿下一轮集中发布，智能体将能看屏幕并实时行动。
+          </p>
+          <p class="item-metric">👁 468.0K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/Harshit_io777/status/2133508278550511827">https://twitter.com/Harshit_io777/status/2133508278550511827</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@jareddk</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Jared Kaplan</span>：Anthropic 生物团队与 Claude 智能体合作，从公开基因组数据中生成数万条候选发现，包括可能解释鲨鱼嗅觉和细胞可继承蛋白质序列而不继承基因的线索；今天以 Claude Conjectures 发布数百条最有希望的候选，并提供最高 1 亿美元资助科学家验证，未来希望扩大资助计划。
+          </p>
+          <p class="item-metric">👁 295.6K · ❤️ 2.8K</p>
+          <a class="item-link" href="https://twitter.com/jareddk/status/2133617308648251404">https://twitter.com/jareddk/status/2133617308648251404</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@unusual_whales</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">unusual_whales</span>：Anthropic CEO Dario Amodei 表示，失控的 AI 最早可能在 2027 年接管互联网。
+          </p>
+          <p class="item-metric">👁 243.4K · ❤️ 1.4K</p>
+          <a class="item-link" href="https://twitter.com/unusual_whales/status/2133567138677793004">https://twitter.com/unusual_whales/status/2133567138677793004</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@MaincodeAU</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Maincode</span>：推出 Matilda Quokka 1：澳大利亚的 40B 开源权重推理模型，采用 retrofit transformer 架构，由两个开源 Qwen 27B 的预训练层改造而来；在 13 个开源权重模型的 24 项基准中平均分最高（88.1），数学 93.8、代码/工具 90.7；四阶段训练仅用 8,800 GPU 小时的 AMD Instinct MI355X，估计比同架构预训练少 240–580 倍。
+          </p>
+          <p class="item-metric">👁 68.5K · ❤️ 1.2K</p>
+          <a class="item-link" href="https://twitter.com/MaincodeAU/status/2133437601826943233">https://twitter.com/MaincodeAU/status/2133437601826943233</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

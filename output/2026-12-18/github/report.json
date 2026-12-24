@@ -1,0 +1,72 @@
+{
+  "report_date": "2026-12-18",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "本日热门集中在 AI 智能体技能与编码代理相关项目，围绕 Claude、Gemini 等模型的技能框架与最佳实践持续升温。",
+  "items": [
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI 插件。",
+      "language": "JavaScript",
+      "stars_today": 1248,
+      "stars_total": 11216
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1347,
+      "stars_total": 350822
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "从氛围编程到智能体工程——实践让 Claude 更完美。",
+      "language": "HTML",
+      "stars_today": 1265,
+      "stars_total": 72484
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Gemini API、SDK 与模型/智能体交互的技能。",
+      "language": "Python",
+      "stars_today": 265,
+      "stars_total": 5937
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot 是面向机器人的操作系统，目前已在 300 多款受支持车型上升级驾驶辅助系统。",
+      "language": "Python",
+      "stars_today": 218,
+      "stars_total": 65303
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "免费开源的 C# 和 .NET IDE，支持 Windows、macOS 和 Linux：后退调试、热重载、CPU 与内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 与容器，以及可供 AI 编码代理使用的工具。",
+      "language": "C#",
+      "stars_today": 386,
+      "stars_total": 2150
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "面向红队的自主黑客智能体。",
+      "language": "Python",
+      "stars_today": 1419,
+      "stars_total": 19155
+    },
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "真正有效的智能体技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars_today": 571,
+      "stars_total": 339774
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "generated_at": "2026-12-18T00:00:17.622Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 41,
+  "items": [
+    {
+      "source": "极客公园",
+      "title": "字节发布 Seedance 2.6，大模型 ARR 突破 500 亿元；曝黄仁勋明年 1 月将现身 CES 2027；苹果大幅收缩 Apple Vision 投入 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119237&idx=1&sn=1cbc927773cfb09af8997424b0ef92f4",
+      "published_at": "2026-12-17T01:27:00.000Z",
+      "summary": "于程程 2026-12-17 09:27 北京\n\nOpenAI 正考虑 2 月提交文件，以期在春季启动 IPO；苹果明年春季将发 3 款新机；Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年十倍\n\n## 字节发布 Seedance 2.6、Seed3D 3.0 等多模态模型全家桶，大模型业务 ARR 突破 500 亿元\n\n12 月 16 日，火山引擎 Force 原动力大会在上海举办，发布 Seedance 2.6、Seed-World 1.0 Preview、Seed3D 3.0 及 Managed Agents 等产品，同步披露多项业务数据。火山引擎总裁谭待介绍，豆包",
+      "priority_score": 250,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published_at": "2026-12-17T00:21:58.000Z",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "priority_score": 224,
+      "matched_keywords": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published_at": "2026-12-17T18:53:08.000Z",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips ",
+      "priority_score": 222,
+      "matched_keywords": [
+        "OpenAI",
+        "GPT"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published_at": "2026-12-17T18:29:37.000Z",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "priority_score": 150,
+      "matched_keywords": [
+        "Mistral"
+      ],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published_at": "2026-12-17T18:12:25.000Z",
+      "summary": "A new[quick write beta feature](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After",
+      "priority_score": 128,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "published_at": "2026-12-17T13:30:00.000Z",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all[warned](https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/)their customers: If you give an AI agent access to your acco",
+      "priority_score": 122,
+      "matched_keywords": [
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published_at": "2026-12-17T22:16:36.000Z",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Grok"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "published_at": "2026-12-17T19:30:32.000Z",
+      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+      "priority_score": 100,
+      "matched_keywords": [
+        "AGI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published_at": "2026-12-17T19:24:18.000Z",
+      "summary": "",
+      "priority_score": 100,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "published_at": "2026-12-17T18:00:08.000Z",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "published_at": "2026-12-17T15:00:00.000Z",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both A",
+      "priority_score": 100,
+      "matched_keywords": [
+        "AGI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "阿里技术",
+      "title": "技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758",
+      "published_at": "2026-12-17T10:10:00.000Z",
+      "summary": "原创徐子雯 张琦 2026-12-17 18:10 浙江\n\n这是2026年的第 89 篇文章\n\n（ 本文阅读时间：约 10 分钟 ）\n\n在上一篇分享[《一个 7B 模型服务冷启动要 2 分半，我们把它压进了 12 秒》](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512965&amp;idx=1&amp;sn=586669b4c9bf2dd547b6766a6953e1a9&amp;scene=21#wechat_redirect)中，我们聊了在实际工作里如何给 vLLM 的启动提速：依赖导入拆了，能并行的步骤并",
+      "priority_score": 100,
+      "matched_keywords": [
+        "LLM"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "机器之心",
+      "title": "AI音乐SOTA模型开源，ACE Music v1技术秘密大公开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=1&sn=5105fb13ee35c9da886f21a3283462da",
+      "published_at": "2026-12-17T04:09:00.000Z",
+      "summary": "机器之心 2026-12-17 12:09 北京\n\n一个能在笔记本上运行的模型，究竟能写出什么样的音乐？\n\n机器之心发布\n\n刚刚登顶 Artificial Analysis 音乐榜单的 SOTA 模型 ACE Music v1，宣布开源。\n\n其背后的团队 ACE Studio 在 9 月刚成为 AI 音乐赛道融资额最高的华人团队，11 月又凭自研模型拿下全球 SOTA，如今进一步将它推出了开源版本 ACE Music v1 Flash。\n\n这个模型对硬件的要求低得有些出人意料：8GB 显存就能跑，在一张 RTX 5090 上，按下生成键 4.4 秒后就能听到声音，24 秒写完一整首歌。\n\n代码",
+      "priority_score": 52,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=1&sn=9731a7d405366681edb38dddaeee59ac",
+      "published_at": "2026-12-17T10:00:00.000Z",
+      "summary": "原创Seed Mojo 团队 2026-12-17 18:00 北京\n\n要真正把研发同学从这类“人肉串联”里解放出来，靠的并不是在旧控制台旁边外挂一个“问答助手”，而是一次从平台底座出发的 Agentic Transformation（智能体化转型）。\n\n凌晨两点，群里的告警机器人准时上线：跑了十几个小时的分布式预训练， **Loss 突然原地起飞** 。睡眼惺忪的研发同学摸出电脑，开始一套肌肉记忆般的深夜操作——切监控看曲线、进日志捞报错、翻评测对基线、回代码仓查最近谁动了配置。浏览器顶上排开十几个标签页，全靠人脑充当搜索引擎，把散落各处的线索硬生生拼回现场。\n\n要真正把研发同学从这类“人肉",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published_at": "2026-12-17T09:40:09.000Z",
+      "summary": "It’s been a crazy year for AI. \n\nThe technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and[even improve itself](https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/). \n\nAt the same time, the AI b",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "比肩ElevenLabs！清华系语音大模型LingX-TTS 2.0冲上全球第四",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=2&sn=33d4d01a38ec1b9b7490f048a2a2f34a",
+      "published_at": "2026-12-17T04:09:00.000Z",
+      "summary": "原创关注AI的 2026-12-17 12:09 北京\n\n让 AI 像人一样自然交互\n\n编辑｜ooc、山辉\n\n电影《Her》里，AI 助手萨曼莎从未露面，却仅凭一声轻笑、片刻停顿或一声叹息，就让观众感受到了她细腻的情感。\n\n十多年前，赋予这个 AI 角色生命力的，是斯嘉丽·约翰逊的表演。十多年后，AI 能否自己演好这个角色？\n\n在语言学中，笑声、叹息、哽咽乃至呼吸节奏的变化，都属于「副语言」（Paralanguage）的范畴，往往能传递文字难以表达的情绪。\n\n如今，国内一家成立仅数月的 AI 公司，正在尝试将这些细节变成语音生成模型中可以精细控制的能力。\n\n12 月 16 日，聆芯智语正式发布",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "published_at": "2026-12-17T22:51:03.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "published_at": "2026-12-17T21:56:23.000Z",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with[\"LFG\" energy](https://x.com/howardlutnick/status/2128254757085057301). But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published_at": "2026-12-17T19:55:41.000Z",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published_at": "2026-12-17T18:00:31.000Z",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published_at": "2026-12-17T17:52:43.000Z",
+      "summary": "",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "published_at": "2026-12-17T17:42:57.000Z",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "OpenViking 团队协作：让团队里的每个 Agent 共享同一份上下文",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+      "published_at": "2026-12-17T10:00:00.000Z",
+      "summary": "OpenViking 2026-12-17 18:00 北京\n\n**点击上方** **👆 蓝字 关注我们！**\n\n现在很多团队里，每个人都有了自己顺手的 Agent。写方案、做设计、写代码，一个人的效率确实上来了。可一到几个人之间，老问题又冒了出来，还更明显了。\n\n**交接靠转述。** 在自己的 Agent 里推了一下午，要整理成文档发给同事，同事再讲给他的 Agent 听，每转一手少一截。\n\n换个 Agent 就失忆。背景、偏好、做到哪了，换个工具就得从头再讲一遍。\n\n**进展靠人问。** 想知道做到哪了，只能两两去问。人一多，每人手里再有两三个 Agent，群里就开始有人问「最新版是哪个",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "对于 personal agent 的一些思考...          我是Shirley，一名来自WorkBuddy的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812204&idx=1&sn=86d8e752facfda3a55c63a2832dfe78a",
+      "published_at": "2026-12-17T09:37:00.000Z",
+      "summary": "腾讯技术工程 2026-12-17 17:37 广东\n\n对于 personal agent 的一些思考...\n\n我是Shirley，一名来自WorkBuddy的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理主动提醒我申请青年人才住房补贴，居然真申请成功了，这是我第一次实打实用 AI 赚到钱。\n\n另一次，我随口提过在练头倒立，周末它就主动发来一封配有插画的信，提醒我注意安全，还制定了练习计划。\n\n这两件事的共同点是：它做了我没想到要交代的事。我把这种体验叫作「Extra Mile」——主动多做一步。\n\n一个合格的 PA 有三个要素：\n\n1. 主体性，它知道自己是谁：像真实朋友一样有名字",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "机器之心",
+      "title": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=3&sn=2cca0ef0a732a635b178ab59dafea7b7",
+      "published_at": "2026-12-17T04:09:00.000Z",
+      "summary": "机器之心 2026-12-17 12:09 北京\n\n单张消费级显卡实现动态三维重建。\n\n空间智能与世界模型要忠实感知并重建动态三维世界，离不开用极少相机还原任意视点的能力。然而仅用 6 台相机时，视角稀疏、遮挡严重，传统方法难以兼顾动态人物与静态背景。在刚刚揭晓的 SIGGRAPH Asia 2026 国际体积视频挑战赛（VVC26） 中，清华大学信息国家研究中心灵境智能技术交叉创新群体联合京东零售技术、凌云光·元客视界（Team MetaverseAI），提出空间、时序与生成先验协同的稀疏视角重建框架，在官方测试中取得 30.04 dB 全画面 PSNR 与 27.88 dB 前景 PSNR",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published_at": "2026-12-17T01:09:22.000Z",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published_at": "2026-12-17T20:58:38.000Z",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "published_at": "2026-12-17T20:52:29.000Z",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "published_at": "2026-12-17T18:30:17.000Z",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in*The Substance*, who[went to desperate, gruesome lengths](https://www.technologyreview.com/2024/11/15/1106949/women-of-childbearing-age-problematic-health/)to recapture the beauty and vitality of her youth. The lead characters of[Death Becomes",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published_at": "2026-12-17T18:09:35.000Z",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "published_at": "2026-12-17T15:21:16.000Z",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "published_at": "2026-12-17T14:30:22.000Z",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published_at": "2026-12-17T14:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "published_at": "2026-12-17T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### These 10 charts show wh",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "动画 SOTA、双榜登顶，可灵先交卷了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119363&idx=1&sn=74c1ad11173212e678a3a47834cf511a",
+      "published_at": "2026-12-17T12:58:00.000Z",
+      "summary": "原创wylie 2026-12-17 20:58 北京\n\n​AI 视频年终大考：行业竞争从「能不能生成」推到了「能不能讲好」。\n\nAI 视频年终大考：行业竞争从「能不能生成」推到了「能不能讲好」。\n\n**作者｜ wylie** **编辑｜ **郑玄****\n\n看电影的大部分时间里，我通常只盯着剧情推进，观察演员的神态，对更多精密的调度并不敏感。相信很多人和我一样，要等看了拉片解读后，才意识到一个看起来很顺的镜头，背后藏着导演早就替观众编排好的观看次序。他们把控镜头怎么动、什么时候切、先让观众看哪里。我的理解是，这种对注意力的编排，就是所谓的「导演思维」。\n\n电影花了很长时间，才建立起这套语言。",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "published_at": "2026-12-17T11:00:00.000Z",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium.\n\nThat’s right, the international political order hinges in part on lanthanide metals—did you",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "Vibe Coding 产能过剩后，我们究竟需要怎样的企业级 AI 落地？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119258&idx=1&sn=6ed704158aba1946d9ddde230cdc2c9c",
+      "published_at": "2026-12-17T09:30:00.000Z",
+      "summary": "原创Cynthia 2026-12-17 17:30 江苏\n\n2026 年的企业 AI 协作，正困在 140 年前的发电机悖论中。\n\n**作者｜Cynthia** **编辑｜郑玄**\n\n1882 年 9 月，纽约曼哈顿珍珠街的一座砖砌小楼里，电流顺着地下铺设的铜线漫开，一口气点亮了周边街区的 400 盏电灯。 自此，人类正式推开了电气时代的大门。\n\n在当时所有人的眼里，这是工业界毫无悬念的降维打击。相比笨重、需要就地堆煤且随时伴随爆炸风险的蒸汽机，电动机更清洁、更小巧，动力能顺着电线送到车间的任意角落。按理说，它本该像一场风暴一样，迅速接管美国的制造业。\n\n但历史没有按剧本走。在此后将近四十年",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published_at": "2026-12-17T04:53:24.000Z",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-12-14",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日最热方向集中在为 AI 编码智能体服务的工具与技能生态，从上下文瘦身、代码风格约束到安全审计，都在围绕智能体如何更省、更稳地干活展开。",
+  "items": [
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "免费本地插件，让工具输出不再占用编码智能体的上下文窗口；沙箱加 SQLite FTS5 搜索，上下文字节数减少 99%，兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，零遥测。",
+      "language": "JavaScript",
+      "stars_today": 1059,
+      "stars_total": 39029
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI 智能体像房间里最会偷懒的资深开发者那样思考：最好的代码就是你没写过的代码。",
+      "language": "JavaScript",
+      "stars_today": 1316,
+      "stars_total": 211913
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向编码智能体的技能，用于多阶段安全审计，给出经过独立验证、机器可读的发现。",
+      "language": "JavaScript",
+      "stars_today": 820,
+      "stars_total": 87013
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时呈现地缘政治、冲突、航运咽喉、市场与国家风险。",
+      "language": "TypeScript",
+      "stars_today": 604,
+      "stars_total": 94138
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "汇集数百个模型与提供商，一条命令就能找出哪些模型能在你的硬件上跑起来。",
+      "language": "Rust",
+      "stars_today": 202,
+      "stars_total": 40172
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "与你一同成长的智能体。",
+      "language": "Python",
+      "stars_today": 576,
+      "stars_total": 271650
+    }
+  ]
+}

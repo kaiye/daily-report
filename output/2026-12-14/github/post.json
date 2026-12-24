@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-14T00:00:43.650Z",
+  "source_raw": "raw.json",
+  "source_count": 12,
+  "item_count": 8,
+  "language_breakdown": {
+    "JavaScript": 3,
+    "TypeScript": 2,
+    "Rust": 1,
+    "Python": 1,
+    "Go": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_today": 1059,
+      "stars_total": 39029,
+      "forks": 2781
+    },
+    {
+      "rank": 2,
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars_today": 1316,
+      "stars_total": 211913,
+      "forks": 12773
+    },
+    {
+      "rank": 3,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_today": 820,
+      "stars_total": 87013,
+      "forks": 6380
+    },
+    {
+      "rank": 4,
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_today": 1646,
+      "stars_total": 11583,
+      "forks": 1494
+    },
+    {
+      "rank": 5,
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_today": 604,
+      "stars_total": 94138,
+      "forks": 14940
+    },
+    {
+      "rank": 7,
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_today": 202,
+      "stars_total": 40172,
+      "forks": 2754
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_today": 576,
+      "stars_total": 271650,
+      "forks": 62430
+    },
+    {
+      "rank": 12,
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_today": 134,
+      "stars_total": 4174,
+      "forks": 525
+    }
+  ]
+}

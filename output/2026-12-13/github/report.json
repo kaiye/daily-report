@@ -1,0 +1,80 @@
+{
+  "report_date": "2026-12-13",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今天上榜项目共同指向编码与聊天场景中的 AI 智能体基础设施，上下文管理、安全审计、模型路由与多渠道智能体部署成为最集中的热度方向。",
+  "items": [
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "免费本地插件，把工具输出挡在编码智能体的上下文窗口之外，用沙箱和 SQLite FTS5 搜索让上下文中的字节数减少 99%，支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，零遥测。",
+      "language": "JavaScript",
+      "stars_today": 1274,
+      "stars_total": 37890
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "让 AI 在对话里干活的智能体平台，支持工作流、Agent、知识库编排与插件系统，可接入 Discord、Slack、LINE、Telegram、微信（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ、WhatsApp、Matrix 等渠道，并对接 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等模型与工具。",
+      "language": "Python",
+      "stars_today": 927,
+      "stars_total": 23894
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX：AI 自主渗透测试系统，自托管、模型无关，所有发现均有证据支撑，是 Autumn-27/ARTEX 的社区延续，采用 AGPL-3.0 许可。",
+      "language": "Go",
+      "stars_today": 1090,
+      "stars_total": 39185
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "面向编码智能体的技能，用于开展多阶段安全审计，并给出经过独立验证、机器可读的发现。",
+      "language": "JavaScript",
+      "stars_today": 1416,
+      "stars_total": 86289
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "开源实时全球情报仪表盘、REST API 与 MCP 服务器，实时呈现地缘政治、冲突、航运咽喉、市场与国家风险。",
+      "language": "TypeScript",
+      "stars_today": 607,
+      "stars_total": 93514
+    },
+    {
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "开放、可自托管的封闭式 AI 机器人替代方案，生产可用、完全可定制，适配任何技术栈：任意智能体、任意模型、任意工具。",
+      "language": "TypeScript",
+      "stars_today": 229,
+      "stars_total": 15525
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "与你一同成长的智能体。",
+      "language": "Python",
+      "stars_today": 342,
+      "stars_total": 271122
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "让你的 AI 智能体像房间里最懒的资深开发者那样思考——最好的代码是你从未写下的代码。",
+      "language": "JavaScript",
+      "stars_today": 1109,
+      "stars_total": 210586
+    },
+    {
+      "repo": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "面向智能体系统的模型路由器，能在 50ms 内把每条提示词路由到合适的模型，只需更换一个端点即可将成本降低 40-70%。",
+      "language": "Go",
+      "stars_today": 293,
+      "stars_total": 6293
+    }
+  ]
+}

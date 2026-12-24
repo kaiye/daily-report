@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-21T00:00:36.432Z",
+  "source_raw": "raw.json",
+  "source_count": 14,
+  "item_count": 12,
+  "language_breakdown": {
+    "Python": 5,
+    "JavaScript": 1,
+    "TypeScript": 3,
+    "Rust": 2,
+    "C": 1
+  },
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_today": 1240,
+      "stars_total": 4183,
+      "forks": 384
+    },
+    {
+      "rank": 2,
+      "repo": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars_today": 327,
+      "stars_total": 792,
+      "forks": 315
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_today": 1369,
+      "stars_total": 6827,
+      "forks": 451
+    },
+    {
+      "rank": 5,
+      "repo": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars_today": 180,
+      "stars_total": 23045,
+      "forks": 2727
+    },
+    {
+      "rank": 6,
+      "repo": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars_today": 202,
+      "stars_total": 25043,
+      "forks": 2458
+    },
+    {
+      "rank": 7,
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars_today": 613,
+      "stars_total": 52750,
+      "forks": 7646
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.\n\nHarness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed:",
+      "language": "Python",
+      "stars_today": 352,
+      "stars_total": 30884,
+      "forks": 3076
+    },
+    {
+      "rank": 9,
+      "repo": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "stars_today": 188,
+      "stars_total": 12944,
+      "forks": 1840
+    },
+    {
+      "rank": 10,
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_today": 533,
+      "stars_total": 11750,
+      "forks": 940
+    },
+    {
+      "rank": 11,
+      "repo": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars_today": 682,
+      "stars_total": 122945,
+      "forks": 7979
+    },
+    {
+      "rank": 12,
+      "repo": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_today": 511,
+      "stars_total": 2921,
+      "forks": 538
+    },
+    {
+      "rank": 14,
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars_today": 659,
+      "stars_total": 131458,
+      "forks": 14812
+    }
+  ]
+}

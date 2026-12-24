@@ -1,0 +1,72 @@
+{
+  "report_date": "2026-12-20",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日热门集中在 AI 代理与技能生态，从编码代理、MCP 安全代理到 Gemini 技能，同时涵盖机器人与 Physics-AI 等方向。",
+  "items": [
+    {
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "开源生态系统，包含参数化人体模型与感知栈，从 GNM Head 起步。",
+      "language": "Python",
+      "stars_today": 351,
+      "stars_total": 2921
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "用代码制作电影级发布影片与动态设计，由你的编码代理执导。",
+      "language": "TypeScript",
+      "stars_today": 1319,
+      "stars_total": 5283
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "面向真正工程师的技能，直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars_today": 1170,
+      "stars_total": 353049
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot 是面向机器人的操作系统，目前为 300 多款受支持汽车升级驾驶辅助系统。",
+      "language": "Python",
+      "stars_today": 382,
+      "stars_total": 66194
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "开源、本地优先的 AI 记事本，面向私密会议，无机器人、本地 SQLite、BYOK，是 Granola 的原生 Rust/GPUI 替代方案。",
+      "language": "Rust",
+      "stars_today": 595,
+      "stars_total": 11082
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo 是开源框架，面向最先进 Physics-AI 模型的研究、实现、训练与部署。",
+      "language": "Python",
+      "stars_today": 304,
+      "stars_total": 4116
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents 是先进的 MCP 服务器，让 AI 代理（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，完成自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究，将 LLM 与现实世界攻击性安全能力无缝衔接。",
+      "language": "Python",
+      "stars_today": 299,
+      "stars_total": 15725
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "面向 Gemini API、SDK 以及模型/代理交互的技能。",
+      "language": "Python",
+      "stars_today": 464,
+      "stars_total": 7081
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 热点</title>
+  <style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    background: #eef1f6;
+    font-family: "SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    color: #1f1730;
+  }
+  .pixel-card-shell {
+    position: relative;
+    width: 760px;
+    min-height: 980px;
+    overflow: hidden;
+    box-shadow: 0 14px 38px rgba(15,23,42,0.12), 0 6px 18px rgba(15,23,42,0.08);
+    background: #ffffff;
+  }
+  .hero-panel::before,
+  .hero-panel::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(62px);
+    pointer-events: none;
+    opacity: 0.6;
+    z-index: 0;
+  }
+  .hero-panel::before {
+    top: -92px;
+    left: -110px;
+    width: 260px;
+    height: 260px;
+    background: #c9b4ff;
+    opacity: 0.5;
+  }
+  .hero-panel::after {
+    right: -120px;
+    bottom: -120px;
+    width: 280px;
+    height: 280px;
+    background: #e0d2ff;
+    opacity: 0.44;
+  }
+  .hero-panel, .list-panel, .pixel-footer { position: relative; z-index: 1; }
+  .hero-panel {
+    background: linear-gradient(145deg, #eee8ff 0%, #f8f6ff 100%);
+    padding: 30px 34px 24px;
+    border-bottom: 1px solid #e4dbff;
+  }
+  .hero-panel > * {
+    position: relative;
+    z-index: 1;
+  }
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .brand-subline {
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+  }
+  .date-chip {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-title {
+    margin: 24px 0 0;
+    font-family: "HarmonyOS Sans SC","Alibaba PuHuiTi 3.0","PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+  .hero-summary {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.62;
+    color: rgba(0,0,0,0.7);
+  }
+  .list-panel {
+    background: #ffffff;
+    padding: 6px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ranking-item {
+    border-top: 1px solid #e4dbff;
+    padding: 16px 2px 14px;
+  }
+  .ranking-item:first-child {
+    border-top: 0;
+    margin: 0;
+    padding: 16px 2px 14px;
+    background: #ffffff;
+  }
+  .item-inline { display: flex; gap: 12px; align-items: flex-start; }
+  .item-meta {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.42);
+  }
+  .item-rank { color: rgba(0,0,0,0.36); min-width: 22px; display: inline-block; }
+  .item-badge { font-style: italic; color: rgba(0,0,0,0.42); }
+  .item-content {
+    margin: 6px 0 0;
+    font-size: 18px;
+    line-height: 1.56;
+    color: rgba(0,0,0,0.76);
+    overflow: visible;
+    word-break: break-word;
+  }
+  .item-title-inline {
+    font-weight: 800;
+    color: rgba(0,0,0,0.88);
+    padding: 0 0.08em 0.02em;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background-image: linear-gradient(
+      to top,
+      color-mix(in srgb, #c9b4ff 88%, white) 0%,
+      color-mix(in srgb, #c9b4ff 88%, white) 34%,
+      transparent 34%,
+      transparent 100%
+    );
+  }
+  .item-metric {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(0,0,0,0.58);
+  }
+  .item-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-style: italic;
+    color: rgba(0,0,0,0.48);
+  }
+  .pixel-footer {
+    margin-top: auto;
+    background: #ffffff;
+    border-top: 1px solid #e4dbff;
+    padding: 8px 34px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .footer-left, .footer-right {
+    margin: 0;
+    font-size: 12px;
+    color: rgba(0,0,0,0.5);
+    letter-spacing: 0.02em;
+  }
+  .tone-hot .item-badge,
+  .tone-info .item-badge,
+  .tone-warn .item-badge { color: rgba(0,0,0,0.42); }
+  </style>
+</head>
+<body>
+  <main class="pixel-card-shell">
+    <section class="hero-panel">
+      <div class="meta-strip">
+        <div class="brand-lockup">
+          <p class="brand-name">AI 日报</p>
+          <p class="brand-subline">X Daily Hotspots</p>
+        </div>
+        <p class="date-chip">DEC 13, 2026</p>
+      </div>
+      <h1 class="hero-title">X 热点</h1>
+      <p class="hero-summary">今日 X 的 AI 讨论集中在 GPT-6.3 Astra 发布后的能力展示、成本核算与对 Anthropic/Claude 竞争格局的冲击，同时 MiniMax 因密码学能力限制访问也成为焦点。</p>
+    </section>
+    <section class="list-panel">
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">01</span>
+            <span class="item-badge">@thsottiaux</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Tibo</span>：他表示速度已回到目标区间，可以放开用了。
+          </p>
+          <p class="item-metric">👁 138.9K · ❤️ 3.3K</p>
+          <a class="item-link" href="https://twitter.com/thsottiaux/status/2131869234397696476">https://twitter.com/thsottiaux/status/2131869234397696476</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">02</span>
+            <span class="item-badge">@1Umairshaikh</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Umair Shaikh</span>：他惊呼 GPT-6.3 Astra 仅凭普通手机拍摄手部视频，就能准确还原你正在输入什么，并提醒想想这意味着什么 💀。
+          </p>
+          <p class="item-metric">👁 109.4K · ❤️ 1.9K</p>
+          <a class="item-link" href="https://twitter.com/1Umairshaikh/status/2131804016153878874">https://twitter.com/1Umairshaikh/status/2131804016153878874</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">03</span>
+            <span class="item-badge">@Polymarket</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Polymarket</span>：最新消息：中国 AI 实验室 MiniMax 据报在其模型展现出意外的密码学能力后，限制了该模型的访问。
+          </p>
+          <p class="item-metric">👁 100.8K · ❤️ 1.3K</p>
+          <a class="item-link" href="https://twitter.com/Polymarket/status/2131709649049284888">https://twitter.com/Polymarket/status/2131709649049284888</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">04</span>
+            <span class="item-badge">@pigeon__s</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">ρ:ɡeon</span>：他刚发现 OpenAI 最新一代四个尺寸的模型编号全都不一样：Astra 6.3、Sol 6.2、Terra 6.1、Luna 6 🤡。
+          </p>
+          <p class="item-metric">👁 85.0K · ❤️ 2.3K</p>
+          <a class="item-link" href="https://twitter.com/pigeon__s/status/2131635573593088277">https://twitter.com/pigeon__s/status/2131635573593088277</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">05</span>
+            <span class="item-badge">@SomeDudeTex</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Some Dude in Texas</span>：他粗口感叹：按标准 API 价格，普通人烧掉 4500 亿 tokens 的 GPT-6.3 Astra 要花 360 万到 1800 万美元。
+          </p>
+          <p class="item-metric">👁 889.7K · ❤️ 2.1K</p>
+          <a class="item-link" href="https://twitter.com/SomeDudeTex/status/2131749570082119756">https://twitter.com/SomeDudeTex/status/2131749570082119756</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">06</span>
+            <span class="item-badge">@TrueSlazac</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Slazac 🇪🇺🇺🇦🇹🇼🌐</span>：他指出 ChatGPT 刚发布时没多少人在意 LLM，懂的人知道 GPT 是什么；如今数十亿人每天在用，却没人知道这几个字母代表什么，这名字已经非常过时。
+          </p>
+          <p class="item-metric">👁 47.8K · ❤️ 1.5K</p>
+          <a class="item-link" href="https://twitter.com/TrueSlazac/status/2131829325129257111">https://twitter.com/TrueSlazac/status/2131829325129257111</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">07</span>
+            <span class="item-badge">@adamdotnew</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">adam</span>：他称 GPT-6.3 Astra 是物理工程的新 SOTA，也是首个无缝统一机械、电气与仿真工作流的模型。
+          </p>
+          <p class="item-metric">👁 101.2K · ❤️ 1.7K</p>
+          <a class="item-link" href="https://twitter.com/adamdotnew/status/2131552297465581998">https://twitter.com/adamdotnew/status/2131552297465581998</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">08</span>
+            <span class="item-badge">@techdufus</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">TechDufus</span>：他今天取消了 Claude 订阅：已经不在乎 Anthropic 再发什么模型，只是不想支持 Dario 推动的政策与疯狂，认为事情变得太快太危险；他相信大家若都站出来，开放权重还有机会。
+          </p>
+          <p class="item-metric">👁 106.7K · ❤️ 3.6K</p>
+          <a class="item-link" href="https://twitter.com/techdufus/status/2131778413677396399">https://twitter.com/techdufus/status/2131778413677396399</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">09</span>
+            <span class="item-badge">@TokenGremlin</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Token Gremlin</span>：他称 GPT-6.3 Astra 解决了游戏开发：只用 1 小时 11 分钟就做出一个完整 3D 世界，直接在浏览器运行，单个 HTML 文件不到 15 MB、无外部素材，直言现在唯一限制是创造力。
+          </p>
+          <p class="item-metric">👁 998.8K · ❤️ 8.5K</p>
+          <a class="item-link" href="https://twitter.com/TokenGremlin/status/2131553197080576035">https://twitter.com/TokenGremlin/status/2131553197080576035</a>
+        </div>
+      </div>
+    </article>
+  
+    <article class="ranking-item tone-hot">
+      <div class="item-inline">
+        <div class="item-copy">
+          <p class="item-meta">
+            <span class="item-rank">10</span>
+            <span class="item-badge">@theo</span>
+          </p>
+          <p class="item-content">
+            <span class="item-title-inline">Theo - t3.gg</span>：他只感叹：Anthropic 现在排第三了，真疯狂。
+          </p>
+          <p class="item-metric">👁 959.4K · ❤️ 10.9K</p>
+          <a class="item-link" href="https://twitter.com/theo/status/2131578895006892119">https://twitter.com/theo/status/2131578895006892119</a>
+        </div>
+      </div>
+    </article>
+  </section>
+    <footer class="pixel-footer">
+      <p class="footer-left">来源微信公众号：猫哥ai编程</p>
+      <p class="footer-right">manbo.im</p>
+    </footer>
+  </main>
+</body>
+</html>

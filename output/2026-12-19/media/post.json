@@ -1,0 +1,333 @@
+{
+  "generated_at": "2026-12-19T00:00:14.404Z",
+  "source_raw": "raw.json",
+  "history_files_used": 3,
+  "history_days": 3,
+  "priority_keywords_used": 22,
+  "item_count": 27,
+  "items": [
+    {
+      "source": "The Verge AI",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-18T23:04:08.000Z",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows,[OpenAI announced today](https://x.com/ChatGPT/status/2134029835479499198). The company is also opening up Skydive access to more affordable Cha",
+      "priority_score": 328,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published_at": "2026-12-18T13:00:03.000Z",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\n\nIn a[blog post](htt",
+      "priority_score": 322,
+      "matched_keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Agent"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "priority_score": 300,
+      "matched_keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "欧盟重罚 137 亿元，TikTok 将上诉；苹果收紧 Apple 账号地区限制；硅谷打工人建避难所防「AI 末日」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119370&idx=1&sn=a1605c8788c0bc23f15c12dce2ef7000",
+      "published_at": "2026-12-18T00:54:00.000Z",
+      "summary": "周永亮 2026-12-18 08:54 广东\n\nOpenAI 最新一轮 1.25 万亿美元估值的融资仍未完成；苹果收紧中国大陆 Apple 账户限制；谷歌推出两款实时语音模型 Gemini Live 1 和 Gemini Live Duplex 1\n\n## 欧盟以违反《数字服务法》为由对 TikTok 罚款 19.1 亿欧元，TikTok 将上诉\n\n12 月 17 日消息，欧盟委员会决定对 TikTok 处以 19.1 亿欧元（约合 137.18 亿元人民币）的罚款。TikTok 对此表示强烈反对，称该决定基于「政治原因而非客观证据」，并将向欧盟法院提起上诉。\n\n欧盟委员会认为 TikTok",
+      "priority_score": 152,
+      "matched_keywords": [
+        "OpenAI"
+      ],
+      "signal_tags": [
+        "product_update",
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published_at": "2026-12-18T20:48:26.000Z",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "priority_score": 122,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "腾讯技术工程",
+      "title": "按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812211&idx=1&sn=f7a675689d737f06437d4624c8552cf3",
+      "published_at": "2026-12-18T09:44:00.000Z",
+      "summary": "原创腾讯程序员 2026-12-18 17:44 广东\n\n一切皆插件、日志即事实\n\n作者：zilongliu\n你在输入框里敲下一句「帮我改掉 README 里的错别字」，几秒后，屏幕上出现了「改好了」。看起来是一问一答，但这几秒钟里发生了什么？模型是怎么「看到」这个文件的？如果这时进程突然崩溃，这句话还算不算数？如果你过了几天再来追问，模型还记不记得这个文件？\n\n这些问题的答案，都藏在模型外面那一层：Harness。本文以 DeepSeek Harness（dsh）的源码为例，先讲清它「一切皆插件、日志即事实」的架构，再跟着这一条消息，探究从按下回车到模型最终回复上屏，中间到底发生了什么。\n#",
+      "priority_score": 122,
+      "matched_keywords": [
+        "DeepSeek"
+      ],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "published_at": "2026-12-18T10:00:00.000Z",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize?\n\nThese efforts are usually ill-fated in films and TV shows, as you’",
+      "priority_score": 100,
+      "matched_keywords": [
+        "AGI"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "published_at": "2026-12-18T10:00:00.000Z",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.\n\nDevelopers of large data centers that are or were set to provide computing resources to Anthropic, Google",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
+      "published_at": "2026-12-18T03:57:00.000Z",
+      "summary": "新智元 2026-12-18 11:57 北京\n\n### **新智元报道**\n\nAI打宝可梦，直接冲到了天梯第一！\n\n2026年12月5日上午10:12（北京时间），一个名叫QingChampBot的账号，登上了Pokémon Showdown朱紫双打OU（Gen 9 Doubles OU）天梯第一。\n\n同一天18:32，它又拿下了Champions双打OU天梯第一。\n\n第二天，它在Champions双打OU的分数突破1500，以1504分领先第二名的1470分。\n\n朱紫双打OU天梯：QingChampBot排名第一（1948分）\n\nChampions双打OU天梯：QingChampBot排名",
+      "priority_score": 100,
+      "matched_keywords": [
+        "Claude"
+      ],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "3D 生成的下一步：从 Production-Ready 到 Agent-Ready",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119240&idx=1&sn=47c160e6f52f6af6db859dc76fbb873b",
+      "published_at": "2026-12-18T04:00:00.000Z",
+      "summary": "原创汤一涛 2026-12-18 12:00 北京\n\n​大模型能编排一个游戏，但游戏里的每一个精细的资产，还得靠 3D 生成。\n\n大模型能编排一个游戏，但游戏里的每一个精细的资产，还得靠 3D 生成。\n\n**作者｜汤一涛** **编辑｜ **靖宇****\n\nAI 领域对 3D 的关注，正以肉眼可见的速度升温。\n\n影眸 Hyper3D 是这条赛道上的代表公司。这家 2020 年成立、核心团队来自上海科技大学的公司，2024 年发布了彼时生成效果断代领先的原生 3D 模型 Rodin Gen-1。它背后的 CLAY 框架拿到了国际图形学顶会 SIGGRAPH 2024 最佳论文提名，也让业内主流技",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published_at": "2026-12-18T01:32:25.000Z",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "priority_score": 50,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update",
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published_at": "2026-12-18T22:19:44.000Z",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "新智元",
+      "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a",
+      "published_at": "2026-12-18T03:57:00.000Z",
+      "summary": "ASI启示录 2026-12-18 11:57 北京\n\n### **新智元报道**\n\n### 2026年11月16日，大洋彼岸甩来一纸新规，把不少AI和汽车圈的CTO震清醒了。\n\n美国商务部工业与安全局（BIS）发布《限制先进半导体的远程访问》临时最终规则。\n\n具体而言，以前芯片不让运进来，现在就连远程算力的水龙头也给焊死了——\n\n**只要给中国企业提供超过特定门槛的算力，服务器哪怕架在第三国也得先申请许可证。**\n\n几乎同一时间，英伟达正式停止向中国发运Hopper系列数据中心芯片。\n\n事情还没完。当地时间12月10日，黄仁勋10天内第三次走进美国国会接受质询，并在听证会上宣布调整英伟达的海",
+      "priority_score": 28,
+      "matched_keywords": [],
+      "signal_tags": [
+        "product_update"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published_at": "2026-12-18T22:37:33.000Z",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a[policy statement](https://www.ftc.gov/system/files/ft",
+      "priority_score": 24,
+      "matched_keywords": [],
+      "signal_tags": [
+        "funding_mna"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "阿里技术",
+      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513136&idx=1&sn=0c5e378584736db41a906997c338e391",
+      "published_at": "2026-12-18T10:01:00.000Z",
+      "summary": "阿里技术 2026-12-18 18:01 浙江\n\n本文复盘了过去一年在淘宝核心业务研发场景的实战演进与踩坑经验\n\n这是2026年的第 90 篇文章\n\n（ 本文阅读时间：约 35 分钟 ）\n\n**全文导读**\n\n写在最前面：三大核心工程命题与实战结论速览\n\n一、背景与挑战：企业级软件复杂度阶梯与存量系统 AI 研发的四大痛点\n\n二、范式重构与总体架构：主体移位、协作与底座诉求、“在线 + 离线”数据闭环及效果解耦治理\n\n三、研发平台构建：两阶段演进路径、人机协同管控面与云端沙盒运行时底座\n\n四、研发 Agent 矩阵：多智能体边界划分原则、核心指标与工业级离线评测体系\n\n五、知识工程与领域模型",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "量子位",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=1&sn=ece96527d981d0cb243679953277dc40",
+      "published_at": "2026-12-18T05:23:00.000Z",
+      "summary": "原创关注前沿科技 2026-12-18 13:23 北京\n\nLivo的仿生大脑计划。\n\n##### 程浅 发自 凹非寺 量子位 | 公众号QbitAI\n\n五个月后再见到快看漫画创始人陈安妮，她的脸「破」了。\n\n她兴高采烈地说这将是她的新造型——2027年的每一天都要在脸上写一个「破」字。\n\n和新造型相辅相成的，还有她给自己取的新名字，「宇宙公敌破坏王」。\n\n按照她的解释， 这个「破」有两层含义：破坏式创新，以及「搞破产了都要做仿生Agent」 。\n\n今年9月，做了12年漫画的快看开启了AI原生产品 「Livo」 的内测。\n\nLivo名称来源于Living（活着）、World（世界）与Orbit",
+      "priority_score": 22,
+      "matched_keywords": [],
+      "signal_tags": [
+        "technical_breakthrough"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published_at": "2026-12-18T23:43:27.000Z",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "published_at": "2026-12-18T13:10:00.000Z",
+      "summary": "*This is today’s edition of* [The Download](https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289),*our weekday newsletter that provides a daily dose of what’s going on in the world of technology.*\n\n### Longevity seekers are u",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "极客公园",
+      "title": "游戏党年货首选，这台 iQOO 小平板能玩 Steam 能揣兜",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119402&idx=1&sn=ec413cf857bc447aa86b7d8d43829ac5",
+      "published_at": "2026-12-18T08:34:00.000Z",
+      "summary": "原创洛丁 2026-12-18 16:34 江苏\n\n让人爱不释手的小平板。\n\n**作者｜洛丁** **编辑｜郑玄**\n\n都说新年新气象，相信不少人正盘算着用一份「电子年货」来奖励努力了一年的自己。但对于硬核玩家而言，什么样的设备才配得上这份年度犒赏？\n\n对于当下的数码爱好者来说，不管是性能强悍却笨重的游戏本，还是便携但小众的游戏掌机，似乎都无法满足越来越多样化的场景需求，过去我一直有一个愿望，就是能有一台能「揣在口袋里的电竞巨兽」，把 Ultra 级的游戏和娱乐体验塞进随身携带的屏幕当中，甚至能让我无缝在手机游戏和主机游戏当中自由切换。\n\n这样的愿望，在 2026 年年末，终于被 iQOO P",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=3&sn=b260d337ab798f935d8bd3854653af7e",
+      "published_at": "2026-12-18T05:23:00.000Z",
+      "summary": "关注前沿科技 2026-12-18 13:23 北京\n\n3个岗位（含实习），不设边界\n\n##### 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI\n\nAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 **量子位** 呢？\n\n我们是一家以 **追踪AI新进展** 为核心的内容平台，经过8年积累，目前拥有顶流影响力，广泛且备受认可的产业资源，以及时代风口的最佳观测和学习生态位。\n\n目前，我们有 三大方向 岗位招聘，希望你是 （或者能成为） 这三个方向的内容专家：\n\n- **AI产业方向** ：关注基建层创新，包含芯片、AI Infra、云计算；\n- **AI财经方向** ：关注A",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "量子位",
+      "title": "0℃超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=2&sn=3661b7166f0c43949af7ddf5c5072289",
+      "published_at": "2026-12-18T05:23:00.000Z",
+      "summary": "关注前沿科技 2026-12-18 13:23 北京\n\n拓宽了寻找室温超导材料的路径\n\n##### 鱼羊 发自 凹非寺 量子位 | 公众号 QbitAI\n\n「室温超导」热议话题is coming back。\n\n这次更进一步的是吉林大学：\n\nNature最新更新三篇独立研究论文， **将高压条件下的超导转变其实温度推至270K** ，也就是 **0℃** 。\n\n其中两项成果来自吉林大学，另一项则来自德国马克斯·普朗克研究所等机构。\n\n三个团队不约而同地锁定了 **同一类材料** —— **由镧、钪、氢三种元素组成的富氢化合物** 。\n\n至此，由二元氢化物LaH₁₀保持多年的约250K超导转变温度",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "HuggingFace Blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published_at": "2026-12-18T05:00:13.000Z",
+      "summary": "",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "新智元",
+      "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=2&sn=2349a0a51543299197008d372d01c29b",
+      "published_at": "2026-12-18T03:57:00.000Z",
+      "summary": "新智元Eden 2026-12-18 11:57 北京\n\n**新智元报道**\n\n**【新智元导读】** 2027，超级智能之年。全球AI竞赛进入决赛圈，AI正以指数级的速度重塑世界。新智元All in ASI，现招募两个核心战位——ASI架构师（年薪70-100万）与ASI主笔（年薪50-70万），坐标北京上地，虚位以待。\n\n全球AI竞赛进入决赛圈，每天都有大事发生。\n\n新智元要覆盖的赛道、要打的仗也在飙升。\n\n我们不仅要在全球AI最前沿保持绝对敏锐，更要在ASI浪潮中主动出击。\n\n现在，新智元正式发出All in ASI英雄帖。\n\n我们在上地AI家，召唤 **对ASI有信仰，有使命感** ，",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "字节跳动技术团队",
+      "title": "梁汝波：坚定投入AI，把模型能力转化为客户的创造力",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525811&idx=1&sn=86715dabdc05b04787e711a075e12801",
+      "published_at": "2026-12-18T03:03:00.000Z",
+      "summary": "火山引擎 2026-12-18 11:03 北京\n\n12月16日，火山引擎Force原动力大会在上海举行，字节跳动CEO梁汝波在现场做了题为《智能激发创造》的分享。他结合协同办公、视频生成和前沿科研等案例，介绍了字节跳动如何把模型能力转化为个人和组织的创造力。\n\n梁汝波表示，安全和信任是AI创造价值的基础，字节跳动将坚定地投入AI，通过计算换智能，通过智能提升创造力和体验，激发更多个人和组织的创造力。\n\n以下是演讲全文，在不改变原意的前提下进行了编辑和整理：\n\n字节跳动CEO梁汝波\n\n大家好，很高兴在年底和大家见面，这是我第一次现场参加Force大会。\n\n过去一年，相信在座的大家和我们一样，都",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published_at": "2026-12-18T02:01:55.000Z",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published_at": "2026-12-18T01:02:00.000Z",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "priority_score": 0,
+      "matched_keywords": [],
+      "signal_tags": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "report_date": "2026-12-15",
+  "section": "github",
+  "title": "Github 趋势",
+  "summary": "今日 AI 相关热门集中在编码代理周边工具与 LLM 应用，涵盖上下文压缩、免费多模型接入和 AI 渗透测试等方向。",
+  "items": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "开源 AI 视频编辑器，可编辑自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制任意视频——编写 HTML 并渲染 MP4，由 HeyGen 出品。",
+      "language": "TypeScript",
+      "stars_today": 1514,
+      "stars_total": 104099
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "免费本地插件，让工具输出不进入编码代理的上下文窗口——沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%，兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等更多代理，零遥测。",
+      "language": "JavaScript",
+      "stars_today": 1527,
+      "stars_total": 40298
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "在终端、应用、IDE 或手机上免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 种工具），享 1.3B+ 免费 token，现在还支持浏览器原生会话（多工具 + 多模型），类似 OpenClaw，支持语音且符合服务条款。",
+      "language": "Python",
+      "stars_today": 496,
+      "stars_total": 79997
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "数百个模型与提供商，一条命令找出能在你的硬件上运行什么。",
+      "language": "Rust",
+      "stars_today": 547,
+      "stars_total": 40736
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具：分析你的源代码，识别攻击向量，并执行真实漏洞利用，以在漏洞进入生产环境前加以证实。",
+      "language": "TypeScript",
+      "stars_today": 673,
+      "stars_total": 54048
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "与你一同成长的代理。",
+      "language": "Python",
+      "stars_today": 671,
+      "stars_total": 272280
+    }
+  ]
+}
