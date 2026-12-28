@@ -29,7 +29,7 @@ Go to **Settings → Secrets and variables → Actions → New repository secret
 | `OPENAI_MODEL` | optional | Overrides `llm.model` in `config/defaults.yaml` |
 | `SOCIALDATA_API_KEY` | optional | [SocialData](https://socialdata.tools) key for X section |
 
-> TwitterAPI.io was discontinued on 2026-12-19. The X collector now uses [SocialData](https://docs.socialdata.tools/reference/get-search-results/) (`GET https://api.socialdata.tools/twitter/search`, `type=Top`) and reads `SOCIALDATA_API_KEY`. The scheduled workflow file still injects the existing `TWITTERAPI_IO_KEY` Actions secret, because changing workflow files needs a token with `workflow` scope. The collector reads `SOCIALDATA_API_KEY` first and falls back to `TWITTERAPI_IO_KEY`, so the SocialData key can be stored in that existing secret until the workflow env name is updated. Responses are normalized to the previous raw tweet shape (`id`, `text`, `createdAt`, `likeCount`, `viewCount`, `author.userName`, `url`).
+> The X collector now uses [SocialData](https://docs.socialdata.tools/reference/get-search-results/) (`GET https://api.socialdata.tools/twitter/search`, `type=Top`) and reads only `SOCIALDATA_API_KEY`. Responses are normalized to the previous raw tweet shape (`id`, `text`, `createdAt`, `likeCount`, `viewCount`, `author.userName`, `url`).
 
 The `llm` config accepts any OpenAI-compatible endpoint; set `llm.base_url` (or the `OPENAI_BASE_URL` secret) to your provider and `llm.model` (or `OPENAI_MODEL`) to a model it serves. Providers such as OpenAI, SiliconFlow, and DeepSeek work.
 

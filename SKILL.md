@@ -77,7 +77,7 @@ Customize it to change how items are sorted, filtered, and summarized.
 ## Important Notes
 
 - **media**: only public RSS URLs supported. Local addresses (127.0.0.1) are skipped.
-- **x**: uses SocialData search (`SOCIALDATA_API_KEY`, `type=Top`). TwitterAPI.io was discontinued on 2026-12-19.
+- **x**: uses SocialData search (`SOCIALDATA_API_KEY`, `type=Top`).
 - **LLM key**: set via `OPENAI_API_KEY` env var. `base_url` and `model` in config. No key in config files.
 - **PNG**: requires `npx playwright install chromium --with-deps`. Pipeline succeeds without it.
 - **GitHub Actions**: runs at 00:00 UTC (08:00 Beijing). Manual trigger available with date + section override.

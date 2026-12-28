@@ -30,7 +30,7 @@ function verifiedTypeOf(user = {}) {
 }
 
 /**
- * Map one SocialData tweet onto the TwitterAPI.io-shaped object that
+ * Map one SocialData tweet onto the raw tweet object that
  * post-processing, the LLM prompt, and renderers already consume.
  */
 export function normalizeSocialDataTweet(tweet) {
@@ -72,9 +72,8 @@ export function normalizeSocialDataTweet(tweet) {
       twitterUrl: screenName ? `https://twitter.com/${screenName}` : '',
       id: userId(user),
       name: user.name || '',
-      // SocialData `verified` tracks the blue check. Legacy `isVerified`
-      // was false across recent TwitterAPI.io payloads, and post-processing
-      // treats isVerified === true as an official account.
+      // SocialData `verified` tracks the blue check. Post-processing
+      // treats isVerified === true as an official account, so keep it false.
       isVerified: false,
       isBlueVerified: Boolean(user.verified) && !isBusiness,
       verifiedType,
@@ -117,9 +116,7 @@ async function fetchXRaw(apiKey, query) {
 }
 
 export async function collectX({ keywords, minFaves = 1000, utcDate }) {
-  // Prefer SOCIALDATA_API_KEY. GitHub Actions still injects TWITTERAPI_IO_KEY
-  // because updating the workflow file requires the workflow token scope.
-  const apiKey = process.env.SOCIALDATA_API_KEY || process.env.TWITTERAPI_IO_KEY || '';
+  const apiKey = process.env.SOCIALDATA_API_KEY || '';
   if (!apiKey) throw new Error('SOCIALDATA_API_KEY environment variable is not set');
 
   const [sinceTs, untilTs] = getUtcWindow(utcDate);
