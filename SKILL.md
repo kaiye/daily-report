@@ -8,7 +8,7 @@
 Produces a daily AI report covering three dimensions:
 - **media**: RSS news from AI blogs and tech media
 - **github**: GitHub Trending repositories
-- **x**: Trending AI tweets via TwitterAPI.io
+- **x**: Trending AI tweets via SocialData
 
 Each section outputs: `raw.json` → `post.json` → `report.json` → `report.md` + `report.html` + `report.png`
 
@@ -24,7 +24,7 @@ Pipeline contract:
 | `OPENAI_API_KEY` | all (LLM) | ✅ |
 | `OPENAI_BASE_URL` | all (LLM) | optional |
 | `OPENAI_MODEL` | all (LLM) | optional |
-| `TWITTERAPI_IO_KEY` | x | for X section |
+| `SOCIALDATA_API_KEY` | x | for X section |
 
 ## Running
 
@@ -77,7 +77,7 @@ Customize it to change how items are sorted, filtered, and summarized.
 ## Important Notes
 
 - **media**: only public RSS URLs supported. Local addresses (127.0.0.1) are skipped.
-- **x**: uses TwitterAPI.io advanced search (`TWITTERAPI_IO_KEY`). Do not substitute with other scrapers.
+- **x**: uses SocialData search (`SOCIALDATA_API_KEY`, `type=Top`). TwitterAPI.io was discontinued on 2026-12-19.
 - **LLM key**: set via `OPENAI_API_KEY` env var. `base_url` and `model` in config. No key in config files.
 - **PNG**: requires `npx playwright install chromium --with-deps`. Pipeline succeeds without it.
 - **GitHub Actions**: runs at 00:00 UTC (08:00 Beijing). Manual trigger available with date + section override.

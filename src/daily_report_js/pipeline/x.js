@@ -10,7 +10,7 @@ import { inferUtcDateFromReportDate } from '../utils/time.js';
 import { generateVerifiedReport } from './generate_verified_report.js';
 
 export async function runX({ outDir, config, reportDate, keywords }) {
-  console.log('\n🐦 [X] Fetching tweets via TwitterAPI.io...');
+  console.log('\n🐦 [X] Fetching tweets via SocialData...');
   const secCfg = config.x || {};
   const ppCfg = (config.post_process || {}).x || {};
   const llmCfg = config.llm || {};
